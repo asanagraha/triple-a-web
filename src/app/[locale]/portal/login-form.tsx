@@ -33,7 +33,11 @@ export function ClientLoginForm({ locale, copy }: ClientLoginFormProps) {
       : null;
 
   return (
-    <form action={formAction} className="border border-navy/10 bg-white p-6 sm:p-8">
+    <form
+      action={formAction}
+      autoComplete="off"
+      className="border border-navy/10 bg-white p-6 sm:p-8"
+    >
       <input type="hidden" name="locale" value={locale} />
       <label htmlFor="portal-code" className={fieldLabel}>
         {copy.codeLabel}

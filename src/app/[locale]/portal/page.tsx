@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/page-hero";
 import { EditorialIllustration } from "@/components/editorial-illustration";
+import { PortalSessionBar } from "@/components/portal/portal-session-bar";
 import {
   PortalDashboard,
   type PortalCase,
@@ -318,6 +319,17 @@ export default async function PortalPage({ params }: PortalPageProps) {
 
       <section className="bg-mist py-10 sm:py-14">
         <div className="shell">
+          <PortalSessionBar
+            locale={locale}
+            signOutLabel={dashboard.logout}
+            autoSignOutLabel={
+              locale === "id"
+                ? "Keluar otomatis dalam"
+                : locale === "ru"
+                  ? "Автовыход через"
+                  : "Auto sign-out in"
+            }
+          />
           <PortalDashboard
             copy={dashboard}
             caseData={caseData}

@@ -8,7 +8,7 @@ import { localePath, type Locale } from "@/lib/i18n";
 const ADMIN_COOKIE = "ta_admin_session";
 const CLIENT_COOKIE = "ta_client_session";
 const ADMIN_TTL_SECONDS = 60 * 60 * 8;
-const CLIENT_TTL_SECONDS = 60 * 60 * 24 * 7;
+const CLIENT_TTL_SECONDS = 60 * 30;
 
 type SessionRole = "admin" | "client";
 
