@@ -261,6 +261,17 @@
     animation: page-in 0.38s var(--ease-out-expo, cubic-bezier(0.22, 1, 0.36, 1)) both;
   }
 
+  /* ---------- Testimonial marquee ---------- */
+  .marquee-track {
+    animation: marquee-scroll 48s linear infinite;
+    will-change: transform;
+  }
+
+  .marquee-track:hover,
+  .marquee-track:focus-within {
+    animation-play-state: paused;
+  }
+
   /* ---------- Motion-safe fallbacks ---------- */
   @media (prefers-reduced-motion: reduce) {
     .reveal {
@@ -287,6 +298,12 @@
 
     .scales-sway svg {
       animation: none;
+    }
+
+    .marquee-track {
+      animation: none;
+      flex-wrap: wrap;
+      width: 100%;
     }
 
     .drawer-panel {
@@ -347,5 +364,14 @@
   to {
     opacity: 1;
     transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
   }
 }

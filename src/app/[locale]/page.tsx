@@ -21,6 +21,7 @@ import { EditorialIllustration } from "@/components/editorial-illustration";
 import { ScrollReveal } from "@/components/scroll-reveal";
 import { SectionHeading } from "@/components/section-heading";
 import { ServiceCard } from "@/components/service-card";
+import { TestimonialMarquee } from "@/components/testimonial-marquee";
 import { AnimatedProcessFlow } from "@/components/animated-process-flow";
 // import type { Service } from "@/data/services";
 import { services } from "@/data/services";
@@ -293,35 +294,8 @@ export default async function HomePage({ params }: HomePageProps) {
             title={home.testimonials.heading}
             intro={home.testimonials.intro}
           />
-          <div className="mt-10 grid gap-8 sm:grid-cols-3">
-            {home.testimonials.items.map((item, index) => (
-              <ScrollReveal
-                key={item.name}
-                delay={index * 80}
-                className="h-full"
-              >
-                <figure className="group flex h-full flex-col border border-gold/20 bg-white p-8 transition-all duration-300 hover:-translate-y-2 hover:shadow-lg hover:border-gold/40">
-                  <blockquote className="text-lg font-medium text-navy/80 italic leading-relaxed">
-                    &ldquo;{item.quote}&rdquo;
-                  </blockquote>
-                  <div className="mt-8 pt-6 border-t border-gold/10">
-                    <div className="flex items-center gap-4">
-                      <div className="h-12 w-12 rounded-full bg-navy/10 flex items-center justify-center text-gold font-bold text-lg">
-                        {item.name.charAt(0)}
-                      </div>
-                      <div>
-                        <span className="block text-sm font-semibold text-navy">
-                          {item.name}
-                        </span>
-                        <span className="mt-1 block text-xs text-navy/60 uppercase tracking-wide">
-                          {item.role}
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                </figure>
-              </ScrollReveal>
-            ))}
+          <div className="mt-10">
+            <TestimonialMarquee items={home.testimonials.items} />
           </div>
         </div>
       </section>
