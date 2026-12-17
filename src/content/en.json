@@ -72,6 +72,7 @@
     "company": "Company setup",
     "immigration": "Immigration",
     "legality": "Legality",
+    "tax": "Tax & reporting",
     "resolution": "Problem assistance"
   },
   "home": {
@@ -105,8 +106,8 @@
     },
     "services": {
       "eyebrow": "What we do",
-      "heading": "Six services, one coordinated team.",
-      "intro": "Start with the service you need today. We connect the legal, corporate, and immigration work so you do not have to manage separate advisors."
+      "heading": "Eight services, one coordinated team.",
+      "intro": "Start with the service you need today. We connect the legal, corporate, tax, and immigration work so you do not have to manage separate advisors."
     },
     "strengths": {
       "eyebrow": "Why TRIPLE-A",
@@ -152,6 +153,11 @@
           "body": "We coordinate the steps, keep you informed, and flag renewals before they become urgent."
         }
       ]
+    },
+    "partners": {
+      "eyebrow": "Our Partners",
+      "heading": "Specialist partners behind every engagement.",
+      "intro": "We work alongside vetted legal, notarial, tax, property, and operational specialists while keeping TRIPLE-A as your single point of accountability."
     },
     "testimonials": {
       "eyebrow": "Client stories",
@@ -400,6 +406,70 @@
         ],
         "timeline": "Immediate intake. Resolution timing depends on the matter.",
         "note": "No outcome can be guaranteed. We explain the options and risks before you commit."
+      },
+      "tax-advisory": {
+        "name": "Tax Advisory & Compliance",
+        "summary": "Structured tax planning and compliance across central corporate taxes and regional hospitality levies for local PTs, PT PMAs, hotels, and restaurants.",
+        "scope": [
+          "Tax ID (NPWP) and VAT-able entrepreneur (PKP) registration on DJP CoreTax",
+          "Central taxes: corporate and withholding income taxes (PPh 21, 23, 25, 26, 29, Final) and VAT (PPN)",
+          "Regional taxes (Pajak Daerah / PBJT, formerly PB1) for hotels, villas, restaurants, beach clubs, and entertainment",
+          "Regional tax account (NPWPD), signage, and groundwater levy compliance with local revenue offices (Bapenda)",
+          "Cross-border transaction review, treaty relief (DGT), and dividend or service withholding guidance",
+          "Tax health checks and assistance responding to tax office clarification requests (SP2DK)"
+        ],
+        "steps": [
+          {
+            "title": "Tax exposure mapping",
+            "body": "We review your entity structure, revenue streams, and locations to identify which central (DJP) and regional (Bapenda) taxes apply."
+          },
+          {
+            "title": "Registration & tax setup",
+            "body": "We configure NPWP, PKP where applicable, and regional NPWPD accounts so invoicing, service charges, and POS tax rates match regulations."
+          },
+          {
+            "title": "Calculation & reconciliation",
+            "body": "Monthly withholding, VAT, and regional PBJT hospitality levies are reconciled against invoices and bank records before payment."
+          },
+          {
+            "title": "Filing & ongoing review",
+            "body": "Returns are lodged on schedule with payment receipts archived, alongside periodic reviews as operations or regulations evolve."
+          }
+        ],
+        "timeline": "Initial tax diagnostic typically takes 3–5 business days; compliance support runs on a monthly cycle.",
+        "note": "Tax liabilities and rates depend on your KBLI activity, regency/city bylaws, and transaction structure. Assessments remain subject to tax authority review."
+      },
+      "corporate-reporting": {
+        "name": "Corporate Reporting Management",
+        "summary": "Keep your company in good standing with coordinated bookkeeping, financial statements, tax returns (SPT), and OSS investment reports (LKPM).",
+        "scope": [
+          "Monthly bookkeeping and transaction classification aligned with Indonesian accounting standards",
+          "Management financial statements (profit & loss, balance sheet, cash flow) in English and Indonesian",
+          "Monthly and annual corporate tax return preparation and filing (SPT Masa and SPT Tahunan Badan)",
+          "OSS Investment Activity Reports (LKPM — mandatory quarterly or semi-annual filings to BKPM)",
+          "Annual general meeting (RUPS) financial approval drafts and corporate compliance calendar",
+          "Consolidated executive summaries for overseas shareholders, directors, and HQ finance teams"
+        ],
+        "steps": [
+          {
+            "title": "Chart of accounts & calendar",
+            "body": "We align your chart of accounts, document handover cut-offs, and statutory deadlines across tax, accounting, and OSS portals."
+          },
+          {
+            "title": "Monthly data collection",
+            "body": "Your team shares bank statements, invoices, and payroll records through a structured monthly checklist."
+          },
+          {
+            "title": "Reconciliation & draft reports",
+            "body": "We reconcile balances, prepare financial statements and tax/LKPM drafts, and walk you through key figures before submission."
+          },
+          {
+            "title": "Statutory filing & archive",
+            "body": "Approved SPT returns and OSS LKPM reports are filed on time, with official receipts organised in your compliance archive."
+          }
+        ],
+        "timeline": "Onboarding typically takes 1 week, followed by scheduled monthly, quarterly (LKPM), and annual reporting cycles.",
+        "note": "Timely statutory filings depend on complete source documents being provided before monthly cut-off dates. Statutory financial audits require an independent public accountant (KAP)."
       }
     }
   },
@@ -1053,6 +1123,7 @@
     "needs": {
       "setup": "Set up or close a company",
       "licensing": "Licences and compliance",
+      "taxReporting": "Tax consulting and corporate reporting",
       "immigration": "Visas and stay permits",
       "contracts": "Contracts and legal advice",
       "dispute": "A dispute or urgent problem"

@@ -40,6 +40,7 @@ export const topicLabels: Record<string, string> = {
   documents: "Document review",
   approval: "Approval and filing",
   licensing: "Licensing and compliance",
+  tax: "Tax and reporting",
   immigration: "Immigration",
   dispute: "Dispute strategy",
 };

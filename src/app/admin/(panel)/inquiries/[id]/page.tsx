@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { WhatsApp } from "@/components/icons";
 import { db } from "@/lib/db";
 import { inquiryStatuses } from "@/lib/constants";
 import { getDictionary } from "@/lib/i18n";
+import { buildWhatsAppReplyUrl } from "@/lib/whatsapp";
 import { deleteInquiry, updateInquiryStatus } from "../../../actions";
 
 export const dynamic = "force-dynamic";
@@ -46,6 +48,13 @@ export default async function AdminInquiryDetailPage({
     dictionary.services.detail[
       inquiry.service as keyof typeof dictionary.services.detail
     ]?.name ?? inquiry.service;
+
+  const whatsappUrl = buildWhatsAppReplyUrl(
+    inquiry.phone,
+    inquiry.name,
+    service,
+    inquiry.locale,
+  );
 
   const rows = [
     { label: "Email", value: inquiry.email },
@@ -91,6 +100,17 @@ export default async function AdminInquiryDetailPage({
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
+          {whatsappUrl ? (
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-emerald-600 px-4 py-2 text-sm font-semibold text-white transition-[transform,background-color] duration-200 hover:bg-emerald-700 active:scale-[0.97]"
+            >
+              <WhatsApp className="h-4 w-4" />
+              Reply on WhatsApp
+            </a>
+          ) : null}
           <a
             href={`mailto:${inquiry.email}?subject=${encodeURIComponent(
               `Your ${service} inquiry — TRIPLE-A`,

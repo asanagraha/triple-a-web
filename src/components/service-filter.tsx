@@ -1,76 +1,85 @@
 "use client";
 
-import { useState } from "react";
-import { ChevronDown } from "@/components/icons";
+import { useState, type ReactNode } from "react";
+import { serviceCategories, type ServiceCategory } from "@/data/services";
 
-// type ServiceFilterProps = {
-  //   allServices: Service[]; // Ready for future implementation
-// };
+type FilterableServiceItem = {
+  slug: string;
+  category: ServiceCategory;
+  card: ReactNode;
+};
 
-const categories = [
-  { key: "all", label: "All services" },
-  { key: "company", label: "Company setup" },
-  { key: "immigration", label: "Immigration" },
-  { key: "legality", label: "Legality" },
-  { key: "resolution", label: "Problem assistance" },
-];
+type ServiceFilterProps = {
+  allLabel: string;
+  filterLabel: string;
+  categories: Record<ServiceCategory, string>;
+  items: FilterableServiceItem[];
+  actionSlot?: ReactNode;
+};
 
-export function ServiceFilter() {
-  const [selectedCategory, setSelectedCategory] = useState("all");
-  
-  // Filter services based on categories (ready for future implementation)
-  // const filteredServices = allServices.filter(service => {
-  //   if (selectedCategory === "all") return true;
-  //   return service.category === selectedCategory;
-  // });
-  const [isOpen, setIsOpen] = useState(false);
+export function ServiceFilter({
+  allLabel,
+  filterLabel,
+  categories,
+  items,
+  actionSlot,
+}: ServiceFilterProps) {
+  const [selectedCategory, setSelectedCategory] = useState<"all" | ServiceCategory>("all");
 
-  const handleFilter = (category: string) => {
-    setSelectedCategory(category);
-    setIsOpen(false);
-  };
+  const visibleItems =
+    selectedCategory === "all"
+      ? items
+      : items.filter((item) => item.category === selectedCategory);
 
   return (
-    <div className="relative">
-      <div className="flex items-center justify-between">
-        <h3 className="text-sm font-semibold text-navy">Filter by service</h3>
-        <button
-          onClick={() => setIsOpen(!isOpen)}
-          className="flex items-center gap-2 rounded-md border border-gold/30 bg-mist px-4 py-2 text-sm font-medium text-navy transition-colors hover:bg-gold/10 focus:outline-none focus:ring-2 focus:ring-gold/50"
-          aria-expanded={isOpen}
-          aria-haspopup="listbox"
+    <div>
+      <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div
+          role="group"
+          aria-label={filterLabel}
+          className="flex flex-wrap gap-2"
         >
-          {categories.find(cat => cat.key === selectedCategory)?.label}
-          <ChevronDown 
-            className={`h-4 w-4 transition-transform duration-200 ${isOpen ? "rotate-180" : ""}`} 
-          />
-        </button>
-      </div>
-      
-      {isOpen && (
-        <div className="absolute top-full left-0 z-10 mt-1 w-full rounded-md border border-gold/20 bg-white shadow-lg">
-          <ul 
-            className="py-1"
-            role="listbox"
+          <button
+            type="button"
+            onClick={() => setSelectedCategory("all")}
+            aria-pressed={selectedCategory === "all"}
+            className={`border px-3.5 py-2 text-xs font-semibold uppercase tracking-[0.12em] transition-colors ${
+              selectedCategory === "all"
+                ? "border-navy bg-navy text-white"
+                : "border-navy/15 bg-white text-navy hover:border-gold"
+            }`}
           >
-            {categories.map((category) => (
-              <li
-                key={category.key}
-                role="option"
-                aria-selected={selectedCategory === category.key}
-                className={`px-4 py-2 text-sm cursor-pointer transition-colors ${
-                  selectedCategory === category.key
-                    ? "bg-gold/10 text-gold font-medium"
-                    : "text-navy hover:bg-mist"
+            {allLabel}
+          </button>
+          {serviceCategories.map((category) => {
+            const isActive = selectedCategory === category;
+            return (
+              <button
+                key={category}
+                type="button"
+                onClick={() => setSelectedCategory(category)}
+                aria-pressed={isActive}
+                className={`border px-3.5 py-2 text-xs font-semibold uppercase tracking-[0.12em] transition-colors ${
+                  isActive
+                    ? "border-navy bg-navy text-white"
+                    : "border-navy/15 bg-white text-navy hover:border-gold"
                 }`}
-                onClick={() => handleFilter(category.key)}
               >
-                {category.label}
-              </li>
-            ))}
-          </ul>
+                {categories[category]}
+              </button>
+            );
+          })}
         </div>
-      )}
+        {actionSlot}
+      </div>
+
+      <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {visibleItems.map((item) => (
+          <div key={item.slug} className="h-full">
+            {item.card}
+          </div>
+        ))}
+      </div>
     </div>
   );
 }

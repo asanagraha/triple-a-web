@@ -21,6 +21,7 @@ import { EditorialIllustration } from "@/components/editorial-illustration";
 import { ScrollReveal } from "@/components/scroll-reveal";
 import { SectionHeading } from "@/components/section-heading";
 import { ServiceCard } from "@/components/service-card";
+import { PartnersSection } from "@/components/partners-section";
 import { TestimonialMarquee } from "@/components/testimonial-marquee";
 import { AnimatedProcessFlow } from "@/components/animated-process-flow";
 // import type { Service } from "@/data/services";
@@ -201,28 +202,32 @@ export default async function HomePage({ params }: HomePageProps) {
             intro={home.services.intro}
           />
           
-          <div className="mt-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-            <ServiceFilter />
-            <Link
-              href={localePath(locale, "/services")}
-              className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-navy underline decoration-gold decoration-2 underline-offset-4"
-            >
-              {dictionary.common.viewAllServices}
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-          </div>
-          
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {services.map((service, index) => (
-              <ServiceCard
-                key={service.slug}
-                locale={locale}
-                service={service}
-                dictionary={dictionary}
-                delay={index * 60}
-              />
-            ))}
-          </div>
+          <ServiceFilter
+            allLabel={dictionary.common.allServices}
+            filterLabel={dictionary.common.filterLabel}
+            categories={dictionary.categories}
+            items={services.map((service, index) => ({
+              slug: service.slug,
+              category: service.category,
+              card: (
+                <ServiceCard
+                  locale={locale}
+                  service={service}
+                  dictionary={dictionary}
+                  delay={index * 50}
+                />
+              ),
+            }))}
+            actionSlot={
+              <Link
+                href={localePath(locale, "/services")}
+                className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-navy underline decoration-gold decoration-2 underline-offset-4"
+              >
+                {dictionary.common.viewAllServices}
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            }
+          />
           <p className="mt-6 text-xs leading-5 text-navy/70">
             {dictionary.common.priceNote}
           </p>
@@ -286,6 +291,8 @@ export default async function HomePage({ params }: HomePageProps) {
           </div>
         </div>
       </section>
+
+      <PartnersSection copy={home.partners} />
 
       <section className="bg-mist py-16 sm:py-20">
         <div className="shell">

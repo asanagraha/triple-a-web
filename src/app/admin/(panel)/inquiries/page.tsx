@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { ArrowRight, ChevronDown } from "lucide-react";
+import { WhatsApp } from "@/components/icons";
 import { db } from "@/lib/db";
 import { getDictionary } from "@/lib/i18n";
 import { isInquiryStatus, inquiryStatuses } from "@/lib/constants";
+import { buildWhatsAppReplyUrl } from "@/lib/whatsapp";
 import { updateInquiryStatus } from "../../actions";
 
 export const dynamic = "force-dynamic";
@@ -191,13 +193,35 @@ export default async function AdminInquiriesPage() {
                       </form>
                     </td>
                     <td className="px-4 py-4 text-right">
-                      <Link
-                        href={`/admin/inquiries/${inquiry.id}`}
-                        className="inline-flex items-center gap-1 text-xs font-semibold text-slate-700 transition-colors hover:text-slate-900"
-                      >
-                        Details
-                        <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />
-                      </Link>
+                      <div className="inline-flex items-center justify-end gap-3">
+                        {(() => {
+                          const waUrl = buildWhatsAppReplyUrl(
+                            inquiry.phone,
+                            inquiry.name,
+                            serviceName(inquiry.service),
+                            inquiry.locale,
+                          );
+                          return waUrl ? (
+                            <a
+                              href={waUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              title={`Reply to ${inquiry.name} on WhatsApp`}
+                              className="inline-flex items-center gap-1 border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-[11px] font-semibold text-emerald-700 transition-colors hover:border-emerald-300 hover:bg-emerald-100"
+                            >
+                              <WhatsApp className="h-3.5 w-3.5" />
+                              WA
+                            </a>
+                          ) : null;
+                        })()}
+                        <Link
+                          href={`/admin/inquiries/${inquiry.id}`}
+                          className="inline-flex items-center gap-1 text-xs font-semibold text-slate-700 transition-colors hover:text-slate-900"
+                        >
+                          Details
+                          <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5" />
+                        </Link>
+                      </div>
                     </td>
                   </tr>
                 );

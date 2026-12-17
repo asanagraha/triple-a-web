@@ -2,6 +2,7 @@ export const serviceCategories = [
   "company",
   "immigration",
   "legality",
+  "tax",
   "resolution",
 ] as const;
 
@@ -11,6 +12,8 @@ export type ServiceSlug =
   | "company-setup-closure"
   | "pt-pma-package"
   | "business-legality"
+  | "tax-advisory"
+  | "corporate-reporting"
   | "immigration"
   | "legal-assistance"
   | "dispute-resolution";
@@ -28,19 +31,31 @@ export const services: readonly Service[] = [
     slug: "company-setup-closure",
     category: "company",
     startingPrice: 1200,
-    related: ["business-legality", "legal-assistance"],
+    related: ["business-legality", "corporate-reporting", "legal-assistance"],
   },
   {
     slug: "pt-pma-package",
     category: "company",
     startingPrice: 2500,
-    related: ["immigration", "business-legality"],
+    related: ["immigration", "business-legality", "tax-advisory"],
   },
   {
     slug: "business-legality",
     category: "legality",
     startingPrice: 900,
-    related: ["company-setup-closure", "pt-pma-package"],
+    related: ["company-setup-closure", "pt-pma-package", "tax-advisory"],
+  },
+  {
+    slug: "tax-advisory",
+    category: "tax",
+    startingPrice: 400,
+    related: ["corporate-reporting", "pt-pma-package", "business-legality"],
+  },
+  {
+    slug: "corporate-reporting",
+    category: "tax",
+    startingPrice: 350,
+    related: ["tax-advisory", "pt-pma-package", "company-setup-closure"],
   },
   {
     slug: "immigration",
@@ -58,7 +73,7 @@ export const services: readonly Service[] = [
     slug: "dispute-resolution",
     category: "resolution",
     startingPrice: 1000,
-    related: ["legal-assistance"],
+    related: ["legal-assistance", "tax-advisory"],
   },
 ] as const;
 

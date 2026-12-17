@@ -72,6 +72,7 @@
     "company": "Pendirian perusahaan",
     "immigration": "Imigrasi",
     "legality": "Legalitas",
+    "tax": "Pajak & pelaporan",
     "resolution": "Bantuan masalah"
   },
   "home": {
@@ -105,8 +106,8 @@
     },
     "services": {
       "eyebrow": "Yang kami lakukan",
-      "heading": "Enam layanan, satu tim yang terkoordinasi.",
-      "intro": "Mulai dari layanan yang Anda butuhkan hari ini. Kami menghubungkan pekerjaan hukum, korporasi, dan imigrasi agar Anda tidak perlu mengelola banyak penasihat."
+      "heading": "Delapan layanan, satu tim yang terkoordinasi.",
+      "intro": "Mulai dari layanan yang Anda butuhkan hari ini. Kami menghubungkan pekerjaan hukum, korporasi, pajak, dan imigrasi agar Anda tidak perlu mengelola banyak penasihat."
     },
     "strengths": {
       "eyebrow": "Mengapa TRIPLE-A",
@@ -152,6 +153,11 @@
           "body": "Kami mengoordinasikan langkah-langkahnya, memberi kabar, dan menandai perpanjangan sebelum mendesak."
         }
       ]
+    },
+    "partners": {
+      "eyebrow": "Mitra Kami",
+      "heading": "Jaringan mitra spesialis di balik setiap penugasan.",
+      "intro": "Kami berkolaborasi dengan mitra advokat, notaris, pajak, properti, dan operasional terpilih dengan TRIPLE-A tetap menjadi satu titik pertanggungjawaban Anda."
     },
     "testimonials": {
       "eyebrow": "Cerita klien",
@@ -400,6 +406,70 @@
         ],
         "timeline": "Intake segera. Waktu penyelesaian bergantung pada perkara.",
         "note": "Tidak ada hasil yang dapat dijamin. Kami menjelaskan opsi dan risiko sebelum Anda memutuskan."
+      },
+      "tax-advisory": {
+        "name": "Konsultan Pajak & Kepatuhan",
+        "summary": "Perencanaan dan kepatuhan pajak pusat maupun pajak daerah secara terukur untuk PT lokal, PT PMA, hotel, vila, restoran, dan sektor usaha lainnya.",
+        "scope": [
+          "Pendaftaran NPWP Badan dan pengukuhan Pengusaha Kena Pajak (PKP) pada sistem CoreTax DJP",
+          "Pajak Pusat: PPh Pasal 21, 23, 25, 26, 29, PPh Final, serta Pajak Pertambahan Nilai (PPN)",
+          "Pajak Daerah (PBJT — dahulu PB1) untuk hotel, vila, restoran, kafe, beach club, dan hiburan",
+          "Pengurusan NPWPD, pajak reklame, dan pajak air tanah bersama Bapenda kabupaten/kota setempat",
+          "Tinjauan pajak transaksi lintas negara, penerapan P3B (tax treaty/DGT), dividen, dan jasa luar negeri",
+          "Tax health check berkala serta pendampingan tanggapan atas surat klarifikasi pajak (SP2DK)"
+        ],
+        "steps": [
+          {
+            "title": "Pemetaan kewajiban pajak",
+            "body": "Kami meninjau bentuk badan usaha, arus pendapatan, dan lokasi operasional untuk memetakan kewajiban Pajak Pusat (DJP) dan Pajak Daerah (Bapenda)."
+          },
+          {
+            "title": "Registrasi & penataan tarif",
+            "body": "Kami menyiapkan NPWP, PKP bila diperlukan, serta akun NPWPD daerah agar faktur, service charge, dan tarif di sistem kasir (POS) sesuai aturan."
+          },
+          {
+            "title": "Perhitungan & rekonsiliasi",
+            "body": "Pemotongan PPh, PPN, dan PBJT hotel/restoran direkonsiliasi setiap bulan terhadap invoice serta mutasi rekening sebelum penyetoran."
+          },
+          {
+            "title": "Pelaporan & evaluasi berkala",
+            "body": "Pelaporan dilakukan tepat jadwal lengkap dengan arsip bukti setor/lapor, disertai evaluasi berkala saat skala usaha atau regulasi berkembang."
+          }
+        ],
+        "timeline": "Pemetaan awal umumnya memakan waktu 3–5 hari kerja; pendampingan kepatuhan berjalan dalam siklus bulanan.",
+        "note": "Kewajiban dan tarif pajak bergantung pada KBLI, peraturan daerah (Perda) setempat, serta struktur transaksi. Penetapan akhir tetap tunduk pada kewenangan otoritas pajak."
+      },
+      "corporate-reporting": {
+        "name": "Manajemen Laporan Perusahaan",
+        "summary": "Jaga ketertiban administrasi perusahaan melalui pembukuan, laporan keuangan, pelaporan SPT pajak, dan laporan investasi OSS (LKPM) yang terkoordinasi.",
+        "scope": [
+          "Pembukuan bulanan dan pencatatan transaksi sesuai standar akuntansi yang berlaku di Indonesia",
+          "Penyusunan laporan keuangan manajemen (laba rugi, neraca, arus kas) dalam Bahasa Indonesia dan Inggris",
+          "Penyusunan dan pelaporan SPT Masa bulanan serta SPT Tahunan PPh Badan",
+          "Penyusunan dan pelaporan LKPM (Laporan Kegiatan Penanaman Modal) triwulanan/semesteran di sistem OSS BKPM",
+          "Kalender kepatuhan korporasi serta draf persetujuan laporan tahunan RUPS",
+          "Ringkasan eksekutif berkala yang mudah dipahami untuk pemegang saham, direksi, dan kantor pusat di luar negeri"
+        ],
+        "steps": [
+          {
+            "title": "Penataan bagan akun & jadwal",
+            "body": "Kami menyelaraskan bagan akun (chart of accounts), batas waktu serah-terima dokumen, dan kalender tenggat pajak, akuntansi, serta LKPM OSS."
+          },
+          {
+            "title": "Pengumpulan data bulanan",
+            "body": "Tim Anda mengirimkan rekening koran, bukti transaksi, dan data penggajian melalui daftar periksa bulanan yang terstruktur."
+          },
+          {
+            "title": "Rekonsiliasi & draf laporan",
+            "body": "Kami merekonsiliasi saldo, menyusun laporan keuangan serta draf SPT/LKPM, dan menjelaskan angka utama sebelum difinalisasi."
+          },
+          {
+            "title": "Pelaporan resmi & pengarsipan",
+            "body": "SPT dan LKPM yang telah disetujui dilaporkan tepat waktu, dengan tanda terima resmi tersimpan rapi dalam arsip kepatuhan perusahaan."
+          }
+        ],
+        "timeline": "Penyiapan awal umumnya 1 minggu, dilanjutkan siklus pelaporan bulanan, triwulanan (LKPM), dan tahunan.",
+        "note": "Ketepatan waktu pelaporan bergantung pada kelengkapan dokumen sumber sebelum tanggal cut-off bulanan. Audit laporan keuangan wajib tetap dilakukan oleh Kantor Akuntan Publik (KAP) independen."
       }
     }
   },
@@ -1053,6 +1123,7 @@
     "needs": {
       "setup": "Mendirikan atau menutup perusahaan",
       "licensing": "Perizinan dan kepatuhan",
+      "taxReporting": "Konsultasi pajak dan pelaporan perusahaan",
       "immigration": "Visa dan izin tinggal",
       "contracts": "Kontrak dan nasihat hukum",
       "dispute": "Sengketa atau masalah mendesak"

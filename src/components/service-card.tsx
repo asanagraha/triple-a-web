@@ -4,6 +4,7 @@ import {
   Building2,
   FileCheck2,
   Globe2,
+  Landmark,
   ShieldCheck,
 } from "@/components/icons";
 import { ScrollReveal } from "@/components/scroll-reveal";
@@ -15,6 +16,7 @@ const categoryIcons: Record<Service["category"], typeof Building2> = {
   company: Building2,
   immigration: Globe2,
   legality: FileCheck2,
+  tax: Landmark,
   resolution: ShieldCheck,
 };
 

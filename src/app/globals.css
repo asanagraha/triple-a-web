@@ -261,14 +261,21 @@
     animation: page-in 0.38s var(--ease-out-expo, cubic-bezier(0.22, 1, 0.36, 1)) both;
   }
 
-  /* ---------- Testimonial marquee ---------- */
+  /* ---------- Testimonial & partner marquees ---------- */
   .marquee-track {
     animation: marquee-scroll 48s linear infinite;
     will-change: transform;
   }
 
+  .partner-marquee-track {
+    animation: marquee-scroll 36s linear infinite;
+    will-change: transform;
+  }
+
   .marquee-track:hover,
-  .marquee-track:focus-within {
+  .marquee-track:focus-within,
+  .partner-marquee-track:hover,
+  .partner-marquee-track:focus-within {
     animation-play-state: paused;
   }
 
@@ -304,6 +311,17 @@
       animation: none;
       flex-wrap: wrap;
       width: 100%;
+    }
+
+    .partner-marquee-track {
+      animation: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+      width: 100%;
+    }
+
+    .marquee-clone {
+      display: none;
     }
 
     .drawer-panel {

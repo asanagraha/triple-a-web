@@ -10,6 +10,7 @@ export const finderProfiles = [
 export const finderNeeds = [
   "setup",
   "licensing",
+  "taxReporting",
   "immigration",
   "contracts",
   "dispute",
@@ -25,6 +26,7 @@ const recommendations: Record<
   foreigner: {
     setup: ["company-setup-closure", "business-legality"],
     licensing: ["business-legality", "company-setup-closure"],
+    taxReporting: ["tax-advisory", "corporate-reporting"],
     immigration: ["immigration", "pt-pma-package"],
     contracts: ["legal-assistance", "dispute-resolution"],
     dispute: ["dispute-resolution", "legal-assistance"],
@@ -32,6 +34,7 @@ const recommendations: Record<
   investor: {
     setup: ["pt-pma-package", "company-setup-closure"],
     licensing: ["business-legality", "pt-pma-package"],
+    taxReporting: ["tax-advisory", "corporate-reporting"],
     immigration: ["immigration", "pt-pma-package"],
     contracts: ["legal-assistance", "business-legality"],
     dispute: ["dispute-resolution", "legal-assistance"],
@@ -39,6 +42,7 @@ const recommendations: Record<
   localBusiness: {
     setup: ["company-setup-closure", "business-legality"],
     licensing: ["business-legality", "company-setup-closure"],
+    taxReporting: ["tax-advisory", "corporate-reporting"],
     immigration: ["immigration", "legal-assistance"],
     contracts: ["legal-assistance", "business-legality"],
     dispute: ["dispute-resolution", "legal-assistance"],
@@ -46,6 +50,7 @@ const recommendations: Record<
   corporation: {
     setup: ["company-setup-closure", "legal-assistance"],
     licensing: ["business-legality", "legal-assistance"],
+    taxReporting: ["corporate-reporting", "tax-advisory"],
     immigration: ["immigration", "legal-assistance"],
     contracts: ["legal-assistance", "business-legality"],
     dispute: ["dispute-resolution", "legal-assistance"],
