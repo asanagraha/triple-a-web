@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" role="img" aria-label="TRIPLE A Legal and Corporate Advisory">
+  <g fill="none" stroke="#B59449" stroke-width="4" stroke-linecap="round">
+    <path d="M10 42 L24 18 L38 42" />
+    <path d="M30 42 L44 18 L58 42" />
+  </g>
+  <text x="72" y="40" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="4" fill="#0F2537">TRIPLE</text>
+  <text x="222" y="40" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#B59449">A</text>
+  <text x="73" y="56" font-family="Helvetica, Arial, sans-serif" font-size="8.5" letter-spacing="2.6" fill="#0F2537">LEGAL &amp; CORPORATE ADVISORY</text>
+</svg>

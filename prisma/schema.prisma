@@ -1,0 +1,150 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+// PostgreSQL (Neon on Vercel). DATABASE_URL is the pooled connection used by
+// the app; DATABASE_URL_UNPOOLED is the direct connection used by `db push`.
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DATABASE_URL_UNPOOLED")
+}
+
+model Inquiry {
+  id            String   @id @default(cuid())
+  name          String
+  email         String
+  phone         String
+  service       String
+  preferredDate String?
+  preferredTime String?
+  message       String
+  locale        String   @default("en")
+  pagePath      String?
+  status        String   @default("new")
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+model Client {
+  id                  String     @id @default(cuid())
+  name                String
+  email               String
+  company             String?
+  accessCodeHash      String?    @unique
+  accessCodeSetAt     DateTime?
+  accessCodeRevokedAt DateTime?
+  createdAt           DateTime   @default(now())
+  updatedAt           DateTime   @updatedAt
+  case                Case?
+  documents           Document[]
+  consultations       Consultation[]
+}
+
+model Case {
+  id           String            @id @default(cuid())
+  clientId     String            @unique
+  client       Client            @relation(fields: [clientId], references: [id], onDelete: Cascade)
+  service      String
+  status       String            @default("document_verification")
+  renewalDate  DateTime?
+  createdAt    DateTime          @default(now())
+  updatedAt    DateTime          @updatedAt
+  steps        CaseStep[]
+  requirements CaseRequirement[]
+}
+
+model CaseStep {
+  id        String   @id @default(cuid())
+  caseId    String
+  case      Case     @relation(fields: [caseId], references: [id], onDelete: Cascade)
+  title     String
+  note      String?
+  status    String   @default("upcoming")
+  position  Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([caseId, position])
+}
+
+model CaseRequirement {
+  id        String   @id @default(cuid())
+  caseId    String
+  case      Case     @relation(fields: [caseId], references: [id], onDelete: Cascade)
+  label     String
+  note      String?
+  status    String   @default("needed")
+  position  Int      @default(0)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([caseId, position])
+}
+
+model Consultation {
+  id          String   @id @default(cuid())
+  clientId    String
+  client      Client   @relation(fields: [clientId], references: [id], onDelete: Cascade)
+  service     String
+  topicKey    String
+  scheduledAt DateTime
+  durationMin Int      @default(45)
+  mode        String   @default("video")
+  status      String   @default("scheduled")
+  lawyer      String
+  reference   String   @unique
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([clientId, scheduledAt])
+}
+
+model Document {
+  id           String   @id @default(cuid())
+  clientId     String
+  client       Client   @relation(fields: [clientId], references: [id], onDelete: Cascade)
+  originalName String
+  storedName   String   @unique
+  mimeType     String
+  size         Int
+  category     String?
+  status       String   @default("in_review")
+  createdAt    DateTime @default(now())
+  file         DocumentFile?
+}
+
+/// File bytes live in their own table so document lists never load them.
+model DocumentFile {
+  documentId String   @id
+  document   Document @relation(fields: [documentId], references: [id], onDelete: Cascade)
+  data       Bytes
+}
+
+/// Article cover images, served publicly from /api/article-images/[id].
+model ArticleImage {
+  id        String   @id @default(cuid())
+  mimeType  String
+  size      Int
+  data      Bytes
+  createdAt DateTime @default(now())
+}
+
+model Article {
+  id          String    @id @default(cuid())
+  slug        String    @unique
+  titleEn     String
+  titleId     String
+  excerptEn   String
+  excerptId   String
+  bodyEn      String
+  bodyId      String
+  categoryEn  String
+  categoryId  String
+  serviceSlug String?
+  imageUrl    String?
+  published   Boolean   @default(false)
+  publishedAt DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}

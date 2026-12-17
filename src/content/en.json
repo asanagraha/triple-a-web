@@ -1,0 +1,1211 @@
+{
+  "meta": {
+    "siteName": "TRIPLE-A Legal & Corporate Advisory",
+    "tagline": "Navigate • Protect • Resolve",
+    "defaultDescription": "Legal and corporate advisory for foreigners, investors, and businesses in Indonesia. Company setup, immigration, licensing, and problem resolution.",
+    "officeBadge": "Bali • Serving clients across Asia",
+    "brandLine": "Navigate • Protect • Resolve"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "ptPma": "PT PMA",
+    "immigration": "Immigration",
+    "resolution": "Resolution",
+    "about": "About",
+    "insights": "Insights",
+    "contact": "Contact",
+    "book": "Book a consultation",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "language": "Language",
+    "skip": "Skip to content",
+    "finder": "Service finder",
+    "portal": "Client portal"
+  },
+  "footer": {
+    "blurb": "One accountable team for company setup, immigration, licensing, and problem resolution in Indonesia.",
+    "explore": "Explore",
+    "services": "Services",
+    "contact": "Contact",
+    "address": "Banjar Anyar, Kediri, Tabanan Regency, Bali 82121",
+    "hours": "Monday–Friday, 09:00–18:00 WIB",
+    "email": "triplealegalandcorporate@gmail.com",
+    "phone": "+62 800 0000 0000",
+    "whatsapp": "+62 800 0000 0001",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "rights": "© {year} TRIPLE-A Legal & Corporate Advisory. All rights reserved.",
+    "disclaimer": "The information on this website is general in nature and does not constitute legal advice for a specific matter."
+  },
+  "common": {
+    "home": "Home",
+    "readMore": "Read more",
+    "viewDetails": "View details",
+    "requestQuote": "Request a quote",
+    "bookConsultation": "Book a consultation",
+    "freeConsultation": "Book a free consultation",
+    "checkEligibility": "Check eligibility",
+    "privateInquiry": "Send a private inquiry",
+    "contactUs": "Contact us",
+    "viewAllServices": "View all services",
+    "startingFrom": "Starting from",
+    "samplePrice": "Estimated fee",
+    "priceNote": "Fees are estimated in USD. Final scope and pricing are confirmed after consultation.",
+    "relatedServices": "Related services",
+    "backToServices": "All services",
+    "allServices": "All services",
+    "filterLabel": "Filter by service area",
+    "needHelp": "Not sure which service fits?",
+    "needHelpBody": "Describe your situation in a short message. We will point you to the right starting point.",
+    "askUs": "Ask the team",
+    "estimateLabel": "Typical timeline",
+    "scopeHeading": "What's included",
+    "processHeading": "How the work moves",
+    "pricingHeading": "Estimated fee",
+    "relatedHeading": "Related services",
+    "onThisPage": "On this page",
+    "discussHeading": "Discuss this scope with the team.",
+    "discussBody": "Tell us your situation. We will confirm the documents, sequence, and timing before any work starts."
+  },
+  "categories": {
+    "company": "Company setup",
+    "immigration": "Immigration",
+    "legality": "Legality",
+    "resolution": "Problem assistance"
+  },
+  "home": {
+    "seoTitle": "Legal & corporate advisory in Indonesia",
+    "hero": {
+      "eyebrow": "Indonesia • Legal & corporate advisory",
+      "title": "Clear legal footing for your next move in Indonesia.",
+      "intro": "TRIPLE-A guides foreign investors, professionals, and local businesses through company setup, immigration, licensing, and disputes — with one team accountable from first question to completion.",
+      "primary": "Book a consultation",
+      "secondary": "Explore services",
+      "note": "A 30-minute introductory consultation, with no obligation to proceed.",
+      "imageAlt": "Abstract navy and gold composition"
+    },
+    "pillars": {
+      "eyebrow": "Navigate • Protect • Resolve",
+      "heading": "Three promises behind every engagement.",
+      "items": [
+        {
+          "title": "Navigate",
+          "body": "We map the requirements, sequence, and risks in plain language, so you know what happens next."
+        },
+        {
+          "title": "Protect",
+          "body": "We build compliance into the process and document each decision, so your position is defensible."
+        },
+        {
+          "title": "Resolve",
+          "body": "When something goes wrong, we move quickly and discreetly to stabilise the situation and find a path forward."
+        }
+      ]
+    },
+    "services": {
+      "eyebrow": "What we do",
+      "heading": "Six services, one coordinated team.",
+      "intro": "Start with the service you need today. We connect the legal, corporate, and immigration work so you do not have to manage separate advisors."
+    },
+    "strengths": {
+      "eyebrow": "Why TRIPLE-A",
+      "heading": "Built for cross-border decisions.",
+      "intro": "Foreign ownership, local licensing, and immigration rarely sit in separate boxes. Our work is organised around how the decisions actually connect.",
+      "items": [
+        {
+          "title": "One accountable team",
+          "body": "Corporate, immigration, and licensing work coordinated under one engagement and one point of contact."
+        },
+        {
+          "title": "Plain-language guidance",
+          "body": "We explain the legal term, the practical consequence, and the decision you need to make."
+        },
+        {
+          "title": "Compliance by design",
+          "body": "Requirements and renewals are mapped early, not discovered at the deadline."
+        },
+        {
+          "title": "Confidential by default",
+          "body": "Sensitive matters are handled with discretion and need-to-know access."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "How it works",
+      "heading": "From first question to completion.",
+      "intro": "A simple sequence, with the scope and cost clear before work begins.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Explore",
+          "body": "Tell us what you are trying to do. We clarify your profile, the activity, and the constraints."
+        },
+        {
+          "number": "02",
+          "title": "Consult",
+          "body": "You receive a clear scope, an estimated timeline, and a fee estimate before work begins."
+        },
+        {
+          "number": "03",
+          "title": "Execute & Track",
+          "body": "We coordinate the steps, keep you informed, and flag renewals before they become urgent."
+        }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "Client stories",
+      "heading": "Trusted with decisions that cross borders.",
+      "intro": "Founders, investors, and growing teams on what it is like to work with one accountable team.",
+      "items": [
+        {
+          "quote": "TRIPLE-A turned a complicated PT PMA into a clear sequence. Every step was explained before it happened, and nothing was left to guesswork.",
+          "name": "Marcus Lindqvist",
+          "role": "Founder, Nordhavn Digital"
+        },
+        {
+          "quote": "They caught a licensing gap our previous advisor missed. The fix was handled quietly and our operations never stopped.",
+          "name": "Nadia Pratama",
+          "role": "Director, Kopi Nusa"
+        },
+        {
+          "quote": "Responsive, precise, and genuinely calm under pressure. Our investor KITAS and company setup were completed as one coordinated process.",
+          "name": "Hannah Park",
+          "role": "Managing Partner, Meridian Capital"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Start with a conversation.",
+      "body": "Share your situation and the outcome you need. We will tell you what is possible, what it depends on, and what it costs.",
+      "primary": "Book a consultation",
+      "secondary": "Contact the team"
+    }
+  },
+  "servicesPage": {
+    "seoTitle": "Services in Indonesia",
+    "eyebrow": "Services",
+    "title": "Support shaped around your next step.",
+    "intro": "From a first company registration to an urgent dispute, every engagement starts with a consultation and a written scope.",
+    "filterLabel": "Filter by service area",
+    "all": "All services",
+    "priceNote": "Fees are starting points in USD. Scope and final pricing are confirmed after consultation.",
+    "empty": "No services match this filter yet.",
+    "ctaHeading": "Not sure where to start?",
+    "ctaBody": "Tell us what you are trying to achieve. We will recommend the shortest sensible path.",
+    "ctaButton": "Ask the team"
+  },
+  "services": {
+    "detail": {
+      "company-setup-closure": {
+        "name": "Company Setup & Closure",
+        "summary": "Set up a local PT correctly, amend it when the business changes, or close it down without leaving loose ends.",
+        "scope": [
+          "Company structure and domicile planning",
+          "Notary deed preparation and coordination",
+          "Ministry of Law approval and company registration",
+          "Tax ID (NPWP) and business registration support",
+          "Deed amendments for shareholders, directors, or capital",
+          "Closure and liquidation coordination"
+        ],
+        "steps": [
+          {
+            "title": "Fit check",
+            "body": "We review ownership, activity, and location to confirm the right structure."
+          },
+          {
+            "title": "Documents",
+            "body": "We prepare the deed and collect the required company information."
+          },
+          {
+            "title": "Registration",
+            "body": "We coordinate notary, ministry, and tax steps in sequence."
+          },
+          {
+            "title": "Handover",
+            "body": "You receive the company documents and a clear list of ongoing obligations."
+          }
+        ],
+        "timeline": "Estimated 3–6 weeks after complete documents, subject to approvals.",
+        "note": "Timelines are estimates only. Requirements depend on business activity and ownership."
+      },
+      "pt-pma-package": {
+        "name": "PT PMA All-in-One",
+        "summary": "A coordinated setup for foreign-owned companies, from deed and approval to tax registration and basic licences.",
+        "scope": [
+          "Notary deed and company establishment",
+          "Ministry of Law approval",
+          "Tax ID (NPWP) and taxpayer registration",
+          "NIB and OSS business registration",
+          "Basic business licences for your activity",
+          "Investor KITAS coordination"
+        ],
+        "steps": [
+          {
+            "title": "Eligibility review",
+            "body": "We confirm ownership, activity, location, and the likely capital requirement."
+          },
+          {
+            "title": "Structure and deed",
+            "body": "The company name, shareholders, directors, and business scope are settled in the deed."
+          },
+          {
+            "title": "Approvals",
+            "body": "We coordinate Ministry of Law approval and the required registrations."
+          },
+          {
+            "title": "Tax and OSS",
+            "body": "Tax registration, NIB, and basic licences are completed for the stated activity."
+          },
+          {
+            "title": "Stay and operate",
+            "body": "We coordinate the investor KITAS and hand over a compliance checklist."
+          }
+        ],
+        "timeline": "Estimated 4–8 weeks after complete documents, depending on activity and approvals.",
+        "note": "Minimum capital, sector rules, and KITAS requirements vary. We confirm them during consultation."
+      },
+      "business-legality": {
+        "name": "Business Licensing & Compliance",
+        "summary": "Keep operating licences, sector permits, and renewals in order as your activity and regulations change.",
+        "scope": [
+          "Licence gap review against current activity",
+          "OSS risk-based licensing support",
+          "Sector and supporting permits",
+          "Renewal calendar and compliance check-ins"
+        ],
+        "steps": [
+          {
+            "title": "Activity review",
+            "body": "We map what the company actually does against the licences it holds."
+          },
+          {
+            "title": "Gap analysis",
+            "body": "Missing, expired, or mismatched licences are listed with priority."
+          },
+          {
+            "title": "Applications",
+            "body": "We prepare and submit the required applications and supporting documents."
+          },
+          {
+            "title": "Renewal rhythm",
+            "body": "You receive a simple calendar for renewals and periodic checks."
+          }
+        ],
+        "timeline": "Estimated 2–6 weeks depending on licence type and issuing authority.",
+        "note": "Sector requirements change. A consultation confirms what applies to your activity today."
+      },
+      "immigration": {
+        "name": "Immigration",
+        "summary": "Business visas, KITAS, KITAP, conversions, and extensions handled with a clear compliance view.",
+        "scope": [
+          "Business and visit visa guidance",
+          "Investor and work KITAS applications",
+          "KITAP applications",
+          "Status conversions and extensions",
+          "Sponsor and compliance checks"
+        ],
+        "steps": [
+          {
+            "title": "Profile check",
+            "body": "We review your purpose of stay, sponsor, role, and family situation."
+          },
+          {
+            "title": "Pathway",
+            "body": "We recommend the permit that fits the activity and explain the trade-offs."
+          },
+          {
+            "title": "Application",
+            "body": "Documents are prepared, checked, and submitted in the correct sequence."
+          },
+          {
+            "title": "Stay compliant",
+            "body": "We flag reporting, extension, and conversion deadlines before they arrive."
+          }
+        ],
+        "timeline": "Estimated 2–8 weeks depending on permit type and approval.",
+        "note": "Processing times are controlled by the immigration authorities and cannot be guaranteed."
+      },
+      "legal-assistance": {
+        "name": "Legal Assistance",
+        "summary": "Contract drafting and review, corporate retainer support, and regulatory advice for day-to-day decisions.",
+        "scope": [
+          "Contract drafting, review, and negotiation support",
+          "Corporate secretarial and governance advice",
+          "Regulatory and policy interpretation",
+          "Ongoing retainer support"
+        ],
+        "steps": [
+          {
+            "title": "Context",
+            "body": "We understand the commercial goal and the risk you are trying to manage."
+          },
+          {
+            "title": "Review",
+            "body": "Documents and obligations are reviewed against the applicable rules."
+          },
+          {
+            "title": "Advice",
+            "body": "You receive practical options, with the trade-offs stated plainly."
+          },
+          {
+            "title": "Implementation",
+            "body": "We help put the chosen approach into the contract or internal process."
+          }
+        ],
+        "timeline": "Scope-based. Urgent reviews can be prioritised.",
+        "note": "This service provides advisory support, not a guarantee of any commercial outcome."
+      },
+      "dispute-resolution": {
+        "name": "Problem Resolution",
+        "summary": "A fast, discreet response to business disputes, licence issues, and immigration problems.",
+        "scope": [
+          "Situation assessment and risk mapping",
+          "Negotiation and mediation support",
+          "Licence and immigration remediation",
+          "Escalation planning and coordination"
+        ],
+        "steps": [
+          {
+            "title": "Confidential intake",
+            "body": "A focused conversation establishes the facts, deadlines, and immediate exposure."
+          },
+          {
+            "title": "Rapid assessment",
+            "body": "We map the options, likely consequences, and what should happen first."
+          },
+          {
+            "title": "Stabilise",
+            "body": "We act to contain the issue and protect documents, relationships, and position."
+          },
+          {
+            "title": "Resolve",
+            "body": "Negotiation, remediation, or escalation is coordinated to a defined endpoint."
+          }
+        ],
+        "timeline": "Immediate intake. Resolution timing depends on the matter.",
+        "note": "No outcome can be guaranteed. We explain the options and risks before you commit."
+      }
+    }
+  },
+  "ptPma": {
+    "seoTitle": "PT PMA setup for foreign investors",
+    "hero": {
+      "eyebrow": "PT PMA",
+      "title": "Your Indonesian company, set up as one coordinated process.",
+      "intro": "PT PMA is a foreign-owned limited liability company. We coordinate the deed, approvals, tax registration, business licensing, and investor stay so the pieces fit together.",
+      "primary": "Book a free PT PMA consultation",
+      "secondary": "See what is included"
+    },
+    "whatIs": {
+      "heading": "What PT PMA means",
+      "paragraphs": [
+        "PT PMA (Penanaman Modal Asing) is the company form used by foreign investors to operate a limited liability company in Indonesia.",
+        "The structure, minimum capital, and permitted activities depend on your sector and ownership plan. We confirm these before drafting begins, so the company is built for the business you intend to run."
+      ]
+    },
+    "included": {
+      "heading": "What the package covers",
+      "intro": "One coordinated workstream, with each step prepared in the right order.",
+      "items": [
+        {
+          "name": "Notary deed",
+          "body": "Company name, shareholders, directors, capital, and business scope recorded in the deed."
+        },
+        {
+          "name": "Ministry of Law approval",
+          "body": "The legal entity approval that gives the company its official status."
+        },
+        {
+          "name": "Tax ID (NPWP)",
+          "body": "Tax registration for the company and the appointments required to operate."
+        },
+        {
+          "name": "NIB and OSS",
+          "body": "Business registration through the national OSS system, matched to your activity code."
+        },
+        {
+          "name": "Basic business licences",
+          "body": "The standard licences tied to your declared activity, with sector requirements flagged."
+        },
+        {
+          "name": "Investor KITAS",
+          "body": "Coordination of the investor stay permit so the company and the person are aligned."
+        }
+      ]
+    },
+    "process": {
+      "heading": "The setup, step by step",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Consultation",
+          "body": "We confirm the activity, ownership, location, and who needs to stay in Indonesia."
+        },
+        {
+          "number": "02",
+          "title": "Structure",
+          "body": "We settle the company profile, capital plan, and document checklist."
+        },
+        {
+          "number": "03",
+          "title": "Deed and approval",
+          "body": "The notary deed is prepared and the company approval is submitted."
+        },
+        {
+          "number": "04",
+          "title": "Tax and licences",
+          "body": "NPWP, NIB, OSS, and basic licences are completed for the declared activity."
+        },
+        {
+          "number": "05",
+          "title": "Investor stay",
+          "body": "The investor KITAS is coordinated and the handover checklist is explained."
+        }
+      ]
+    },
+    "pricing": {
+      "heading": "A clear starting point",
+      "priceLabel": "Estimated starting fee",
+      "note": "Final scope and pricing depend on activity, ownership, location, and licence requirements.",
+      "cta": "Book a free PT PMA consultation",
+      "secondary": "Ask a question first"
+    },
+    "checkFirst": {
+      "heading": "What we confirm first",
+      "intro": "These points shape the structure, cost, and timeline. We resolve them before any filing.",
+      "items": [
+        "Who the shareholders are and how much each will hold",
+        "The exact business activity and its classification",
+        "Where the company and its operations will sit",
+        "The capital plan and how it will be funded",
+        "Which expatriates need to work in Indonesia"
+      ]
+    },
+    "disclaimer": "Estimates only. Approvals and processing times rest with the relevant authorities.",
+    "cta": {
+      "heading": "Build the company around the business you intend to run.",
+      "body": "Start with a free consultation. We will outline the structure, the documents, and the realistic sequence.",
+      "primary": "Book a free PT PMA consultation",
+      "secondary": "Explore related services"
+    }
+  },
+  "immigration": {
+    "seoTitle": "Immigration & visa support",
+    "hero": {
+      "eyebrow": "Immigration",
+      "title": "Stay, work, and build in Indonesia — compliantly.",
+      "intro": "Visas and stay permits are connected to your company, your role, and your family. We keep the permit, the sponsor, and the business records consistent.",
+      "primary": "Check eligibility",
+      "secondary": "Contact the team"
+    },
+    "pathways": {
+      "heading": "Immigration pathways we support",
+      "intro": "The right permit depends on why you are in Indonesia and what you will do here.",
+      "items": [
+        {
+          "name": "Visit and business visas",
+          "body": "Short stays for meetings, exploration, or a first visit, with the conditions explained."
+        },
+        {
+          "name": "Investor KITAS",
+          "body": "For foreign shareholders or directors who need to stay while the company operates."
+        },
+        {
+          "name": "Work KITAS",
+          "body": "For foreign employees, with the sponsor, position, and reporting obligations aligned."
+        },
+        {
+          "name": "KITAP",
+          "body": "Long-term stay for those who meet the specific eligibility requirements."
+        },
+        {
+          "name": "Extensions and conversions",
+          "body": "Renewals, status changes, and family permits handled before deadlines become problems."
+        }
+      ]
+    },
+    "eligibility": {
+      "heading": "What we check",
+      "intro": "A short profile review prevents most avoidable delays.",
+      "items": [
+        "Purpose of stay and the activities you will actually perform",
+        "Sponsor or employer and their compliance position",
+        "Company ownership and the role you hold",
+        "Family members travelling with you",
+        "Current permit status and upcoming deadlines"
+      ]
+    },
+    "process": {
+      "heading": "How an application runs",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Profile",
+          "body": "We review your situation, sponsor, and timeline."
+        },
+        {
+          "number": "02",
+          "title": "Pathway",
+          "body": "We recommend the permit and explain the conditions."
+        },
+        {
+          "number": "03",
+          "title": "Documents",
+          "body": "The checklist is prepared and checked before submission."
+        },
+        {
+          "number": "04",
+          "title": "Stay on track",
+          "body": "Approvals, reporting, and renewal dates are tracked with you."
+        }
+      ]
+    },
+    "note": "Processing times are estimates controlled by the immigration authorities. Approval is never guaranteed.",
+    "cta": {
+      "heading": "Get the permit right the first time.",
+      "body": "Tell us your purpose of stay and who you work with. We will map the realistic pathway and the documents involved.",
+      "primary": "Check eligibility",
+      "secondary": "See immigration as a service"
+    }
+  },
+  "resolution": {
+    "seoTitle": "Legal assistance & dispute resolution",
+    "hero": {
+      "eyebrow": "Assistance & Resolution",
+      "title": "When a problem needs a discreet, experienced hand.",
+      "intro": "Disputes, licence problems, and immigration issues rarely improve with delay. We assess quickly, contain the exposure, and pursue a practical resolution.",
+      "primary": "Send a private inquiry",
+      "secondary": "Understand our approach"
+    },
+    "situations": {
+      "heading": "Where we step in",
+      "intro": "Early involvement usually creates more options than waiting for the issue to escalate.",
+      "items": [
+        {
+          "name": "Business disputes",
+          "body": "Partner disagreements, unpaid obligations, and performance issues that threaten operations."
+        },
+        {
+          "name": "Contract and supplier problems",
+          "body": "Breach, termination, and negotiation support when a commercial relationship breaks down."
+        },
+        {
+          "name": "Licence and compliance issues",
+          "body": "Gaps, suspensions, or mismatches that put the company's ability to operate at risk."
+        },
+        {
+          "name": "Immigration exposure",
+          "body": "Overstays, sponsor problems, and permit conditions that need urgent remediation."
+        }
+      ]
+    },
+    "approach": {
+      "heading": "How we work",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Listen",
+          "body": "A confidential intake establishes the facts, documents, deadlines, and immediate risk."
+        },
+        {
+          "number": "02",
+          "title": "Assess",
+          "body": "We map the realistic options, likely consequences, and the cost of each route."
+        },
+        {
+          "number": "03",
+          "title": "Contain",
+          "body": "We act first on what protects your position, records, and relationships."
+        },
+        {
+          "number": "04",
+          "title": "Resolve",
+          "body": "Negotiation, remediation, or escalation is coordinated to a defined endpoint."
+        }
+      ]
+    },
+    "discretion": {
+      "heading": "Discretion is part of the service",
+      "paragraphs": [
+        "Sensitive matters are handled on a need-to-know basis. Access to files and details is limited to the people working on the matter.",
+        "We agree communication channels and reporting rhythm at the start, so you are not left guessing who knows what.",
+        "Sensitive files are shared through a restricted channel, and access is limited to the team working on the matter."
+      ]
+    },
+    "note": "No outcome can be guaranteed. We explain the options, risks, and likely cost before you commit.",
+    "cta": {
+      "heading": "A private conversation is the first step.",
+      "body": "Tell us what happened and what deadline you are facing. We will tell you whether we can help and what to do next.",
+      "primary": "Send a private inquiry",
+      "secondary": "Contact the team"
+    }
+  },
+  "about": {
+    "seoTitle": "About the firm",
+    "hero": {
+      "eyebrow": "About TRIPLE-A",
+      "title": "One team for the legal and practical sides of business.",
+      "intro": "TRIPLE-A Legal & Corporate Advisory supports foreigners, international investors, corporations, and local businesses in Indonesia. Navigate, protect, resolve — in that order.",
+      "primary": "Meet the team",
+      "secondary": "See our services"
+    },
+    "profile": {
+      "heading": "Who we are",
+      "paragraphs": [
+        "Cross-border business decisions rarely arrive one at a time. A company setup raises immigration questions; a licence renewal affects operations; a dispute can touch both.",
+        "TRIPLE-A is built as a one-stop advisory practice for those connected decisions. We coordinate company, immigration, licensing, and resolution work under one engagement.",
+        "Our team works across corporate, immigration, licensing, and dispute work, so one decision is never treated in isolation from the others."
+      ]
+    },
+    "stats": {
+      "heading": "Trusted by businesses across Asia",
+      "items": [
+        {
+          "number": "150+",
+          "label": "Companies served"
+        },
+        {
+          "number": "25+",
+          "label": "Industry sectors"
+        },
+        {
+          "number": "8",
+          "label": "Years experience"
+        },
+        {
+          "number": "95%",
+          "label": "Client retention"
+        }
+      ]
+    },
+    "founders": {
+      "heading": "The founding team",
+      "intro": "Three practitioners who built TRIPLE-A around one principle: clients should not have to coordinate several advisers themselves.",
+      "note": "Profiles are deliberately limited. Only first names and roles are shown; full identities, credentials, and references are shared privately during a consultation.",
+      "cardTag": "Confidential profile",
+      "items": [
+        {
+          "name": "Akira",
+          "role": "Founding Principal — Strategy & Concept",
+          "bio": "Shapes the firm's service architecture and the path a client follows from first question to completion. Akira translates a cross-border objective into one coordinated plan across company, immigration, licensing, and resolution work, and keeps the engagement accountable to that plan."
+        },
+        {
+          "name": "Alit",
+          "role": "Lawyer — Legal Consulting Team",
+          "bio": "Reviews contracts, corporate documents, and compliance positions. Alit aligns the legal analysis with the commercial goal, coordinates with notaries and counterparties, and prepares each file so the client's position is defensible."
+        },
+        {
+          "name": "Agus",
+          "role": "Licensing Consultant",
+          "bio": "Maps business activity codes and closes licensing gaps. Agus prepares OSS, NIB, and sector permit applications, tracks renewals, and keeps the compliance calendar current as the business changes."
+        }
+      ]
+    },
+    "values": {
+      "heading": "What you can expect",
+      "items": [
+        {
+          "title": "Confidentiality",
+          "body": "Matters are discussed with the people who need to know, not the whole market."
+        },
+        {
+          "title": "Plain language",
+          "body": "Legal terms are explained, not used as a shield. You should understand the decision in front of you."
+        },
+        {
+          "title": "One-stop commitment",
+          "body": "We coordinate the connected workstreams instead of handing you between advisors."
+        },
+        {
+          "title": "Accountability",
+          "body": "Scope, assumptions, and next steps are written down before work starts."
+        }
+      ]
+    },
+    "faq": {
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "question": "What makes TRIPLE-A different from other legal firms?",
+          "answer": "We coordinate corporate, immigration, licensing, and resolution work under one engagement. You don't need to manage multiple advisors or explain your situation repeatedly."
+        },
+        {
+          "question": "Do you work with foreign investors only?",
+          "answer": "We work with both foreign and local businesses. Our focus is on cross-border matters, but local companies often need the same coordination of legal and practical advice."
+        },
+        {
+          "question": "How do you handle urgent matters?",
+          "answer": "We prioritise urgent matters and can often start within 24 hours. We'll be clear about the timeline and what's needed from you at each step."
+        },
+        {
+          "question": "Can you guarantee specific outcomes?",
+          "answer": "No outcome can be guaranteed. We explain the options, risks, and likely costs before you commit, so you can make an informed decision."
+        }
+      ]
+    },
+    "oneStop": {
+      "heading": "One-stop, in practice",
+      "paragraphs": [
+        "A typical engagement might begin with a PT PMA setup, continue with an investor KITAS, and later include a licence renewal. Each step is scoped, but the context stays with one team.",
+        "Where a matter needs specialist counsel, we say so early. Coordination is not the same as pretending to cover every field."
+      ]
+    },
+    "cta": {
+      "heading": "Meet the team behind the work.",
+      "body": "Book a consultation to discuss your situation and the right starting point.",
+      "primary": "Book a consultation",
+      "secondary": "Contact the team"
+    }
+  },
+  "contact": {
+    "seoTitle": "Contact & consultation",
+    "hero": {
+      "eyebrow": "Contact",
+      "title": "Start with a conversation.",
+      "intro": "Tell us what you are trying to achieve and what is blocking it. We will respond with a clear next step, not a sales script.",
+      "primary": "Email the team",
+      "secondary": "See our services"
+    },
+    "channels": {
+      "heading": "Reach us",
+      "emailLabel": "Email",
+      "emailValue": "triplealegalandcorporate@gmail.com",
+      "phoneLabel": "Phone",
+      "phoneValue": "+62 800 0000 0000",
+      "whatsappLabel": "WhatsApp",
+      "whatsappValue": "+62 800 0000 0001",
+      "addressLabel": "Office",
+      "addressValue": "Banjar Anyar, Kediri, Tabanan Regency, Bali 82121",
+      "hoursLabel": "Hours",
+      "hoursValue": "Monday–Friday, 09:00–18:00 WIB",
+      "note": "We reply to every inquiry within one business day. If a deadline is already running, include it in your first message."
+    },
+    "whatNext": {
+      "heading": "What happens next",
+      "steps": [
+        {
+          "title": "We read your message",
+          "body": "One person reviews the context and identifies the right service lead."
+        },
+        {
+          "title": "We ask only what matters",
+          "body": "A short reply confirms your situation and any urgent deadline."
+        },
+        {
+          "title": "You receive a clear next step",
+          "body": "A consultation time, a document list, or a straightforward referral if we are not the right fit."
+        }
+      ]
+    },
+    "map": {
+      "heading": "Visit the office",
+      "description": "Banjar Anyar · Kediri · Tabanan Regency, Bali 82121"
+    },
+    "bookingNote": "Send a request below. The team confirms consultation times by email or WhatsApp.",
+    "cta": {
+      "heading": "Prefer to write first?",
+      "body": "Send a short summary of your situation. Include the service area and any deadline you are facing.",
+      "button": "Email triplealegalandcorporate@gmail.com"
+    }
+  },
+  "privacy": {
+    "eyebrow": "Privacy",
+    "title": "Privacy Policy",
+    "updated": "Last updated: December 2026",
+    "banner": "This policy applies to the TRIPLE-A website and client portal.",
+    "intro": "This policy explains how TRIPLE-A collects, uses, and protects personal information when you contact us or use the client portal.",
+    "sections": [
+      {
+        "heading": "Who we are",
+        "paragraphs": [
+          "TRIPLE-A Legal & Corporate Advisory provides legal and corporate advisory services in Indonesia.",
+          "For privacy requests, contact triplealegalandcorporate@gmail.com."
+        ]
+      },
+      {
+        "heading": "Information we collect",
+        "paragraphs": [
+          "We collect the details you choose to provide, such as your name, email address, phone number, company details, and a description of your inquiry.",
+          "If you use the client portal, we also process the documents and messages you share with the team handling your matter.",
+          "We collect only the information needed to respond to an inquiry, assess a matter, or deliver an engagement."
+        ]
+      },
+      {
+        "heading": "How information is used",
+        "paragraphs": [
+          "Information is used to respond to inquiries, confirm scope, deliver services, maintain records, and meet legal or regulatory obligations.",
+          "We do not sell personal information or use it for unrelated marketing without your consent."
+        ]
+      },
+      {
+        "heading": "Storage and retention",
+        "paragraphs": [
+          "Access to client information is limited to the people who need it to handle the matter.",
+          "Records are kept for as long as needed for the engagement, our professional obligations, and applicable law, then deleted or anonymised."
+        ]
+      },
+      {
+        "heading": "Sharing",
+        "paragraphs": [
+          "Information may be shared with professional advisers, notaries, translators, and service providers who support an engagement, subject to confidentiality and need-to-know access.",
+          "We may disclose information where required by law or a competent authority."
+        ]
+      },
+      {
+        "heading": "Cookies and analytics",
+        "paragraphs": [
+          "The website uses essential cookies to keep the client portal session secure. We do not use advertising cookies.",
+          "You can control or remove cookies through your browser settings. Removing essential cookies may sign you out of the portal."
+        ]
+      },
+      {
+        "heading": "Your rights",
+        "paragraphs": [
+          "Subject to applicable law, you may ask what information we hold about you, request a correction, or ask for deletion.",
+          "Requests can be sent to triplealegalandcorporate@gmail.com. We may need to verify your identity before acting on a request."
+        ]
+      },
+      {
+        "heading": "Contact",
+        "paragraphs": [
+          "Privacy questions: triplealegalandcorporate@gmail.com.",
+          "Banjar Anyar, Kediri, Tabanan Regency, Bali 82121."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "eyebrow": "Terms",
+    "title": "Terms of Use",
+    "updated": "Last updated: December 2026",
+    "banner": "These terms govern the use of the TRIPLE-A website and client portal.",
+    "intro": "These terms explain the rules for using this website and the client portal. They do not create a client relationship or replace a written engagement.",
+    "sections": [
+      {
+        "heading": "Use of this website",
+        "paragraphs": [
+          "You may use this website for lawful purposes and in a way that does not interfere with its operation or the access of other users.",
+          "Content, features, and service descriptions may be updated as the practice and applicable rules change."
+        ]
+      },
+      {
+        "heading": "No legal advice",
+        "paragraphs": [
+          "Content on this website is general information. It is not legal, tax, immigration, or investment advice for a specific situation.",
+          "A client relationship begins only through a written engagement confirmed by TRIPLE-A. Do not act on this content without advice specific to your matter."
+        ]
+      },
+      {
+        "heading": "Services and fees",
+        "paragraphs": [
+          "Service descriptions and fee estimates are indicative. Any figure shown is a starting point in USD and is not a quotation.",
+          "Scope, availability, and final pricing are confirmed after a consultation and in writing."
+        ]
+      },
+      {
+        "heading": "Client portal",
+        "paragraphs": [
+          "Access codes are personal and must not be shared. Notify the team immediately if you believe your code has been used without authorisation.",
+          "Documents shared through the portal remain confidential and may be used only for the engagement they relate to."
+        ]
+      },
+      {
+        "heading": "Intellectual property",
+        "paragraphs": [
+          "The TRIPLE-A name, logo, and site content are owned by TRIPLE-A or used with permission. No licence is granted for reuse without written consent.",
+          "Third-party trademarks remain the property of their owners."
+        ]
+      },
+      {
+        "heading": "Confidentiality",
+        "paragraphs": [
+          "We handle client information with discretion and restrict access to the team working on the matter.",
+          "Please avoid sending identity documents or sensitive files through ordinary email before a secure channel has been agreed."
+        ]
+      },
+      {
+        "heading": "Liability",
+        "paragraphs": [
+          "To the extent permitted by applicable law, TRIPLE-A is not liable for indirect or consequential loss arising from use of this website.",
+          "Nothing in these terms excludes liability that cannot lawfully be excluded."
+        ]
+      },
+      {
+        "heading": "Governing law",
+        "paragraphs": [
+          "These terms are governed by the laws of the Republic of Indonesia, and disputes are subject to the courts of Jakarta."
+        ]
+      },
+      {
+        "heading": "Contact",
+        "paragraphs": [
+          "Questions about these terms: triplealegalandcorporate@gmail.com."
+        ]
+      }
+    ]
+  },
+  "insights": {
+    "seoTitle": "Insights",
+    "index": {
+      "eyebrow": "Insights",
+      "title": "Practical notes for cross-border decisions.",
+      "intro": "Short explainers on company setup, immigration, licensing, and problem resolution in Indonesia.",
+      "sampleNote": "Practical insights from the TRIPLE-A team.",
+      "empty": "No published articles yet."
+    },
+    "detail": {
+      "back": "All insights",
+      "sampleBanner": "This article provides general information and is not legal advice for a specific matter.",
+      "publishedLabel": "Published",
+      "readingTimeLabel": "min read",
+      "relatedHeading": "Keep exploring",
+      "relatedServices": "Related services",
+      "ctaHeading": "Have a question this article does not answer?",
+      "ctaBody": "A short consultation is usually faster than guessing. Tell us what you are dealing with.",
+      "ctaButton": "Book a consultation"
+    },
+    "items": {
+      "pt-pma-preparation": {
+        "title": "PT PMA explained: what foreign investors should prepare",
+        "excerpt": "The company form, the people involved, and the decisions to settle before the deed is drafted.",
+        "category": "Company setup",
+        "body": [
+          "PT PMA is the limited liability company form used by foreign investors in Indonesia. Before the deed is drafted, the ownership plan, business activity, location, and capital structure need to be consistent.",
+          "The practical preparation is less about collecting every document at once and more about deciding the structure. Who holds shares, who sits as director, and who will actually live in Indonesia all affect the filings that follow.",
+          "This article outlines the categories to review. Requirements depend on the sector and current rules, so confirm the specifics before committing to a structure."
+        ]
+      },
+      "kitas-or-kitap": {
+        "title": "KITAS or KITAP? Understanding your stay options",
+        "excerpt": "A plain-language look at temporary and permanent stay permits, and why the sponsor matters.",
+        "category": "Immigration",
+        "body": [
+          "KITAS is a temporary stay permit; KITAP is a permanent stay permit. The right option depends on your purpose of stay, your sponsor, and how long you intend to remain in Indonesia.",
+          "The permit is connected to the work you do and the entity that sponsors you. A mismatch between the permit and the actual role can create problems later, even if the application was approved.",
+          "This article is an introduction only. Eligibility and document requirements change, so confirm your pathway before applying."
+        ]
+      },
+      "first-steps-in-a-dispute": {
+        "title": "When a business dispute starts: first steps to protect your position",
+        "excerpt": "What to preserve, what to avoid, and how to create room for a practical resolution.",
+        "category": "Problem resolution",
+        "body": [
+          "The first days of a dispute often determine how many options remain later. Preserve the contract, correspondence, payment records, and evidence of performance before anything is deleted or rewritten.",
+          "Avoid informal promises or admissions made under pressure. A short, factual response that reserves your position is usually safer than a detailed argument written in haste.",
+          "This article is general information. Urgent matters should be assessed with advice specific to the facts and deadlines involved."
+        ]
+      }
+    }
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "This page could not be found.",
+    "body": "The link may be outdated, or the page may have moved.",
+    "button": "Back to home"
+  },
+  "finder": {
+    "seoTitle": "Service finder",
+    "eyebrow": "Service finder",
+    "title": "Find the right starting point.",
+    "intro": "Three short steps, no account needed. You will get a suggested service, a likely process, and a clear next step.",
+    "stepLabel": "Step {current} of {total}",
+    "stepNames": [
+      "Your profile",
+      "Your need",
+      "Suggested services"
+    ],
+    "profileQuestion": "Which best describes you?",
+    "needQuestion": "What do you need help with?",
+    "profiles": {
+      "foreigner": {
+        "label": "Foreign professional or resident",
+        "description": "You live in Indonesia or plan to."
+      },
+      "investor": {
+        "label": "Foreign investor or founder",
+        "description": "You are setting up or funding a company."
+      },
+      "localBusiness": {
+        "label": "Local business owner",
+        "description": "You run a business in Indonesia."
+      },
+      "corporation": {
+        "label": "Corporation or in-house team",
+        "description": "You need ongoing legal support."
+      }
+    },
+    "needs": {
+      "setup": "Set up or close a company",
+      "licensing": "Licences and compliance",
+      "immigration": "Visas and stay permits",
+      "contracts": "Contracts and legal advice",
+      "dispute": "A dispute or urgent problem"
+    },
+    "back": "Back",
+    "continue": "Continue",
+    "showResult": "See suggestion",
+    "startOver": "Start over",
+    "resultTitle": "Suggested starting point",
+    "resultIntro": "Based on your answers, start with these services. A consultation confirms scope, documents, and timing.",
+    "recommended": "Recommended",
+    "viewService": "View service",
+    "book": "Book a consultation",
+    "browseAll": "Browse all services",
+    "disclaimer": "This tool is a guide, not legal advice. Requirements depend on your activity, ownership, and current regulations.",
+    "empty": "No service matches this combination yet. Ask the team and we will point you to the right starting point."
+  },
+  "booking": {
+    "eyebrow": "Consultation request",
+    "title": "Tell us what you need.",
+    "intro": "Send a short request and we reply with a clear next step. The introductory consultation is free of charge.",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone or WhatsApp",
+    "service": "Service",
+    "servicePlaceholder": "Choose a service",
+    "preferredDate": "Preferred date",
+    "preferredTime": "Preferred time",
+    "message": "What is happening?",
+    "messageHint": "Include your role, the entity, and any deadline. Do not paste passport or ID numbers.",
+    "privacy": "Your details are used only to follow up on this consultation request.",
+    "submit": "Send request",
+    "sending": "Sending...",
+    "success": "Request received. The team will contact you within one business day.",
+    "error": "We could not save the request. Check the fields and try again.",
+    "invalid": "Check the highlighted fields and try again.",
+    "rateLimited": "Too many requests. Please wait a few minutes.",
+    "honeypot": "Leave this field empty"
+  },
+  "whatsapp": {
+    "label": "Chat on WhatsApp",
+    "message": "Hello TRIPLE-A, I would like to ask about this page: {url}"
+  },
+  "portal": {
+    "seoTitle": "Client portal",
+    "login": {
+      "eyebrow": "Client portal",
+      "title": "Track your matter.",
+      "intro": "Enter the access code shared by the team. The code is personal and can be revoked.",
+      "codeLabel": "Access code",
+      "submit": "Open portal",
+      "submitting": "Checking...",
+      "invalid": "That code is not valid, has been revoked, or has expired.",
+      "rate": "Too many attempts. Try again in a few minutes.",
+      "help": "Lost your code? Contact the team.",
+      "securityNote": "Your access code is personal. Contact the team if you need a new one."
+    },
+    "dashboard": {
+      "eyebrow": "Client portal",
+      "welcome": "Welcome, {name}.",
+      "serviceLabel": "Service",
+      "statusLabel": "Current status",
+      "renewalLabel": "Renewal date",
+      "noRenewal": "No renewal date recorded",
+      "timelineHeading": "Progress",
+      "requirementsHeading": "Requested files",
+      "requirementsIntro": "Files the team needs from you to keep this matter moving.",
+      "requirementsEmpty": "No files have been requested right now.",
+      "requirementStatuses": {
+        "needed": "To send",
+        "received": "Received",
+        "verified": "Verified"
+      },
+      "uploadRequestLabel": "Which file are you sending?",
+      "uploadRequestGeneral": "Another document",
+      "uploadRequestHint": "Choose the requested file so the team can match it to the right item.",
+      "documentsHeading": "Documents",
+      "documentsEmpty": "No documents uploaded yet.",
+      "uploadHeading": "Upload a document",
+      "uploadHint": "PDF, JPG, or PNG. Maximum 4 MB.",
+      "uploadButton": "Upload",
+      "uploading": "Uploading...",
+      "uploadSuccess": "File uploaded.",
+      "uploadError": "Upload failed. Check the file type and size.",
+      "fileMissing": "Choose a file first.",
+      "fileTooLarge": "The file is larger than 4 MB.",
+      "fileType": "Only PDF, JPG, or PNG files are accepted.",
+      "logout": "Sign out",
+      "download": "Download",
+      "uploaded": "Uploaded",
+      "confidential": "Confidential. Only you and the TRIPLE-A team can access this file.",
+      "noCase": "No active matter is linked yet.",
+      "statuses": {
+        "documentVerification": "Document verification",
+        "notaryProcess": "Notary process",
+        "approval": "Approval",
+        "completed": "Completed"
+      },
+      "backHome": "Back to website",
+      "historyHeading": "Consultation history",
+      "historyIntro": "Every session, decision, and next step in one place.",
+      "historyEmpty": "No consultations recorded yet.",
+      "dateLabel": "Date",
+      "modeLabel": "Format",
+      "summaryLabel": "Summary",
+      "documentsCount": "{count} documents",
+      "historyTypes": {
+        "consultation": "Consultation",
+        "documentReview": "Document review",
+        "filing": "Filing update"
+      },
+      "historyModes": {
+        "video": "Video call",
+        "office": "In person",
+        "written": "Written advice"
+      },
+      "tabs": {
+        "overview": "Overview",
+        "history": "Consultations",
+        "documents": "Documents"
+      },
+      "nextConsultation": "Next consultation",
+      "nextConsultationEmpty": "No upcoming consultation scheduled.",
+      "bookFollowUp": "Request a follow-up",
+      "viewDetail": "View detail",
+      "documentsIntro": "Files shared between you and the TRIPLE-A team.",
+      "documentStatusLabel": "Status",
+      "documentsVerified": "Verified",
+      "documentsInReview": "In review",
+      "documentsNeeded": "Action needed",
+      "uploadSecurity": "Files are visible only to you and the team handling your matter.",
+      "consultationStatuses": {
+        "completed": "Completed",
+        "scheduled": "Scheduled",
+        "cancelled": "Cancelled"
+      },
+      "modes": {
+        "video": "Video call",
+        "office": "Office meeting",
+        "phone": "Phone call"
+      },
+      "topics": {
+        "structure": "Company structure & ownership",
+        "documents": "Document review & notary preparation",
+        "approval": "Approval follow-up",
+        "licensing": "Licensing & compliance check",
+        "immigration": "Immigration planning",
+        "dispute": "Dispute strategy session"
+      },
+      "detail": {
+        "heading": "Consultation detail",
+        "reference": "Reference",
+        "date": "Date",
+        "time": "Time",
+        "duration": "Duration",
+        "mode": "Format",
+        "service": "Service",
+        "status": "Status",
+        "with": "With",
+        "minutes": "min",
+        "close": "Close",
+        "agenda": "Agenda",
+        "agendaBody": "Review of the current position, open questions, and the next steps agreed with the team.",
+        "nextStep": "Next step",
+        "nextStepCompleted": "The follow-up items are already in progress.",
+        "nextStepScheduled": "Prepare the documents listed in your portal before the session.",
+        "nextStepCancelled": "This session was cancelled. Request a new time when you are ready."
+      }
+    }
+  }
+}

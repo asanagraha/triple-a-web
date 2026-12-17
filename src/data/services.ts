@@ -1,0 +1,81 @@
+export const serviceCategories = [
+  "company",
+  "immigration",
+  "legality",
+  "resolution",
+] as const;
+
+export type ServiceCategory = (typeof serviceCategories)[number];
+
+export type ServiceSlug =
+  | "company-setup-closure"
+  | "pt-pma-package"
+  | "business-legality"
+  | "immigration"
+  | "legal-assistance"
+  | "dispute-resolution";
+
+export type Service = {
+  slug: ServiceSlug;
+  category: ServiceCategory;
+  /** Sample starting price in USD. Format only through formatPrice(). */
+  startingPrice: number;
+  related: ServiceSlug[];
+};
+
+export const services: readonly Service[] = [
+  {
+    slug: "company-setup-closure",
+    category: "company",
+    startingPrice: 1200,
+    related: ["business-legality", "legal-assistance"],
+  },
+  {
+    slug: "pt-pma-package",
+    category: "company",
+    startingPrice: 2500,
+    related: ["immigration", "business-legality"],
+  },
+  {
+    slug: "business-legality",
+    category: "legality",
+    startingPrice: 900,
+    related: ["company-setup-closure", "pt-pma-package"],
+  },
+  {
+    slug: "immigration",
+    category: "immigration",
+    startingPrice: 700,
+    related: ["pt-pma-package", "dispute-resolution"],
+  },
+  {
+    slug: "legal-assistance",
+    category: "legality",
+    startingPrice: 600,
+    related: ["company-setup-closure", "immigration", "dispute-resolution"],
+  },
+  {
+    slug: "dispute-resolution",
+    category: "resolution",
+    startingPrice: 1000,
+    related: ["legal-assistance"],
+  },
+] as const;
+
+export function isServiceCategory(value: string): value is ServiceCategory {
+  return (serviceCategories as readonly string[]).includes(value);
+}
+
+export function isServiceSlug(value: string): value is ServiceSlug {
+  return services.some((service) => service.slug === value);
+}
+
+export function getService(slug: string): Service | undefined {
+  return services.find((service) => service.slug === slug);
+}
+
+export function getRelatedServices(service: Service): Service[] {
+  return service.related
+    .map((slug) => getService(slug))
+    .filter((item): item is Service => Boolean(item));
+}

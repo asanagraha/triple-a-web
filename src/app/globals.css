@@ -1,0 +1,351 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #0f2537;
+  --color-navy-soft: #18344c;
+  --color-gold: #b59449;
+  --color-gold-soft: #d8c08a;
+  --color-mist: #f8fafc;
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-playfair);
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out-soft: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-mist font-sans text-navy antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.012em;
+  }
+
+  ::selection {
+    background-color: #b59449;
+    color: #0f2537;
+  }
+
+  :focus-visible {
+    outline: 2px solid #b59449;
+    outline-offset: 3px;
+  }
+
+  /* Keep every lucide icon on the same hairline weight as the custom set. */
+  .lucide {
+    stroke-width: 1.6;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.22em] text-navy/70;
+  }
+
+  .eyebrow-on-dark {
+    @apply text-xs font-semibold uppercase tracking-[0.22em] text-gold-soft;
+  }
+
+  .prose-page {
+    @apply text-base leading-7 text-navy/80;
+  }
+
+  .prose-page h2 {
+    @apply mt-10 font-display text-2xl text-navy sm:text-3xl;
+  }
+
+  .prose-page h3 {
+    @apply mt-8 text-lg font-semibold text-navy;
+  }
+
+  .prose-page p {
+    @apply mt-4;
+  }
+
+  .prose-page ul {
+    @apply mt-4 list-disc space-y-2 pl-5;
+  }
+
+  .prose-page a {
+    @apply font-medium text-navy underline decoration-gold decoration-2 underline-offset-4;
+  }
+
+  /* ---------- Scroll reveal ---------- */
+  .reveal {
+    opacity: 0;
+    transform: translate3d(0, var(--reveal-y, 22px), 0);
+    transition:
+      opacity 0.55s var(--ease-out-expo, cubic-bezier(0.22, 1, 0.36, 1)) var(--reveal-delay, 0ms),
+      transform 0.55s var(--ease-out-expo, cubic-bezier(0.22, 1, 0.36, 1)) var(--reveal-delay, 0ms);
+  }
+
+  .reveal[data-visible="true"] {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  .reveal-left {
+    transform: translate3d(-24px, 0, 0);
+  }
+
+  .reveal-right {
+    transform: translate3d(24px, 0, 0);
+  }
+
+  .reveal-scale {
+    transform: scale(0.975);
+  }
+
+  /* ---------- Entrance choreography ---------- */
+  .enter {
+    animation: rise-in 0.68s var(--ease-out-expo, cubic-bezier(0.22, 1, 0.36, 1)) both;
+  }
+
+  .enter-1 {
+    animation-delay: 0.06s;
+  }
+
+  .enter-2 {
+    animation-delay: 0.13s;
+  }
+
+  .enter-3 {
+    animation-delay: 0.2s;
+  }
+
+  .enter-4 {
+    animation-delay: 0.27s;
+  }
+
+  /* ---------- Editorial line illustrations ---------- */
+  .illustration svg {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .illustration .il-line {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    transition: stroke-dashoffset 1.15s var(--ease-out-expo);
+    transition-delay: var(--il-delay, 0ms);
+  }
+
+  .illustration[data-drawn="true"] .il-line {
+    stroke-dashoffset: 0;
+  }
+
+  .illustration .il-fade {
+    opacity: 0;
+    transition: opacity 0.7s ease var(--il-delay, 500ms);
+  }
+
+  .illustration[data-drawn="true"] .il-fade {
+    opacity: 1;
+  }
+
+  /* Gentle balance sway for the scales illustration. */
+  .scales-sway svg {
+    transform-origin: 50% 24%;
+    animation: scales-sway 7s ease-in-out infinite;
+  }
+
+  /* ---------- Mobile menu ---------- */
+  .mobile-menu {
+    opacity: 0;
+    transform: translate3d(0, -8px, 0);
+    pointer-events: none;
+    transition:
+      opacity 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .mobile-menu[data-open="true"] {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    pointer-events: auto;
+  }
+
+  .mobile-menu .mobile-menu-link {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+    transition:
+      opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+      background-color 0.2s ease,
+      color 0.2s ease;
+  }
+
+  .mobile-menu[data-open="true"] .mobile-menu-link {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  /* ---------- Drawer ---------- */
+  .drawer-backdrop {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .drawer-root[data-open="true"] .drawer-backdrop {
+    opacity: 1;
+  }
+
+  .drawer-panel {
+    transform: translate3d(0, 100%, 0);
+    transition: transform 0.42s var(--ease-drawer);
+    will-change: transform;
+  }
+
+  @media (min-width: 640px) {
+    .drawer-panel {
+      transform: translate3d(100%, 0, 0);
+    }
+  }
+
+  .drawer-root[data-open="true"] .drawer-panel {
+    transform: translate3d(0, 0, 0);
+  }
+
+  /* ---------- Tabs ---------- */
+  .tab-panel {
+    animation: tab-in 0.3s var(--ease-out-expo, cubic-bezier(0.22, 1, 0.36, 1)) both;
+  }
+
+  /* ---------- Service filter ---------- */
+  .service-filter-dropdown {
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: all 0.2s ease-out;
+    pointer-events: none;
+  }
+
+  .service-filter-dropdown[data-open="true"] {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  /* ---------- FAQ accordion ---------- */
+  .faq-answer {
+    max-height: 0;
+    opacity: 0;
+    transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
+    overflow: hidden;
+  }
+
+  .faq-answer[data-open="true"] {
+    max-height: 500px;
+    opacity: 1;
+  }
+
+  /* ---------- Route transition ---------- */
+  .page-transition {
+    animation: page-in 0.38s var(--ease-out-expo, cubic-bezier(0.22, 1, 0.36, 1)) both;
+  }
+
+  /* ---------- Motion-safe fallbacks ---------- */
+  @media (prefers-reduced-motion: reduce) {
+    .reveal {
+      opacity: 1;
+      transform: none;
+      transition: opacity 0.2s ease;
+    }
+
+    .enter,
+    .tab-panel,
+    .page-transition {
+      animation: none;
+    }
+
+    .illustration .il-line {
+      stroke-dashoffset: 0;
+      transition: none;
+    }
+
+    .illustration .il-fade {
+      opacity: 1;
+      transition: none;
+    }
+
+    .scales-sway svg {
+      animation: none;
+    }
+
+    .drawer-panel {
+      transition-duration: 0.01ms;
+    }
+
+    .mobile-menu,
+    .mobile-menu .mobile-menu-link {
+      transition-duration: 0.01ms;
+    }
+  }
+
+  @media (scripting: none) {
+    .reveal {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes scales-sway {
+  0%,
+  100% {
+    transform: rotate(-1.6deg);
+  }
+  50% {
+    transform: rotate(1.6deg);
+  }
+}
+
+@keyframes tab-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}

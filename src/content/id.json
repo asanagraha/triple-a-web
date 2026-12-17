@@ -1,0 +1,1211 @@
+{
+  "meta": {
+    "siteName": "TRIPLE-A Legal & Corporate Advisory",
+    "tagline": "Navigate • Protect • Resolve",
+    "defaultDescription": "Konsultan hukum dan korporasi untuk warga asing, investor, dan pelaku usaha di Indonesia. Pendirian perusahaan, imigrasi, perizinan, dan penyelesaian masalah.",
+    "officeBadge": "Bali • Melayani klien di seluruh Asia",
+    "brandLine": "Navigate • Protect • Resolve"
+  },
+  "nav": {
+    "home": "Beranda",
+    "services": "Layanan",
+    "ptPma": "PT PMA",
+    "immigration": "Imigrasi",
+    "resolution": "Penyelesaian",
+    "about": "Tentang",
+    "insights": "Wawasan",
+    "contact": "Kontak",
+    "book": "Jadwalkan konsultasi",
+    "menu": "Buka menu",
+    "close": "Tutup menu",
+    "language": "Bahasa",
+    "skip": "Langsung ke konten",
+    "finder": "Pencari layanan",
+    "portal": "Portal klien"
+  },
+  "footer": {
+    "blurb": "Satu tim yang bertanggung jawab untuk pendirian perusahaan, imigrasi, perizinan, dan penyelesaian masalah di Indonesia.",
+    "explore": "Jelajahi",
+    "services": "Layanan",
+    "contact": "Kontak",
+    "address": "Banjar Anyar, Kediri, Tabanan Regency, Bali 82121",
+    "hours": "Senin–Jumat, 09.00–18.00 WIB",
+    "email": "triplealegalandcorporate@gmail.com",
+    "phone": "+62 800 0000 0000",
+    "whatsapp": "+62 800 0000 0001",
+    "privacy": "Privasi",
+    "terms": "Ketentuan",
+    "rights": "© {year} TRIPLE-A Legal & Corporate Advisory. Seluruh hak dilindungi.",
+    "disclaimer": "Informasi di situs ini bersifat umum dan bukan nasihat hukum untuk perkara tertentu."
+  },
+  "common": {
+    "home": "Beranda",
+    "readMore": "Baca selengkapnya",
+    "viewDetails": "Lihat detail",
+    "requestQuote": "Minta penawaran",
+    "bookConsultation": "Jadwalkan konsultasi",
+    "freeConsultation": "Jadwalkan konsultasi gratis",
+    "checkEligibility": "Cek kelayakan",
+    "privateInquiry": "Kirim pertanyaan privat",
+    "contactUs": "Hubungi kami",
+    "viewAllServices": "Lihat semua layanan",
+    "startingFrom": "Mulai dari",
+    "samplePrice": "Estimasi biaya",
+    "priceNote": "Biaya merupakan estimasi dalam USD. Lingkup dan harga final dikonfirmasi setelah konsultasi.",
+    "relatedServices": "Layanan terkait",
+    "backToServices": "Semua layanan",
+    "allServices": "Semua layanan",
+    "filterLabel": "Filter berdasarkan bidang layanan",
+    "needHelp": "Belum yakin layanan mana yang tepat?",
+    "needHelpBody": "Ceritakan situasi Anda secara singkat. Kami akan mengarahkan ke titik awal yang tepat.",
+    "askUs": "Tanya tim",
+    "estimateLabel": "Perkiraan waktu",
+    "scopeHeading": "Yang termasuk",
+    "processHeading": "Alur pekerjaan",
+    "pricingHeading": "Estimasi biaya",
+    "relatedHeading": "Layanan terkait",
+    "onThisPage": "Di halaman ini",
+    "discussHeading": "Diskusikan lingkup ini dengan tim.",
+    "discussBody": "Ceritakan situasi Anda. Kami akan memastikan dokumen, urutan, dan waktu sebelum pekerjaan dimulai."
+  },
+  "categories": {
+    "company": "Pendirian perusahaan",
+    "immigration": "Imigrasi",
+    "legality": "Legalitas",
+    "resolution": "Bantuan masalah"
+  },
+  "home": {
+    "seoTitle": "Konsultan hukum & korporasi di Indonesia",
+    "hero": {
+      "eyebrow": "Indonesia • Konsultan hukum & korporasi",
+      "title": "Pijakan hukum yang jelas untuk langkah berikutnya di Indonesia.",
+      "intro": "TRIPLE-A mendampingi investor asing, profesional, dan pelaku usaha lokal melalui pendirian perusahaan, imigrasi, perizinan, dan sengketa — dengan satu tim yang bertanggung jawab dari pertanyaan pertama hingga tuntas.",
+      "primary": "Jadwalkan konsultasi",
+      "secondary": "Jelajahi layanan",
+      "note": "Konsultasi pengantar 30 menit, tanpa kewajiban untuk melanjutkan.",
+      "imageAlt": "Komposisi abstrak navy dan emas"
+    },
+    "pillars": {
+      "eyebrow": "Navigate • Protect • Resolve",
+      "heading": "Tiga janji di setiap penugasan.",
+      "items": [
+        {
+          "title": "Navigate",
+          "body": "Kami memetakan persyaratan, urutan, dan risiko dalam bahasa yang sederhana, sehingga Anda tahu apa yang terjadi berikutnya."
+        },
+        {
+          "title": "Protect",
+          "body": "Kami membangun kepatuhan ke dalam proses dan mendokumentasikan setiap keputusan, sehingga posisi Anda dapat dipertahankan."
+        },
+        {
+          "title": "Resolve",
+          "body": "Saat masalah muncul, kami bergerak cepat dan diskret untuk menstabilkan situasi dan menemukan jalan keluar."
+        }
+      ]
+    },
+    "services": {
+      "eyebrow": "Yang kami lakukan",
+      "heading": "Enam layanan, satu tim yang terkoordinasi.",
+      "intro": "Mulai dari layanan yang Anda butuhkan hari ini. Kami menghubungkan pekerjaan hukum, korporasi, dan imigrasi agar Anda tidak perlu mengelola banyak penasihat."
+    },
+    "strengths": {
+      "eyebrow": "Mengapa TRIPLE-A",
+      "heading": "Dirancang untuk keputusan lintas negara.",
+      "intro": "Kepemilikan asing, perizinan lokal, dan imigrasi jarang berdiri sendiri. Pekerjaan kami disusun mengikuti keterkaitan keputusan tersebut.",
+      "items": [
+        {
+          "title": "Satu tim yang bertanggung jawab",
+          "body": "Pekerjaan korporasi, imigrasi, dan perizinan dikoordinasikan dalam satu penugasan dan satu titik kontak."
+        },
+        {
+          "title": "Panduan bahasa sederhana",
+          "body": "Kami menjelaskan istilah hukum, konsekuensi praktisnya, dan keputusan yang perlu Anda ambil."
+        },
+        {
+          "title": "Kepatuhan sejak awal",
+          "body": "Persyaratan dan perpanjangan dipetakan lebih awal, bukan ditemukan saat tenggat tiba."
+        },
+        {
+          "title": "Kerahasiaan sebagai standar",
+          "body": "Hal sensitif ditangani secara diskret dan hanya diakses pihak yang perlu tahu."
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Cara kerja",
+      "heading": "Dari pertanyaan pertama hingga tuntas.",
+      "intro": "Urutan sederhana, dengan lingkup dan biaya yang jelas sebelum pekerjaan dimulai.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Jelajahi",
+          "body": "Ceritakan tujuan Anda. Kami memperjelas profil, aktivitas, dan batasannya."
+        },
+        {
+          "number": "02",
+          "title": "Konsultasi",
+          "body": "Anda menerima lingkup yang jelas, estimasi waktu, dan perkiraan biaya sebelum pekerjaan dimulai."
+        },
+        {
+          "number": "03",
+          "title": "Eksekusi & Pantau",
+          "body": "Kami mengoordinasikan langkah-langkahnya, memberi kabar, dan menandai perpanjangan sebelum mendesak."
+        }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "Cerita klien",
+      "heading": "Dipercaya untuk keputusan yang melintasi negara.",
+      "intro": "Pendiri, investor, dan tim yang sedang bertumbuh berbagi pengalaman bekerja dengan satu tim yang bertanggung jawab.",
+      "items": [
+        {
+          "quote": "TRIPLE-A mengubah PT PMA yang rumit menjadi urutan langkah yang jelas. Setiap tahap dijelaskan sebelum terjadi, tidak ada yang kami tebak sendiri.",
+          "name": "Marcus Lindqvist",
+          "role": "Pendiri, Nordhavn Digital"
+        },
+        {
+          "quote": "Mereka menemukan celah perizinan yang terlewat oleh konsultan kami sebelumnya. Perbaikannya ditangani tenang dan operasional kami tidak pernah berhenti.",
+          "name": "Nadia Pratama",
+          "role": "Direktur, Kopi Nusa"
+        },
+        {
+          "quote": "Responsif, tepat, dan sangat tenang saat tekanan tinggi. KITAS investor dan pendirian perusahaan kami selesai sebagai satu proses yang terkoordinasi.",
+          "name": "Hannah Park",
+          "role": "Managing Partner, Meridian Capital"
+        }
+      ]
+    },
+    "cta": {
+      "heading": "Mulai dari percakapan.",
+      "body": "Ceritakan situasi Anda dan hasil yang dibutuhkan. Kami akan menjelaskan apa yang mungkin, apa yang menjadi syaratnya, dan berapa biayanya.",
+      "primary": "Jadwalkan konsultasi",
+      "secondary": "Hubungi tim"
+    }
+  },
+  "servicesPage": {
+    "seoTitle": "Layanan di Indonesia",
+    "eyebrow": "Layanan",
+    "title": "Dukungan yang disesuaikan dengan langkah berikutnya.",
+    "intro": "Dari pendaftaran perusahaan pertama hingga sengketa mendesak, setiap penugasan dimulai dengan konsultasi dan lingkup kerja tertulis.",
+    "filterLabel": "Filter berdasarkan bidang layanan",
+    "all": "Semua layanan",
+    "priceNote": "Biaya adalah estimasi titik awal dalam USD. Lingkup dan harga final dikonfirmasi setelah konsultasi.",
+    "empty": "Belum ada layanan yang cocok dengan filter ini.",
+    "ctaHeading": "Belum tahu harus mulai dari mana?",
+    "ctaBody": "Ceritakan apa yang ingin Anda capai. Kami akan menyarankan jalur terpendek yang masuk akal.",
+    "ctaButton": "Tanya tim"
+  },
+  "services": {
+    "detail": {
+      "company-setup-closure": {
+        "name": "Pendirian & Penutupan Perusahaan",
+        "summary": "Dirikan PT lokal dengan benar, ubah ketika bisnis berubah, atau tutup tanpa meninggalkan masalah.",
+        "scope": [
+          "Perencanaan struktur dan domisili perusahaan",
+          "Penyusunan dan koordinasi akta notaris",
+          "Persetujuan Kementerian Hukum dan pendaftaran perusahaan",
+          "Dukungan NPWP dan pendaftaran usaha",
+          "Perubahan akta untuk pemegang saham, direksi, atau modal",
+          "Koordinasi penutupan dan likuidasi"
+        ],
+        "steps": [
+          {
+            "title": "Pemeriksaan kesesuaian",
+            "body": "Kami meninjau kepemilikan, aktivitas, dan lokasi untuk memastikan struktur yang tepat."
+          },
+          {
+            "title": "Dokumen",
+            "body": "Kami menyiapkan akta dan mengumpulkan informasi perusahaan yang diperlukan."
+          },
+          {
+            "title": "Pendaftaran",
+            "body": "Kami mengoordinasikan notaris, kementerian, dan pajak secara berurutan."
+          },
+          {
+            "title": "Serah terima",
+            "body": "Anda menerima dokumen perusahaan dan daftar kewajiban berkelanjutan yang jelas."
+          }
+        ],
+        "timeline": "Estimasi 3–6 minggu setelah dokumen lengkap, tergantung persetujuan.",
+        "note": "Waktu hanya estimasi. Persyaratan bergantung pada aktivitas usaha dan kepemilikan."
+      },
+      "pt-pma-package": {
+        "name": "PT PMA All-in-One",
+        "summary": "Pendirian terkoordinasi untuk perusahaan milik asing, dari akta dan persetujuan hingga pendaftaran pajak dan izin dasar.",
+        "scope": [
+          "Akta notaris dan pendirian perusahaan",
+          "Persetujuan Kementerian Hukum",
+          "NPWP dan pendaftaran wajib pajak",
+          "NIB dan pendaftaran usaha OSS",
+          "Izin usaha dasar untuk aktivitas Anda",
+          "Koordinasi KITAS Investor"
+        ],
+        "steps": [
+          {
+            "title": "Kajian kelayakan",
+            "body": "Kami memastikan kepemilikan, aktivitas, lokasi, dan kemungkinan kebutuhan modal."
+          },
+          {
+            "title": "Struktur dan akta",
+            "body": "Nama perusahaan, pemegang saham, direksi, dan lingkup usaha ditetapkan dalam akta."
+          },
+          {
+            "title": "Persetujuan",
+            "body": "Kami mengoordinasikan persetujuan Kementerian Hukum dan pendaftaran yang diperlukan."
+          },
+          {
+            "title": "Pajak dan OSS",
+            "body": "Pendaftaran pajak, NIB, dan izin dasar diselesaikan untuk aktivitas yang dinyatakan."
+          },
+          {
+            "title": "Tinggal dan beroperasi",
+            "body": "Kami mengoordinasikan KITAS investor dan menyerahkan daftar periksa kepatuhan."
+          }
+        ],
+        "timeline": "Estimasi 4–8 minggu setelah dokumen lengkap, tergantung aktivitas dan persetujuan.",
+        "note": "Modal minimum, aturan sektor, dan persyaratan KITAS berbeda-beda. Kami mengonfirmasinya saat konsultasi."
+      },
+      "business-legality": {
+        "name": "Perizinan & Kepatuhan Usaha",
+        "summary": "Jaga izin usaha, izin sektor, dan perpanjangan tetap rapi saat aktivitas dan regulasi berubah.",
+        "scope": [
+          "Tinjauan celah izin terhadap aktivitas saat ini",
+          "Dukungan perizinan berbasis risiko OSS",
+          "Izin sektor dan izin pendukung",
+          "Kalender perpanjangan dan pemeriksaan kepatuhan"
+        ],
+        "steps": [
+          {
+            "title": "Tinjauan aktivitas",
+            "body": "Kami memetakan apa yang sebenarnya dilakukan perusahaan terhadap izin yang dimiliki."
+          },
+          {
+            "title": "Analisis celah",
+            "body": "Izin yang hilang, kedaluwarsa, atau tidak sesuai dicatat berdasarkan prioritas."
+          },
+          {
+            "title": "Permohonan",
+            "body": "Kami menyiapkan dan mengajukan permohonan serta dokumen pendukung yang diperlukan."
+          },
+          {
+            "title": "Ritme perpanjangan",
+            "body": "Anda menerima kalender sederhana untuk perpanjangan dan pemeriksaan berkala."
+          }
+        ],
+        "timeline": "Estimasi 2–6 minggu tergantung jenis izin dan instansi penerbit.",
+        "note": "Persyaratan sektor berubah. Konsultasi memastikan apa yang berlaku untuk aktivitas Anda saat ini."
+      },
+      "immigration": {
+        "name": "Imigrasi",
+        "summary": "Visa bisnis, KITAS, KITAP, konversi, dan perpanjangan ditangani dengan pandangan kepatuhan yang jelas.",
+        "scope": [
+          "Panduan visa bisnis dan kunjungan",
+          "Permohonan KITAS investor dan kerja",
+          "Permohonan KITAP",
+          "Konversi status dan perpanjangan",
+          "Pemeriksaan sponsor dan kepatuhan"
+        ],
+        "steps": [
+          {
+            "title": "Pemeriksaan profil",
+            "body": "Kami meninjau tujuan tinggal, sponsor, peran, dan situasi keluarga Anda."
+          },
+          {
+            "title": "Jalur",
+            "body": "Kami merekomendasikan izin yang sesuai dengan aktivitas dan menjelaskan pertimbangannya."
+          },
+          {
+            "title": "Permohonan",
+            "body": "Dokumen disiapkan, diperiksa, dan diajukan dalam urutan yang benar."
+          },
+          {
+            "title": "Tetap patuh",
+            "body": "Kami menandai tenggat laporan, perpanjangan, dan konversi sebelum tiba."
+          }
+        ],
+        "timeline": "Estimasi 2–8 minggu tergantung jenis izin dan persetujuan.",
+        "note": "Waktu proses dikendalikan otoritas imigrasi dan tidak dapat dijamin."
+      },
+      "legal-assistance": {
+        "name": "Bantuan Hukum",
+        "summary": "Penyusunan dan tinjauan kontrak, dukungan retainer korporasi, dan nasihat regulasi untuk keputusan sehari-hari.",
+        "scope": [
+          "Penyusunan, tinjauan, dan dukungan negosiasi kontrak",
+          "Nasihat sekretariat dan tata kelola korporasi",
+          "Interpretasi regulasi dan kebijakan",
+          "Dukungan retainer berkelanjutan"
+        ],
+        "steps": [
+          {
+            "title": "Konteks",
+            "body": "Kami memahami tujuan komersial dan risiko yang ingin Anda kelola."
+          },
+          {
+            "title": "Tinjauan",
+            "body": "Dokumen dan kewajiban ditinjau terhadap aturan yang berlaku."
+          },
+          {
+            "title": "Nasihat",
+            "body": "Anda menerima opsi praktis, dengan pertimbangan yang dijelaskan secara lugas."
+          },
+          {
+            "title": "Implementasi",
+            "body": "Kami membantu menerapkan pendekatan yang dipilih ke dalam kontrak atau proses internal."
+          }
+        ],
+        "timeline": "Berbasis lingkup. Tinjauan mendesak dapat diprioritaskan.",
+        "note": "Layanan ini memberikan dukungan nasihat, bukan jaminan hasil komersial."
+      },
+      "dispute-resolution": {
+        "name": "Penyelesaian Masalah",
+        "summary": "Respons cepat dan diskret untuk sengketa bisnis, masalah izin, dan persoalan imigrasi.",
+        "scope": [
+          "Penilaian situasi dan pemetaan risiko",
+          "Dukungan negosiasi dan mediasi",
+          "Perbaikan izin dan imigrasi",
+          "Perencanaan eskalasi dan koordinasi"
+        ],
+        "steps": [
+          {
+            "title": "Intake rahasia",
+            "body": "Percakapan terfokus menetapkan fakta, tenggat, dan eksposur langsung."
+          },
+          {
+            "title": "Penilaian cepat",
+            "body": "Kami memetakan opsi, kemungkinan konsekuensi, dan langkah yang harus didahulukan."
+          },
+          {
+            "title": "Stabilisasi",
+            "body": "Kami bertindak untuk membatasi masalah dan melindungi dokumen, hubungan, serta posisi."
+          },
+          {
+            "title": "Penyelesaian",
+            "body": "Negosiasi, perbaikan, atau eskalasi dikoordinasikan hingga titik akhir yang jelas."
+          }
+        ],
+        "timeline": "Intake segera. Waktu penyelesaian bergantung pada perkara.",
+        "note": "Tidak ada hasil yang dapat dijamin. Kami menjelaskan opsi dan risiko sebelum Anda memutuskan."
+      }
+    }
+  },
+  "ptPma": {
+    "seoTitle": "Pendirian PT PMA untuk investor asing",
+    "hero": {
+      "eyebrow": "PT PMA",
+      "title": "Perusahaan Indonesia Anda, didirikan sebagai satu proses terkoordinasi.",
+      "intro": "PT PMA adalah perseroan terbatas milik asing. Kami mengoordinasikan akta, persetujuan, pendaftaran pajak, perizinan usaha, dan izin tinggal investor agar seluruh bagian selaras.",
+      "primary": "Jadwalkan konsultasi PT PMA gratis",
+      "secondary": "Lihat apa yang termasuk"
+    },
+    "whatIs": {
+      "heading": "Memahami PT PMA",
+      "paragraphs": [
+        "PT PMA (Penanaman Modal Asing) adalah bentuk perseroan terbatas yang digunakan investor asing untuk beroperasi di Indonesia.",
+        "Struktur, modal minimum, dan kegiatan yang diizinkan bergantung pada sektor dan rencana kepemilikan Anda. Kami memastikannya sebelum akta disusun, sehingga perusahaan dibangun untuk bisnis yang benar-benar akan Anda jalankan."
+      ]
+    },
+    "included": {
+      "heading": "Cakupan paket",
+      "intro": "Satu alur kerja terkoordinasi, dengan setiap langkah disiapkan dalam urutan yang benar.",
+      "items": [
+        {
+          "name": "Akta notaris",
+          "body": "Nama perusahaan, pemegang saham, direksi, modal, dan lingkup usaha dicatat dalam akta."
+        },
+        {
+          "name": "Persetujuan Kementerian Hukum",
+          "body": "Persetujuan badan hukum yang memberikan status resmi perusahaan."
+        },
+        {
+          "name": "NPWP",
+          "body": "Pendaftaran pajak perusahaan dan penunjukan yang diperlukan untuk beroperasi."
+        },
+        {
+          "name": "NIB dan OSS",
+          "body": "Pendaftaran usaha melalui sistem OSS nasional, disesuaikan dengan kode aktivitas Anda."
+        },
+        {
+          "name": "Izin usaha dasar",
+          "body": "Izin standar yang terkait dengan aktivitas yang dinyatakan, dengan penandaan persyaratan sektor."
+        },
+        {
+          "name": "KITAS Investor",
+          "body": "Koordinasi izin tinggal investor agar perusahaan dan orangnya selaras."
+        }
+      ]
+    },
+    "process": {
+      "heading": "Pendirian, langkah demi langkah",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Konsultasi",
+          "body": "Kami memastikan aktivitas, kepemilikan, lokasi, dan siapa yang perlu tinggal di Indonesia."
+        },
+        {
+          "number": "02",
+          "title": "Struktur",
+          "body": "Kami menetapkan profil perusahaan, rencana modal, dan daftar dokumen."
+        },
+        {
+          "number": "03",
+          "title": "Akta dan persetujuan",
+          "body": "Akta notaris disiapkan dan persetujuan perusahaan diajukan."
+        },
+        {
+          "number": "04",
+          "title": "Pajak dan izin",
+          "body": "NPWP, NIB, OSS, dan izin dasar diselesaikan untuk aktivitas yang dinyatakan."
+        },
+        {
+          "number": "05",
+          "title": "Izin tinggal investor",
+          "body": "KITAS investor dikoordinasikan dan daftar periksa serah terima dijelaskan."
+        }
+      ]
+    },
+    "pricing": {
+      "heading": "Titik awal yang jelas",
+      "priceLabel": "Estimasi biaya awal",
+      "note": "Lingkup dan harga final bergantung pada aktivitas, kepemilikan, lokasi, dan persyaratan izin.",
+      "cta": "Jadwalkan konsultasi PT PMA gratis",
+      "secondary": "Tanya dulu"
+    },
+    "checkFirst": {
+      "heading": "Yang kami pastikan lebih dulu",
+      "intro": "Poin-poin ini membentuk struktur, biaya, dan waktu. Kami menyelesaikannya sebelum pengajuan.",
+      "items": [
+        "Siapa pemegang saham dan berapa bagian masing-masing",
+        "Aktivitas usaha yang tepat dan klasifikasinya",
+        "Lokasi perusahaan dan operasinya",
+        "Rencana modal dan sumber pendanaannya",
+        "Tenaga kerja asing yang perlu bekerja di Indonesia"
+      ]
+    },
+    "disclaimer": "Hanya estimasi. Persetujuan dan waktu proses berada pada otoritas terkait.",
+    "cta": {
+      "heading": "Bangun perusahaan sesuai bisnis yang ingin Anda jalankan.",
+      "body": "Mulai dengan konsultasi gratis. Kami akan menguraikan struktur, dokumen, dan urutan yang realistis.",
+      "primary": "Jadwalkan konsultasi PT PMA gratis",
+      "secondary": "Jelajahi layanan terkait"
+    }
+  },
+  "immigration": {
+    "seoTitle": "Dukungan imigrasi & visa",
+    "hero": {
+      "eyebrow": "Imigrasi",
+      "title": "Tinggal, bekerja, dan membangun di Indonesia — secara patuh.",
+      "intro": "Visa dan izin tinggal terhubung dengan perusahaan, peran, dan keluarga Anda. Kami menjaga izin, sponsor, dan catatan usaha tetap konsisten.",
+      "primary": "Cek kelayakan",
+      "secondary": "Hubungi tim"
+    },
+    "pathways": {
+      "heading": "Jalur imigrasi yang kami dukung",
+      "intro": "Izin yang tepat bergantung pada alasan Anda berada di Indonesia dan apa yang akan Anda lakukan.",
+      "items": [
+        {
+          "name": "Visa kunjungan dan bisnis",
+          "body": "Kunjungan singkat untuk rapat, penjajakan, atau kunjungan pertama, dengan ketentuannya dijelaskan."
+        },
+        {
+          "name": "KITAS Investor",
+          "body": "Untuk pemegang saham atau direksi asing yang perlu tinggal selama perusahaan beroperasi."
+        },
+        {
+          "name": "KITAS Kerja",
+          "body": "Untuk tenaga kerja asing, dengan sponsor, posisi, dan kewajiban laporan yang selaras."
+        },
+        {
+          "name": "KITAP",
+          "body": "Izin tinggal jangka panjang bagi yang memenuhi persyaratan kelayakan tertentu."
+        },
+        {
+          "name": "Perpanjangan dan konversi",
+          "body": "Perpanjangan, perubahan status, dan izin keluarga ditangani sebelum tenggat menjadi masalah."
+        }
+      ]
+    },
+    "eligibility": {
+      "heading": "Yang kami periksa",
+      "intro": "Tinjauan profil singkat mencegah sebagian besar keterlambatan yang dapat dihindari.",
+      "items": [
+        "Tujuan tinggal dan aktivitas yang benar-benar akan dilakukan",
+        "Sponsor atau pemberi kerja dan posisi kepatuhannya",
+        "Kepemilikan perusahaan dan peran Anda",
+        "Anggota keluarga yang ikut bepergian",
+        "Status izin saat ini dan tenggat yang akan datang"
+      ]
+    },
+    "process": {
+      "heading": "Alur permohonan",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Profil",
+          "body": "Kami meninjau situasi, sponsor, dan tenggat Anda."
+        },
+        {
+          "number": "02",
+          "title": "Jalur",
+          "body": "Kami merekomendasikan izin dan menjelaskan ketentuannya."
+        },
+        {
+          "number": "03",
+          "title": "Dokumen",
+          "body": "Daftar periksa disiapkan dan diperiksa sebelum pengajuan."
+        },
+        {
+          "number": "04",
+          "title": "Tetap terpantau",
+          "body": "Persetujuan, laporan, dan tanggal perpanjangan dipantau bersama Anda."
+        }
+      ]
+    },
+    "note": "Waktu proses adalah estimasi yang dikendalikan otoritas imigrasi. Persetujuan tidak pernah dapat dijamin.",
+    "cta": {
+      "heading": "Dapatkan izin yang tepat sejak awal.",
+      "body": "Ceritakan tujuan tinggal Anda dan dengan siapa Anda bekerja. Kami akan memetakan jalur yang realistis dan dokumen yang diperlukan.",
+      "primary": "Cek kelayakan",
+      "secondary": "Lihat imigrasi sebagai layanan"
+    }
+  },
+  "resolution": {
+    "seoTitle": "Bantuan hukum & penyelesaian sengketa",
+    "hero": {
+      "eyebrow": "Bantuan & Penyelesaian",
+      "title": "Saat masalah membutuhkan tangan yang diskret dan berpengalaman.",
+      "intro": "Sengketa, masalah izin, dan persoalan imigrasi jarang membaik dengan penundaan. Kami menilai dengan cepat, membatasi eksposur, dan mengejar penyelesaian praktis.",
+      "primary": "Kirim pertanyaan privat",
+      "secondary": "Pahami pendekatan kami"
+    },
+    "situations": {
+      "heading": "Kapan kami turun tangan",
+      "intro": "Keterlibatan awal biasanya membuka lebih banyak opsi daripada menunggu masalah membesar.",
+      "items": [
+        {
+          "name": "Sengketa bisnis",
+          "body": "Perbedaan pendapat antar mitra, kewajiban yang belum dibayar, dan masalah kinerja yang mengancam operasi."
+        },
+        {
+          "name": "Masalah kontrak dan pemasok",
+          "body": "Dukungan untuk wanprestasi, pemutusan, dan negosiasi saat hubungan komersial memburuk."
+        },
+        {
+          "name": "Masalah izin dan kepatuhan",
+          "body": "Celah, penangguhan, atau ketidaksesuaian yang membahayakan kemampuan perusahaan beroperasi."
+        },
+        {
+          "name": "Eksposur imigrasi",
+          "body": "Overstay, masalah sponsor, dan ketentuan izin yang memerlukan perbaikan mendesak."
+        }
+      ]
+    },
+    "approach": {
+      "heading": "Cara kami bekerja",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Mendengar",
+          "body": "Intake rahasia menetapkan fakta, dokumen, tenggat, dan risiko langsung."
+        },
+        {
+          "number": "02",
+          "title": "Menilai",
+          "body": "Kami memetakan opsi realistis, kemungkinan konsekuensi, dan biaya setiap jalur."
+        },
+        {
+          "number": "03",
+          "title": "Membatasi",
+          "body": "Kami mendahulukan tindakan yang melindungi posisi, catatan, dan hubungan Anda."
+        },
+        {
+          "number": "04",
+          "title": "Menyelesaikan",
+          "body": "Negosiasi, perbaikan, atau eskalasi dikoordinasikan hingga titik akhir yang jelas."
+        }
+      ]
+    },
+    "discretion": {
+      "heading": "Kerahasiaan adalah bagian dari layanan",
+      "paragraphs": [
+        "Hal sensitif ditangani berdasarkan kebutuhan untuk mengetahui. Akses ke berkas dan detail dibatasi pada orang yang menangani perkara.",
+        "Kami menyepakati saluran komunikasi dan ritme pelaporan sejak awal, sehingga Anda tidak menebak siapa tahu apa.",
+        "Berkas sensitif dibagikan melalui kanal terbatas, dan aksesnya hanya untuk tim yang menangani perkara Anda."
+      ]
+    },
+    "note": "Tidak ada hasil yang dapat dijamin. Kami menjelaskan opsi, risiko, dan kemungkinan biaya sebelum Anda memutuskan.",
+    "cta": {
+      "heading": "Percakapan privat adalah langkah pertama.",
+      "body": "Ceritakan apa yang terjadi dan tenggat apa yang Anda hadapi. Kami akan menjelaskan apakah kami dapat membantu dan apa langkah berikutnya.",
+      "primary": "Kirim pertanyaan privat",
+      "secondary": "Hubungi tim"
+    }
+  },
+  "about": {
+    "seoTitle": "Tentang firma",
+    "hero": {
+      "eyebrow": "Tentang TRIPLE-A",
+      "title": "Satu tim untuk sisi hukum dan praktis bisnis.",
+      "intro": "TRIPLE-A Legal & Corporate Advisory mendukung warga asing, investor internasional, korporasi, dan pelaku usaha lokal di Indonesia. Navigate, protect, resolve — dalam urutan itu.",
+      "primary": "Kenali tim",
+      "secondary": "Lihat layanan kami"
+    },
+    "profile": {
+      "heading": "Siapa kami",
+      "paragraphs": [
+        "Keputusan bisnis lintas negara jarang datang satu per satu. Pendirian perusahaan memunculkan pertanyaan imigrasi; perpanjangan izin memengaruhi operasi; sengketa dapat menyentuh keduanya.",
+        "TRIPLE-A dibangun sebagai praktik penasihat one-stop untuk keputusan yang saling terhubung tersebut. Kami mengoordinasikan pekerjaan perusahaan, imigrasi, perizinan, dan penyelesaian dalam satu penugasan.",
+        "Tim kami bekerja lintas korporasi, imigrasi, perizinan, dan sengketa, sehingga satu keputusan tidak pernah ditangani terpisah dari yang lain."
+      ]
+    },
+    "stats": {
+      "heading": "Dipercaya oleh bisnis di seluruh Asia",
+      "items": [
+        {
+          "number": "150+",
+          "label": "Perusahaan melayani"
+        },
+        {
+          "number": "25+",
+          "label": "Sektor industri"
+        },
+        {
+          "number": "8",
+          "label": "Tahun pengalaman"
+        },
+        {
+          "number": "95%",
+          "label": "Retensi klien"
+        }
+      ]
+    },
+    "founders": {
+      "heading": "Tim pendiri",
+      "intro": "Tiga praktisi yang membangun TRIPLE-A di sekitar satu prinsip: klien tidak seharusnya mengoordinasikan beberapa penasihat sendiri.",
+      "note": "Profil sengaja dibatasi. Hanya nama depan dan peran yang ditampilkan; identitas lengkap, kredensial, dan referensi dibagikan secara rahasia saat konsultasi.",
+      "cardTag": "Profil rahasia",
+      "items": [
+        {
+          "name": "Akira",
+          "role": "Prinsipal Pendiri — Strategi & Konsep",
+          "bio": "Merancang arsitektur layanan firma dan alur yang dilalui klien dari pertanyaan pertama hingga tuntas. Akira menerjemahkan tujuan lintas negara menjadi satu rencana terkoordinasi di bidang perusahaan, imigrasi, perizinan, dan penyelesaian, serta memastikan penugasan tetap berjalan sesuai rencana."
+        },
+        {
+          "name": "Alit",
+          "role": "Lawyer — Tim Konsultasi Hukum",
+          "bio": "Meninjau kontrak, dokumen korporasi, dan posisi kepatuhan. Alit menyelaraskan analisis hukum dengan tujuan komersial, berkoordinasi dengan notaris dan pihak lawan, serta menyiapkan berkas agar posisi klien dapat dipertahankan."
+        },
+        {
+          "name": "Agus",
+          "role": "Konsultan Perizinan",
+          "bio": "Memetakan kode aktivitas usaha dan menutup celah perizinan. Agus menyiapkan pengajuan OSS, NIB, dan izin sektoral, memantau perpanjangan, serta menjaga kalender kepatuhan tetap mutakhir seiring perubahan bisnis."
+        }
+      ]
+    },
+    "values": {
+      "heading": "Yang dapat Anda harapkan",
+      "items": [
+        {
+          "title": "Kerahasiaan",
+          "body": "Perkara dibahas dengan pihak yang perlu tahu, bukan seluruh pasar."
+        },
+        {
+          "title": "Bahasa sederhana",
+          "body": "Istilah hukum dijelaskan, bukan dijadikan tameng. Anda semestinya memahami keputusan yang ada di depan Anda."
+        },
+        {
+          "title": "Komitmen one-stop",
+          "body": "Kami mengoordinasikan alur kerja yang saling terhubung, bukan menyerahkan Anda dari satu penasihat ke penasihat lain."
+        },
+        {
+          "title": "Akuntabilitas",
+          "body": "Lingkup, asumsi, dan langkah berikutnya dituliskan sebelum pekerjaan dimulai."
+        }
+      ]
+    },
+    "faq": {
+      "heading": "Pertanyaan yang sering ditanyakan",
+      "items": [
+        {
+          "question": "Apa yang membedakan TRIPLE-A dari firma hukum lain?",
+          "answer": "Kami mengoordinasikan pekerjaan korporasi, imigrasi, perizinan, dan penyelesaian dalam satu penugasan. Anda tidak perlu mengelola beberapa penasihat atau menjelaskan situasi Anda berulang kali."
+        },
+        {
+          "question": "Apakah Anda hanya bekerja dengan investor asing?",
+          "answer": "Kami bekerja dengan perusahaan asing dan lokal. Fokus kami pada perkara lintas negara, tetapi perusahaan lokal sering membutuhkan koordinasi nasihat hukum dan praktis yang sama."
+        },
+        {
+          "question": "Bagaimana menangani perkara mendesak?",
+          "answer": "Kami menetapkan perkara mendesak dan sering bisa memulai dalam 24 jam. Kami akan jelaskan timeline dan apa yang dibutuhkan dari Anda di setiap langkah."
+        },
+        {
+          "question": "Apakah Anda bisa menjamin hasil tertentu?",
+          "answer": "Tidak ada hasil yang bisa dijamin. Kami jelaskan opsi, risiko, dan biaya yang mungkin sebelum Anda berkomitmen, sehingga Anda bisa membuat keputusan yang terinformasi."
+        }
+      ]
+    },
+    "oneStop": {
+      "heading": "One-stop dalam praktik",
+      "paragraphs": [
+        "Penugasan yang umum dapat dimulai dengan pendirian PT PMA, berlanjut ke KITAS investor, dan kemudian mencakup perpanjangan izin. Setiap langkah memiliki lingkup, tetapi konteksnya tetap pada satu tim.",
+        "Jika suatu perkara memerlukan penasihat spesialis, kami menyampaikannya sejak awal. Koordinasi tidak sama dengan berpura-pura menangani semua bidang."
+      ]
+    },
+    "cta": {
+      "heading": "Kenali tim di balik pekerjaan ini.",
+      "body": "Jadwalkan konsultasi untuk membahas situasi Anda dan titik awal yang tepat.",
+      "primary": "Jadwalkan konsultasi",
+      "secondary": "Hubungi tim"
+    }
+  },
+  "contact": {
+    "seoTitle": "Kontak & konsultasi",
+    "hero": {
+      "eyebrow": "Kontak",
+      "title": "Mulai dari percakapan.",
+      "intro": "Ceritakan tujuan Anda dan apa yang menghambatnya. Kami akan merespons dengan langkah berikutnya yang jelas, bukan skrip penjualan.",
+      "primary": "Email tim",
+      "secondary": "Lihat layanan kami"
+    },
+    "channels": {
+      "heading": "Hubungi kami",
+      "emailLabel": "Email",
+      "emailValue": "triplealegalandcorporate@gmail.com",
+      "phoneLabel": "Telepon",
+      "phoneValue": "+62 800 0000 0000",
+      "whatsappLabel": "WhatsApp",
+      "whatsappValue": "+62 800 0000 0001",
+      "addressLabel": "Kantor",
+      "addressValue": "Banjar Anyar, Kediri, Tabanan Regency, Bali 82121",
+      "hoursLabel": "Jam",
+      "hoursValue": "Senin–Jumat, 09.00–18.00 WIB",
+      "note": "Kami membalas setiap pertanyaan dalam satu hari kerja. Jika sudah ada tenggat waktu, sebutkan di pesan pertama Anda."
+    },
+    "whatNext": {
+      "heading": "Apa yang terjadi selanjutnya",
+      "steps": [
+        {
+          "title": "Kami membaca pesan Anda",
+          "body": "Satu orang meninjau konteks dan menentukan lead layanan yang tepat."
+        },
+        {
+          "title": "Kami hanya bertanya yang penting",
+          "body": "Balasan singkat mengonfirmasi situasi Anda dan tenggat mendesak, jika ada."
+        },
+        {
+          "title": "Anda menerima langkah berikutnya yang jelas",
+          "body": "Waktu konsultasi, daftar dokumen, atau rujukan yang lugas jika kami bukan pihak yang tepat."
+        }
+      ]
+    },
+    "map": {
+      "heading": "Kunjungi kantor",
+      "description": "Banjar Anyar · Kediri · Tabanan Regency, Bali 82121"
+    },
+    "bookingNote": "Kirim permintaan di bawah. Tim akan mengonfirmasi waktu konsultasi melalui email atau WhatsApp.",
+    "cta": {
+      "heading": "Ingin menulis lebih dulu?",
+      "body": "Kirim ringkasan singkat situasi Anda. Sertakan bidang layanan dan tenggat yang Anda hadapi.",
+      "button": "Email triplealegalandcorporate@gmail.com"
+    }
+  },
+  "privacy": {
+    "eyebrow": "Privasi",
+    "title": "Kebijakan Privasi",
+    "updated": "Terakhir diperbarui: Desember 2026",
+    "banner": "Kebijakan ini berlaku untuk situs TRIPLE-A dan portal klien.",
+    "intro": "Kebijakan ini menjelaskan bagaimana TRIPLE-A mengumpulkan, menggunakan, dan melindungi informasi pribadi ketika Anda menghubungi kami atau menggunakan portal klien.",
+    "sections": [
+      {
+        "heading": "Tentang kami",
+        "paragraphs": [
+          "TRIPLE-A Legal & Corporate Advisory menyediakan layanan konsultan hukum dan korporasi di Indonesia.",
+          "Untuk permintaan terkait privasi, hubungi triplealegalandcorporate@gmail.com."
+        ]
+      },
+      {
+        "heading": "Informasi yang kami kumpulkan",
+        "paragraphs": [
+          "Kami mengumpulkan data yang Anda berikan, seperti nama, alamat email, nomor telepon, data perusahaan, dan uraian pertanyaan.",
+          "Jika Anda menggunakan portal klien, kami juga memproses dokumen dan pesan yang Anda bagikan kepada tim yang menangani perkara Anda.",
+          "Kami hanya mengumpulkan informasi yang diperlukan untuk menjawab pertanyaan, menilai perkara, atau menjalankan penugasan."
+        ]
+      },
+      {
+        "heading": "Penggunaan informasi",
+        "paragraphs": [
+          "Informasi digunakan untuk menjawab pertanyaan, mengonfirmasi lingkup, menjalankan layanan, menyimpan catatan, dan memenuhi kewajiban hukum atau regulasi.",
+          "Kami tidak menjual informasi pribadi atau menggunakannya untuk pemasaran yang tidak terkait tanpa persetujuan Anda."
+        ]
+      },
+      {
+        "heading": "Penyimpanan dan retensi",
+        "paragraphs": [
+          "Akses ke informasi klien dibatasi pada pihak yang membutuhkannya untuk menangani perkara.",
+          "Catatan disimpan selama diperlukan untuk penugasan, kewajiban profesional, dan hukum yang berlaku, lalu dihapus atau dianonimkan."
+        ]
+      },
+      {
+        "heading": "Pembagian informasi",
+        "paragraphs": [
+          "Informasi dapat dibagikan kepada penasihat profesional, notaris, penerjemah, dan penyedia layanan yang mendukung penugasan, dengan kewajiban kerahasiaan dan akses seperlunya.",
+          "Kami dapat mengungkapkan informasi jika diwajibkan oleh hukum atau otoritas yang berwenang."
+        ]
+      },
+      {
+        "heading": "Cookie dan analitik",
+        "paragraphs": [
+          "Situs menggunakan cookie esensial untuk menjaga keamanan sesi portal klien. Kami tidak menggunakan cookie iklan.",
+          "Anda dapat mengatur atau menghapus cookie melalui pengaturan peramban. Menghapus cookie esensial dapat mengeluarkan Anda dari portal."
+        ]
+      },
+      {
+        "heading": "Hak Anda",
+        "paragraphs": [
+          "Sesuai hukum yang berlaku, Anda dapat menanyakan informasi yang kami simpan, meminta koreksi, atau meminta penghapusan.",
+          "Permintaan dapat dikirim ke triplealegalandcorporate@gmail.com. Kami mungkin perlu memverifikasi identitas sebelum menindaklanjuti."
+        ]
+      },
+      {
+        "heading": "Kontak",
+        "paragraphs": [
+          "Pertanyaan privasi: triplealegalandcorporate@gmail.com.",
+          "Banjar Anyar, Kediri, Tabanan Regency, Bali 82121."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "eyebrow": "Ketentuan",
+    "title": "Ketentuan Penggunaan",
+    "updated": "Terakhir diperbarui: Desember 2026",
+    "banner": "Ketentuan ini mengatur penggunaan situs TRIPLE-A dan portal klien.",
+    "intro": "Ketentuan ini menjelaskan aturan penggunaan situs dan portal klien. Ketentuan ini tidak menciptakan hubungan klien atau menggantikan perjanjian tertulis.",
+    "sections": [
+      {
+        "heading": "Penggunaan situs",
+        "paragraphs": [
+          "Anda dapat menggunakan situs ini untuk tujuan yang sah dan dengan cara yang tidak mengganggu operasional atau akses pengguna lain.",
+          "Konten, fitur, dan deskripsi layanan dapat diperbarui seiring perubahan praktik dan aturan yang berlaku."
+        ]
+      },
+      {
+        "heading": "Bukan nasihat hukum",
+        "paragraphs": [
+          "Konten di situs ini bersifat informasi umum. Konten bukan nasihat hukum, pajak, imigrasi, atau investasi untuk situasi tertentu.",
+          "Hubungan klien hanya dimulai melalui perjanjian tertulis yang dikonfirmasi oleh TRIPLE-A. Jangan bertindak berdasarkan konten ini tanpa nasihat yang sesuai dengan perkara Anda."
+        ]
+      },
+      {
+        "heading": "Layanan dan biaya",
+        "paragraphs": [
+          "Deskripsi layanan dan estimasi biaya bersifat indikatif. Angka yang ditampilkan adalah titik awal dalam USD dan bukan penawaran resmi.",
+          "Lingkup, ketersediaan, dan harga final dikonfirmasi setelah konsultasi dan secara tertulis."
+        ]
+      },
+      {
+        "heading": "Portal klien",
+        "paragraphs": [
+          "Kode akses bersifat pribadi dan tidak boleh dibagikan. Beri tahu tim segera jika Anda menduga kode Anda digunakan tanpa izin.",
+          "Dokumen yang dibagikan melalui portal bersifat rahasia dan hanya boleh digunakan untuk penugasan terkait."
+        ]
+      },
+      {
+        "heading": "Kekayaan intelektual",
+        "paragraphs": [
+          "Nama, logo, dan konten situs TRIPLE-A dimiliki oleh TRIPLE-A atau digunakan dengan izin. Tidak ada lisensi untuk penggunaan ulang tanpa persetujuan tertulis.",
+          "Merek pihak ketiga tetap menjadi milik pemiliknya."
+        ]
+      },
+      {
+        "heading": "Kerahasiaan",
+        "paragraphs": [
+          "Kami menangani informasi klien secara diskret dan membatasi akses pada tim yang menangani perkara.",
+          "Mohon hindari mengirim dokumen identitas atau berkas sensitif melalui email biasa sebelum kanal aman disepakati."
+        ]
+      },
+      {
+        "heading": "Tanggung jawab",
+        "paragraphs": [
+          "Sejauh diizinkan hukum yang berlaku, TRIPLE-A tidak bertanggung jawab atas kerugian tidak langsung atau konsekuensial yang timbul dari penggunaan situs ini.",
+          "Tidak ada ketentuan dalam ketentuan ini yang mengecualikan tanggung jawab yang tidak dapat dikecualikan secara hukum."
+        ]
+      },
+      {
+        "heading": "Hukum yang mengatur",
+        "paragraphs": [
+          "Ketentuan ini diatur oleh hukum Republik Indonesia, dan sengketa tunduk pada pengadilan di Jakarta."
+        ]
+      },
+      {
+        "heading": "Kontak",
+        "paragraphs": [
+          "Pertanyaan tentang ketentuan ini: triplealegalandcorporate@gmail.com."
+        ]
+      }
+    ]
+  },
+  "insights": {
+    "seoTitle": "Wawasan",
+    "index": {
+      "eyebrow": "Wawasan",
+      "title": "Catatan praktis untuk keputusan lintas negara.",
+      "intro": "Penjelasan singkat tentang pendirian perusahaan, imigrasi, perizinan, dan penyelesaian masalah di Indonesia.",
+      "sampleNote": "Catatan praktis dari tim TRIPLE-A.",
+      "empty": "Belum ada artikel yang diterbitkan."
+    },
+    "detail": {
+      "back": "Semua wawasan",
+      "sampleBanner": "Artikel ini menyediakan informasi umum dan bukan nasihat hukum untuk perkara tertentu.",
+      "publishedLabel": "Diterbitkan",
+      "readingTimeLabel": "menit baca",
+      "relatedHeading": "Lanjutkan menjelajah",
+      "relatedServices": "Layanan terkait",
+      "ctaHeading": "Punya pertanyaan yang tidak dijawab artikel ini?",
+      "ctaBody": "Konsultasi singkat biasanya lebih cepat daripada menebak. Ceritakan apa yang Anda hadapi.",
+      "ctaButton": "Jadwalkan konsultasi"
+    },
+    "items": {
+      "pt-pma-preparation": {
+        "title": "Memahami PT PMA: apa yang perlu disiapkan investor asing",
+        "excerpt": "Bentuk perusahaan, pihak yang terlibat, dan keputusan yang perlu diselesaikan sebelum akta disusun.",
+        "category": "Pendirian perusahaan",
+        "body": [
+          "PT PMA adalah bentuk perseroan terbatas yang digunakan investor asing di Indonesia. Sebelum akta disusun, rencana kepemilikan, aktivitas usaha, lokasi, dan struktur modal perlu selaras.",
+          "Persiapan praktisnya bukan sekadar mengumpulkan semua dokumen sekaligus, melainkan memutuskan strukturnya. Siapa memegang saham, siapa menjabat direksi, dan siapa yang benar-benar akan tinggal di Indonesia memengaruhi pengajuan berikutnya.",
+          "Artikel ini menguraikan kategori yang perlu ditinjau. Persyaratan bergantung pada sektor dan aturan yang berlaku, jadi pastikan detailnya sebelum menetapkan struktur."
+        ]
+      },
+      "kitas-or-kitap": {
+        "title": "KITAS atau KITAP? Memahami opsi izin tinggal Anda",
+        "excerpt": "Penjelasan sederhana tentang izin tinggal sementara dan tetap, serta mengapa sponsor penting.",
+        "category": "Imigrasi",
+        "body": [
+          "KITAS adalah izin tinggal terbatas; KITAP adalah izin tinggal tetap. Pilihan yang tepat bergantung pada tujuan tinggal, sponsor, dan berapa lama Anda berniat berada di Indonesia.",
+          "Izin tersebut terhubung dengan pekerjaan yang Anda lakukan dan entitas yang menjadi sponsor. Ketidaksesuaian antara izin dan peran sebenarnya dapat menimbulkan masalah kemudian, meskipun permohonan disetujui.",
+          "Artikel ini hanya pengantar. Kelayakan dan persyaratan dokumen berubah, jadi pastikan jalur Anda sebelum mengajukan."
+        ]
+      },
+      "first-steps-in-a-dispute": {
+        "title": "Saat sengketa bisnis dimulai: langkah awal untuk melindungi posisi",
+        "excerpt": "Apa yang perlu dijaga, apa yang sebaiknya dihindari, dan cara membuka ruang penyelesaian praktis.",
+        "category": "Penyelesaian masalah",
+        "body": [
+          "Hari-hari pertama sengketa sering menentukan berapa banyak opsi yang tersisa kemudian. Jaga kontrak, korespondensi, catatan pembayaran, dan bukti pelaksanaan sebelum ada yang dihapus atau ditulis ulang.",
+          "Hindari janji informal atau pengakuan yang dibuat di bawah tekanan. Respons singkat dan faktual yang mempertahankan posisi biasanya lebih aman daripada argumen panjang yang ditulis terburu-buru.",
+          "Artikel ini bersifat informasi umum. Perkara mendesak harus dinilai dengan nasihat yang spesifik terhadap fakta dan tenggat yang terlibat."
+        ]
+      }
+    }
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "Halaman ini tidak dapat ditemukan.",
+    "body": "Tautan mungkin sudah usang, atau halaman telah dipindahkan.",
+    "button": "Kembali ke beranda"
+  },
+  "finder": {
+    "seoTitle": "Pencari layanan",
+    "eyebrow": "Pencari layanan",
+    "title": "Temukan titik mulai yang tepat.",
+    "intro": "Tiga langkah singkat, tanpa akun. Anda akan mendapat saran layanan, proses yang umum, dan langkah berikutnya.",
+    "stepLabel": "Langkah {current} dari {total}",
+    "stepNames": [
+      "Profil Anda",
+      "Kebutuhan Anda",
+      "Saran layanan"
+    ],
+    "profileQuestion": "Mana yang paling menggambarkan Anda?",
+    "needQuestion": "Bantuan apa yang Anda butuhkan?",
+    "profiles": {
+      "foreigner": {
+        "label": "Profesional atau penduduk asing",
+        "description": "Anda tinggal di Indonesia atau berencana tinggal di sini."
+      },
+      "investor": {
+        "label": "Investor atau pendiri asing",
+        "description": "Anda sedang mendirikan atau membiayai perusahaan."
+      },
+      "localBusiness": {
+        "label": "Pemilik usaha lokal",
+        "description": "Anda menjalankan usaha di Indonesia."
+      },
+      "corporation": {
+        "label": "Korporasi atau tim internal",
+        "description": "Anda membutuhkan dukungan hukum berkelanjutan."
+      }
+    },
+    "needs": {
+      "setup": "Mendirikan atau menutup perusahaan",
+      "licensing": "Perizinan dan kepatuhan",
+      "immigration": "Visa dan izin tinggal",
+      "contracts": "Kontrak dan nasihat hukum",
+      "dispute": "Sengketa atau masalah mendesak"
+    },
+    "back": "Kembali",
+    "continue": "Lanjutkan",
+    "showResult": "Lihat saran",
+    "startOver": "Mulai ulang",
+    "resultTitle": "Titik mulai yang disarankan",
+    "resultIntro": "Berdasarkan jawaban Anda, mulailah dengan layanan ini. Konsultasi akan memastikan ruang lingkup, dokumen, dan waktunya.",
+    "recommended": "Disarankan",
+    "viewService": "Lihat layanan",
+    "book": "Jadwalkan konsultasi",
+    "browseAll": "Lihat semua layanan",
+    "disclaimer": "Alat ini hanya panduan, bukan nasihat hukum. Persyaratan bergantung pada kegiatan, kepemilikan, dan peraturan yang berlaku.",
+    "empty": "Belum ada layanan yang cocok untuk kombinasi ini. Tanyakan kepada tim dan kami akan mengarahkan Anda."
+  },
+  "booking": {
+    "eyebrow": "Permintaan konsultasi",
+    "title": "Ceritakan kebutuhan Anda.",
+    "intro": "Kirim permintaan singkat dan kami membalas dengan langkah berikutnya yang jelas. Konsultasi pengantar tidak dikenakan biaya.",
+    "name": "Nama lengkap",
+    "email": "Email",
+    "phone": "Telepon atau WhatsApp",
+    "service": "Layanan",
+    "servicePlaceholder": "Pilih layanan",
+    "preferredDate": "Tanggal yang diinginkan",
+    "preferredTime": "Waktu yang diinginkan",
+    "message": "Apa yang sedang terjadi?",
+    "messageHint": "Sertakan peran Anda, entitas, dan tenggat waktu. Jangan tempel nomor paspor atau KTP.",
+    "privacy": "Data Anda hanya digunakan untuk menindaklanjuti permintaan konsultasi ini.",
+    "submit": "Kirim permintaan",
+    "sending": "Mengirim...",
+    "success": "Permintaan diterima. Tim akan menghubungi Anda dalam satu hari kerja.",
+    "error": "Permintaan tidak dapat disimpan. Periksa kolom dan coba lagi.",
+    "invalid": "Periksa kolom yang ditandai dan coba lagi.",
+    "rateLimited": "Terlalu banyak permintaan. Silakan tunggu beberapa menit.",
+    "honeypot": "Biarkan kolom ini kosong"
+  },
+  "whatsapp": {
+    "label": "Chat via WhatsApp",
+    "message": "Halo TRIPLE-A, saya ingin bertanya tentang halaman ini: {url}"
+  },
+  "portal": {
+    "seoTitle": "Portal klien",
+    "login": {
+      "eyebrow": "Portal klien",
+      "title": "Pantau perkara Anda.",
+      "intro": "Masukkan kode akses yang diberikan tim. Kode bersifat pribadi dan dapat dicabut.",
+      "codeLabel": "Kode akses",
+      "submit": "Buka portal",
+      "submitting": "Memeriksa...",
+      "invalid": "Kode tidak valid, sudah dicabut, atau kedaluwarsa.",
+      "rate": "Terlalu banyak percobaan. Coba lagi beberapa menit lagi.",
+      "help": "Kehilangan kode? Hubungi tim.",
+      "securityNote": "Kode akses Anda bersifat pribadi. Hubungi tim jika memerlukan kode baru."
+    },
+    "dashboard": {
+      "eyebrow": "Portal klien",
+      "welcome": "Selamat datang, {name}.",
+      "serviceLabel": "Layanan",
+      "statusLabel": "Status saat ini",
+      "renewalLabel": "Tanggal perpanjangan",
+      "noRenewal": "Belum ada tanggal perpanjangan",
+      "timelineHeading": "Progres",
+      "requirementsHeading": "Berkas yang diminta",
+      "requirementsIntro": "Berkas yang dibutuhkan tim dari Anda agar proses ini terus berjalan.",
+      "requirementsEmpty": "Saat ini tidak ada berkas yang diminta.",
+      "requirementStatuses": {
+        "needed": "Perlu dikirim",
+        "received": "Diterima",
+        "verified": "Terverifikasi"
+      },
+      "uploadRequestLabel": "Berkas apa yang Anda kirim?",
+      "uploadRequestGeneral": "Dokumen lain",
+      "uploadRequestHint": "Pilih berkas yang diminta agar tim dapat mencocokkannya dengan tepat.",
+      "documentsHeading": "Dokumen",
+      "documentsEmpty": "Belum ada dokumen yang diunggah.",
+      "uploadHeading": "Unggah dokumen",
+      "uploadHint": "PDF, JPG, atau PNG. Maksimal 4 MB.",
+      "uploadButton": "Unggah",
+      "uploading": "Mengunggah...",
+      "uploadSuccess": "File berhasil diunggah.",
+      "uploadError": "Unggahan gagal. Periksa jenis dan ukuran file.",
+      "fileMissing": "Pilih file terlebih dahulu.",
+      "fileTooLarge": "File melebihi 4 MB.",
+      "fileType": "Hanya file PDF, JPG, atau PNG.",
+      "logout": "Keluar",
+      "download": "Unduh",
+      "uploaded": "Diunggah",
+      "confidential": "Rahasia. Hanya Anda dan tim TRIPLE-A yang dapat mengakses file ini.",
+      "noCase": "Belum ada perkara aktif yang tertaut.",
+      "statuses": {
+        "documentVerification": "Verifikasi dokumen",
+        "notaryProcess": "Proses notaris",
+        "approval": "Persetujuan",
+        "completed": "Selesai"
+      },
+      "backHome": "Kembali ke situs",
+      "historyHeading": "Riwayat konsultasi",
+      "historyIntro": "Setiap sesi, keputusan, dan langkah berikutnya dalam satu tempat.",
+      "historyEmpty": "Belum ada konsultasi yang tercatat.",
+      "dateLabel": "Tanggal",
+      "modeLabel": "Format",
+      "summaryLabel": "Ringkasan",
+      "documentsCount": "{count} dokumen",
+      "historyTypes": {
+        "consultation": "Konsultasi",
+        "documentReview": "Tinjauan dokumen",
+        "filing": "Pembaruan berkas"
+      },
+      "historyModes": {
+        "video": "Panggilan video",
+        "office": "Tatap muka",
+        "written": "Nasihat tertulis"
+      },
+      "tabs": {
+        "overview": "Ringkasan",
+        "history": "Konsultasi",
+        "documents": "Dokumen"
+      },
+      "nextConsultation": "Konsultasi berikutnya",
+      "nextConsultationEmpty": "Belum ada konsultasi berikutnya.",
+      "bookFollowUp": "Minta tindak lanjut",
+      "viewDetail": "Lihat detail",
+      "documentsIntro": "Berkas yang dibagikan antara Anda dan tim TRIPLE-A.",
+      "documentStatusLabel": "Status",
+      "documentsVerified": "Terverifikasi",
+      "documentsInReview": "Sedang ditinjau",
+      "documentsNeeded": "Perlu tindakan",
+      "uploadSecurity": "Berkas hanya terlihat oleh Anda dan tim yang menangani perkara.",
+      "consultationStatuses": {
+        "completed": "Selesai",
+        "scheduled": "Terjadwal",
+        "cancelled": "Dibatalkan"
+      },
+      "modes": {
+        "video": "Panggilan video",
+        "office": "Pertemuan kantor",
+        "phone": "Panggilan telepon"
+      },
+      "topics": {
+        "structure": "Struktur & kepemilikan perusahaan",
+        "documents": "Tinjauan dokumen & persiapan notaris",
+        "approval": "Tindak lanjut persetujuan",
+        "licensing": "Pemeriksaan perizinan & kepatuhan",
+        "immigration": "Perencanaan imigrasi",
+        "dispute": "Sesi strategi sengketa"
+      },
+      "detail": {
+        "heading": "Detail konsultasi",
+        "reference": "Referensi",
+        "date": "Tanggal",
+        "time": "Waktu",
+        "duration": "Durasi",
+        "mode": "Format",
+        "service": "Layanan",
+        "status": "Status",
+        "with": "Bersama",
+        "minutes": "menit",
+        "close": "Tutup",
+        "agenda": "Agenda",
+        "agendaBody": "Tinjauan posisi terkini, pertanyaan terbuka, dan langkah berikutnya yang disepakati dengan tim.",
+        "nextStep": "Langkah berikutnya",
+        "nextStepCompleted": "Poin tindak lanjut sudah berjalan.",
+        "nextStepScheduled": "Siapkan dokumen yang tercantum di portal Anda sebelum sesi.",
+        "nextStepCancelled": "Sesi ini dibatalkan. Minta waktu baru saat Anda sudah siap."
+      }
+    }
+  }
+}
