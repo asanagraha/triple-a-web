@@ -83,7 +83,7 @@ export default async function AboutPage({ params }: AboutPageProps) {
               className="absolute -left-3 -top-3 h-full w-full border border-gold/60"
             />
             <Image
-              src="/images/about.jpg"
+              src="/images/about.jpeg"
               alt={dictionary.home.hero.imageAlt}
               width={1400}
               height={1000}
