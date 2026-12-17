@@ -51,7 +51,7 @@
     "viewAllServices": "View all services",
     "startingFrom": "Starting from",
     "samplePrice": "Estimated fee",
-    "priceNote": "Fees are estimated in USD. Final scope and pricing are confirmed after consultation.",
+    "priceNote": "Fees are estimated in Indonesian Rupiah (IDR). Final scope and pricing are confirmed after consultation.",
     "relatedServices": "Related services",
     "backToServices": "All services",
     "allServices": "All services",
@@ -210,7 +210,7 @@
     "intro": "From a first company registration to an urgent dispute, every engagement starts with a consultation and a written scope.",
     "filterLabel": "Filter by service area",
     "all": "All services",
-    "priceNote": "Fees are starting points in USD. Scope and final pricing are confirmed after consultation.",
+    "priceNote": "Fees are starting points in Indonesian Rupiah (IDR). Scope and final pricing are confirmed after consultation.",
     "empty": "No services match this filter yet.",
     "ctaHeading": "Not sure where to start?",
     "ctaBody": "Tell us what you are trying to achieve. We will recommend the shortest sensible path.",
@@ -984,7 +984,7 @@
       {
         "heading": "Services and fees",
         "paragraphs": [
-          "Service descriptions and fee estimates are indicative. Any figure shown is a starting point in USD and is not a quotation.",
+          "Service descriptions and fee estimates are indicative. Any figure shown is a starting point in Indonesian Rupiah (IDR) and is not a quotation.",
           "Scope, availability, and final pricing are confirmed after a consultation and in writing."
         ]
       },

@@ -120,7 +120,7 @@ export default async function ServiceDetailPage({ params }: ServiceDetailProps) 
               <p className="mt-5 text-xs uppercase tracking-[0.12em] text-navy/70">
                 {dictionary.common.startingFrom}
               </p>
-              <p className="mt-1 font-display text-3xl text-navy">
+              <p className="mt-1 font-display text-2xl text-navy sm:text-3xl">
                 {formatPrice(service.startingPrice)}
               </p>
               <p className="mt-3 text-xs leading-5 text-navy/70">

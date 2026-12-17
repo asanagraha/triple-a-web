@@ -1,14 +1,12 @@
 import type { Locale } from "@/lib/i18n";
 
-const usd = new Intl.NumberFormat("en-US", {
-  style: "currency",
-  currency: "USD",
+const idrNumber = new Intl.NumberFormat("id-ID", {
   maximumFractionDigits: 0,
 });
 
-/** The single place that controls currency formatting. Prices are USD only. */
+/** The single place that controls currency formatting. Prices are IDR (Rupiah) only. */
 export function formatPrice(amount: number): string {
-  return usd.format(amount);
+  return `Rp ${idrNumber.format(amount)}`;
 }
 
 const dateLocales: Record<Locale, string> = {

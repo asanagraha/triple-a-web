@@ -152,7 +152,7 @@ export default async function PtPmaPage({ params }: PtPmaPageProps) {
               <p className="mt-6 text-xs uppercase tracking-[0.12em] text-navy/70">
                 {copy.pricing.priceLabel}
               </p>
-              <p className="mt-2 font-display text-4xl text-navy">
+              <p className="mt-2 font-display text-3xl text-navy sm:text-4xl">
                 {packageService
                   ? formatPrice(packageService.startingPrice)
                   : "—"}

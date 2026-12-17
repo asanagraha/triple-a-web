@@ -21,7 +21,7 @@ export type ServiceSlug =
 export type Service = {
   slug: ServiceSlug;
   category: ServiceCategory;
-  /** Sample starting price in USD. Format only through formatPrice(). */
+  /** Starting price in Indonesian Rupiah (IDR). Format only through formatPrice(). */
   startingPrice: number;
   related: ServiceSlug[];
 };
@@ -30,49 +30,49 @@ export const services: readonly Service[] = [
   {
     slug: "company-setup-closure",
     category: "company",
-    startingPrice: 1200,
+    startingPrice: 6_500_000,
     related: ["business-legality", "corporate-reporting", "legal-assistance"],
   },
   {
     slug: "pt-pma-package",
     category: "company",
-    startingPrice: 2500,
+    startingPrice: 22_500_000,
     related: ["immigration", "business-legality", "tax-advisory"],
   },
   {
     slug: "business-legality",
     category: "legality",
-    startingPrice: 900,
+    startingPrice: 3_500_000,
     related: ["company-setup-closure", "pt-pma-package", "tax-advisory"],
   },
   {
     slug: "tax-advisory",
     category: "tax",
-    startingPrice: 400,
+    startingPrice: 2_500_000,
     related: ["corporate-reporting", "pt-pma-package", "business-legality"],
   },
   {
     slug: "corporate-reporting",
     category: "tax",
-    startingPrice: 350,
+    startingPrice: 2_000_000,
     related: ["tax-advisory", "pt-pma-package", "company-setup-closure"],
   },
   {
     slug: "immigration",
     category: "immigration",
-    startingPrice: 700,
+    startingPrice: 4_500_000,
     related: ["pt-pma-package", "dispute-resolution"],
   },
   {
     slug: "legal-assistance",
     category: "legality",
-    startingPrice: 600,
+    startingPrice: 3_000_000,
     related: ["company-setup-closure", "immigration", "dispute-resolution"],
   },
   {
     slug: "dispute-resolution",
     category: "resolution",
-    startingPrice: 1000,
+    startingPrice: 7_500_000,
     related: ["legal-assistance", "tax-advisory"],
   },
 ] as const;

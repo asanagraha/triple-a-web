@@ -51,7 +51,7 @@
     "viewAllServices": "Lihat semua layanan",
     "startingFrom": "Mulai dari",
     "samplePrice": "Estimasi biaya",
-    "priceNote": "Biaya merupakan estimasi dalam USD. Lingkup dan harga final dikonfirmasi setelah konsultasi.",
+    "priceNote": "Biaya merupakan estimasi dalam Rupiah (IDR). Lingkup dan harga final dikonfirmasi setelah konsultasi.",
     "relatedServices": "Layanan terkait",
     "backToServices": "Semua layanan",
     "allServices": "Semua layanan",
@@ -210,7 +210,7 @@
     "intro": "Dari pendaftaran perusahaan pertama hingga sengketa mendesak, setiap penugasan dimulai dengan konsultasi dan lingkup kerja tertulis.",
     "filterLabel": "Filter berdasarkan bidang layanan",
     "all": "Semua layanan",
-    "priceNote": "Biaya adalah estimasi titik awal dalam USD. Lingkup dan harga final dikonfirmasi setelah konsultasi.",
+    "priceNote": "Biaya adalah estimasi titik awal dalam Rupiah (IDR). Lingkup dan harga final dikonfirmasi setelah konsultasi.",
     "empty": "Belum ada layanan yang cocok dengan filter ini.",
     "ctaHeading": "Belum tahu harus mulai dari mana?",
     "ctaBody": "Ceritakan apa yang ingin Anda capai. Kami akan menyarankan jalur terpendek yang masuk akal.",
@@ -984,7 +984,7 @@
       {
         "heading": "Layanan dan biaya",
         "paragraphs": [
-          "Deskripsi layanan dan estimasi biaya bersifat indikatif. Angka yang ditampilkan adalah titik awal dalam USD dan bukan penawaran resmi.",
+          "Deskripsi layanan dan estimasi biaya bersifat indikatif. Angka yang ditampilkan adalah titik awal dalam Rupiah (IDR) dan bukan penawaran resmi.",
           "Lingkup, ketersediaan, dan harga final dikonfirmasi setelah konsultasi dan secara tertulis."
         ]
       },

@@ -10,5 +10,5 @@
 | legal-assistance | Legal Assistance | Contract drafting/review, corporate retainer, regulatory advice | all |
 | dispute-resolution | Problem Resolution | Business disputes, mediation, licence/immigration issues, risk mitigation; fast-track | legal-assistance |
 
-Prices: no official list yet. Use round sample USD "starting from" values, marked as sample, all in one data file.
+Prices: round Indonesian Rupiah (IDR) "starting from" market estimates, formatted via `formatPrice()` in `src/lib/format.ts`, all stored in `src/data/services.ts`.
 Do not promise processing times or outcomes; label durations as estimates.
