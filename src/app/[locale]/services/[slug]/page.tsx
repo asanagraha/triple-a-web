@@ -11,7 +11,6 @@ import {
   getService,
   services,
 } from "@/data/services";
-import { formatPrice } from "@/lib/format";
 import { getDictionary, isLocale, localePath, locales } from "@/lib/i18n";
 import { buildMetadata } from "@/lib/seo";
 import { buttonGold, buttonPrimary } from "@/lib/styles";
@@ -120,8 +119,8 @@ export default async function ServiceDetailPage({ params }: ServiceDetailProps) 
               <p className="mt-5 text-xs uppercase tracking-[0.12em] text-navy/70">
                 {dictionary.common.startingFrom}
               </p>
-              <p className="mt-1 font-display text-2xl text-navy sm:text-3xl">
-                {formatPrice(service.startingPrice)}
+              <p className="mt-1 font-display text-2xl text-navy">
+                {dictionary.common.byConsultation}
               </p>
               <p className="mt-3 text-xs leading-5 text-navy/70">
                 {dictionary.common.priceNote}

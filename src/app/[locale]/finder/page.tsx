@@ -4,7 +4,6 @@ import { CtaBand } from "@/components/cta-band";
 import { FinderWizard } from "@/components/finder-wizard";
 import { PageHero } from "@/components/page-hero";
 import { services } from "@/data/services";
-import { formatPrice } from "@/lib/format";
 import { getDictionary, isLocale, localePath } from "@/lib/i18n";
 import { buildMetadata } from "@/lib/seo";
 
@@ -40,7 +39,7 @@ export default async function FinderPage({ params }: FinderPageProps) {
       slug: service.slug,
       name: detail.name,
       summary: detail.summary,
-      price: `${dictionary.common.startingFrom} ${formatPrice(service.startingPrice)}`,
+      price: dictionary.common.byConsultation,
     };
   });
 

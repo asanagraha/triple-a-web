@@ -6,9 +6,6 @@ import { CheckMark } from "@/components/icons";
 import { Float } from "@/components/float";
 import { PageHero } from "@/components/page-hero";
 import { SectionHeading } from "@/components/section-heading";
-import { getPackage } from "@/data/packages";
-import { getService } from "@/data/services";
-import { formatPrice } from "@/lib/format";
 import { getDictionary, isLocale, localePath } from "@/lib/i18n";
 import { buildMetadata } from "@/lib/seo";
 import { buttonGold, buttonOutlineLight, buttonPrimary } from "@/lib/styles";
@@ -38,10 +35,6 @@ export default async function PtPmaPage({ params }: PtPmaPageProps) {
 
   const dictionary = getDictionary(locale);
   const copy = dictionary.ptPma;
-  const packageInfo = getPackage("pt-pma-all-in-one");
-  const packageService = packageInfo
-    ? getService(packageInfo.serviceSlug)
-    : undefined;
 
   return (
     <>
@@ -152,10 +145,8 @@ export default async function PtPmaPage({ params }: PtPmaPageProps) {
               <p className="mt-6 text-xs uppercase tracking-[0.12em] text-navy/70">
                 {copy.pricing.priceLabel}
               </p>
-              <p className="mt-2 font-display text-3xl text-navy sm:text-4xl">
-                {packageService
-                  ? formatPrice(packageService.startingPrice)
-                  : "—"}
+              <p className="mt-2 font-display text-2xl text-navy sm:text-3xl">
+                {dictionary.common.byConsultation}
               </p>
               <p className="mt-4 text-sm leading-6 text-navy/70">
                 {copy.pricing.note}

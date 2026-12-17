@@ -9,7 +9,6 @@ import {
 } from "@/components/icons";
 import { ScrollReveal } from "@/components/scroll-reveal";
 import type { Service } from "@/data/services";
-import { formatPrice } from "@/lib/format";
 import { localePath, type Dictionary, type Locale } from "@/lib/i18n";
 
 const categoryIcons: Record<Service["category"], typeof Building2> = {
@@ -65,8 +64,8 @@ export function ServiceCard({
             <p className="text-[11px] uppercase tracking-[0.12em] text-navy/70">
               {dictionary.common.startingFrom}
             </p>
-            <p className="mt-1 text-lg font-semibold text-navy">
-              {formatPrice(service.startingPrice)}
+            <p className="mt-1 text-sm font-semibold text-navy">
+              {dictionary.common.byConsultation}
             </p>
           </div>
           <span className="inline-flex items-center gap-2 text-xs font-semibold text-navy transition-colors duration-300 group-hover:text-gold">
