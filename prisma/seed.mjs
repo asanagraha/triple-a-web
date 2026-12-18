@@ -88,6 +88,21 @@ const id = JSON.parse(
 
 const articleMeta = [
   {
+    slug: "lkpm-reporting-pt-pma",
+    serviceSlug: "corporate-reporting",
+    publishedAt: new Date("2026-12-10T09:00:00.000Z"),
+  },
+  {
+    slug: "phr-pbjt-tax-villa-restaurant-bali",
+    serviceSlug: "tax-advisory",
+    publishedAt: new Date("2026-12-02T09:00:00.000Z"),
+  },
+  {
+    slug: "company-liquidation-indonesia",
+    serviceSlug: "company-setup-closure",
+    publishedAt: new Date("2026-11-25T09:00:00.000Z"),
+  },
+  {
     slug: "pt-pma-preparation",
     serviceSlug: "pt-pma-package",
     publishedAt: new Date("2026-11-18T09:00:00.000Z"),

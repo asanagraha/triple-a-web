@@ -3,7 +3,55 @@
 import { usePathname } from "next/navigation";
 import type { Dictionary } from "@/lib/i18n";
 
-export function WhatsAppButton({ copy }: { copy: Dictionary["whatsapp"] }) {
+type WhatsAppButtonProps = {
+  copy: Dictionary["whatsapp"];
+  serviceNames?: Record<string, string>;
+};
+
+function resolveContextualMessage(
+  pathname: string,
+  copy: Dictionary["whatsapp"],
+  serviceNames: Record<string, string>,
+): string {
+  const route = pathname.replace(/^\/(en|id|ru)(?=\/|$)/, "") || "/";
+
+  if (route === "/pt-pma" || route === "/services/pt-pma-package") {
+    return copy.routes.ptPma;
+  }
+  if (route === "/immigration" || route === "/services/immigration") {
+    return copy.routes.immigration;
+  }
+  if (
+    route === "/tax-reporting" ||
+    route === "/services/tax-advisory" ||
+    route === "/services/corporate-reporting"
+  ) {
+    return copy.routes.taxReporting;
+  }
+  if (route === "/resolution" || route === "/services/dispute-resolution") {
+    return copy.routes.resolution;
+  }
+  if (route.startsWith("/finder")) {
+    return copy.routes.finder;
+  }
+  if (route.startsWith("/portal")) {
+    return copy.routes.portal;
+  }
+  if (route.startsWith("/services/")) {
+    const slug = route.slice("/services/".length).split("/")[0];
+    const serviceName = slug ? serviceNames[slug] : undefined;
+    if (serviceName) {
+      return copy.routes.service.replace("{service}", serviceName);
+    }
+  }
+
+  return copy.message;
+}
+
+export function WhatsAppButton({
+  copy,
+  serviceNames = {},
+}: WhatsAppButtonProps) {
   const pathname = usePathname() ?? "";
   const number = (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "").replace(
     /\D/g,
@@ -12,7 +60,7 @@ export function WhatsAppButton({ copy }: { copy: Dictionary["whatsapp"] }) {
 
   if (!number) return null;
 
-  const message = copy.message.replace("{url}", pathname || "/");
+  const message = resolveContextualMessage(pathname, copy, serviceNames);
   const href = `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
 
   return (
@@ -21,6 +69,7 @@ export function WhatsAppButton({ copy }: { copy: Dictionary["whatsapp"] }) {
       target="_blank"
       rel="noopener noreferrer"
       aria-label={copy.label}
+      title={copy.label}
       className="fixed bottom-5 right-5 z-40 inline-flex h-14 w-14 items-center justify-center rounded-full border border-gold/60 bg-navy text-gold shadow-lg transition-transform hover:scale-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
     >
       <svg

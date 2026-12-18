@@ -2,7 +2,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { services } from "@/data/services";
 import { CaseProgressPanel } from "@/components/admin/case-progress-panel";
+import { Mail, WhatsApp } from "@/components/icons";
 import { topicLabels } from "@/lib/admin-schedule";
+import {
+  buildComplianceEmailHref,
+  buildComplianceWhatsAppHref,
+  getUpcomingStatutoryDeadlines,
+} from "@/lib/compliance";
 import { caseStatuses } from "@/lib/constants";
 import { db } from "@/lib/db";
 import { formatFileSize } from "@/lib/documents";
@@ -109,6 +115,37 @@ export default async function AdminClientDetailPage({
   });
 
   if (!client) notFound();
+
+  const matchingInquiry = await db.inquiry.findFirst({
+    where: { email: client.email },
+    orderBy: { createdAt: "desc" },
+    select: { phone: true },
+  });
+  const clientPhone = matchingInquiry?.phone ?? null;
+
+  const statutory = getUpcomingStatutoryDeadlines();
+  const statutoryTitleMap = {
+    monthlyTax: "Monthly Tax & PHR (PBJT) filing",
+    quarterlyLkpm: "Quarterly OSS LKPM report",
+    annualSpt: "Annual Corporate SPT & RUPS",
+  } as const;
+
+  const reminderItems = [
+    ...(client.case?.renewalDate
+      ? [
+          {
+            key: "renewal",
+            label: `${serviceName(client.case.service)} renewal`,
+            dueText: formatDate(client.case.renewalDate),
+          },
+        ]
+      : []),
+    ...statutory.map((item) => ({
+      key: item.key,
+      label: statutoryTitleMap[item.key],
+      dueText: formatDate(new Date(`${item.isoDate}T12:00:00Z`)),
+    })),
+  ];
 
   const renewalValue = client.case?.renewalDate
     ? client.case.renewalDate.toISOString().slice(0, 10)
@@ -286,6 +323,66 @@ export default async function AdminClientDetailPage({
                 </button>
               </form>
             ) : null}
+          </section>
+
+          <section className="border border-slate-200 bg-white p-6">
+            <h2 className="font-display text-2xl text-slate-900">
+              Compliance reminders
+            </h2>
+            <p className="mt-2 text-xs leading-5 text-slate-600">
+              Send a one-click WhatsApp or email reminder for upcoming KITAS/licence renewals, LKPM, SPT, or monthly PHR filings.
+            </p>
+            <ul className="mt-4 divide-y divide-slate-100">
+              {reminderItems.map((reminder) => {
+                const waHref = buildComplianceWhatsAppHref({
+                  name: client.name,
+                  company: client.company,
+                  phone: clientPhone,
+                  topic: reminder.label,
+                  dueText: reminder.dueText,
+                });
+                const emailHref = buildComplianceEmailHref({
+                  name: client.name,
+                  email: client.email,
+                  company: client.company,
+                  topic: reminder.label,
+                  dueText: reminder.dueText,
+                });
+                return (
+                  <li
+                    key={reminder.key}
+                    className="flex flex-wrap items-center justify-between gap-2 py-3 first:pt-0 last:pb-0"
+                  >
+                    <div className="min-w-0">
+                      <p className="text-xs font-semibold text-slate-900">
+                        {reminder.label}
+                      </p>
+                      <p className="text-[11px] text-slate-500">
+                        Due {reminder.dueText}
+                      </p>
+                    </div>
+                    <div className="flex items-center gap-1.5">
+                      <a
+                        href={waHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-[11px] font-semibold text-emerald-700 transition-colors hover:border-emerald-300 hover:bg-emerald-100"
+                      >
+                        <WhatsApp className="h-3 w-3" />
+                        WA
+                      </a>
+                      <a
+                        href={emailHref}
+                        className="inline-flex items-center gap-1 border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-semibold text-slate-700 transition-colors hover:border-slate-400 hover:bg-slate-50"
+                      >
+                        <Mail className="h-3 w-3" />
+                        Email
+                      </a>
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
           </section>
 
           <section className="border border-slate-200 bg-white p-6">

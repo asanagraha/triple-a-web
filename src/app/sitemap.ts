@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { services } from "@/data/services";
+import { staticArticleMeta } from "@/lib/articles";
 import { db } from "@/lib/db";
 import { locales } from "@/lib/i18n";
 import { absoluteUrl } from "@/lib/seo";
@@ -11,6 +12,7 @@ const staticPaths = [
   "/services",
   "/pt-pma",
   "/immigration",
+  "/tax-reporting",
   "/resolution",
   "/finder",
   "/about",
@@ -22,11 +24,29 @@ const staticPaths = [
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const articles = await db.article.findMany({
-    where: { published: true },
-    select: { slug: true, updatedAt: true },
-    orderBy: { publishedAt: "desc" },
-  });
+  let dbArticles: Array<{ slug: string; published: boolean; updatedAt: Date }> =
+    [];
+  try {
+    dbArticles = await db.article.findMany({
+      select: { slug: true, published: true, updatedAt: true },
+      orderBy: { publishedAt: "desc" },
+    });
+  } catch {
+    // Fallback to static articles if DB is unavailable.
+  }
+
+  const known = new Set(dbArticles.map((item) => item.slug));
+  const articles = [
+    ...dbArticles
+      .filter((item) => item.published)
+      .map((item) => ({ slug: item.slug, updatedAt: item.updatedAt })),
+    ...Object.entries(staticArticleMeta)
+      .filter(([slug]) => !known.has(slug))
+      .map(([slug, meta]) => ({
+        slug,
+        updatedAt: new Date(meta.publishedAt),
+      })),
+  ];
 
   const paths = [
     ...staticPaths,

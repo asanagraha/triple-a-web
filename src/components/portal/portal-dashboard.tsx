@@ -71,12 +71,22 @@ export type PortalCase = {
   }>;
 };
 
+export type PortalComplianceReminder = {
+  id: string;
+  title: string;
+  hint: string;
+  dueDate: string;
+  badge: string;
+  urgent?: boolean;
+};
+
 type PortalDashboardProps = {
   copy: Dictionary["portal"]["dashboard"];
   caseData: PortalCase | null;
   consultations: PortalConsultation[];
   documents: PortalDocument[];
   requirements: PortalRequirement[];
+  complianceReminders: PortalComplianceReminder[];
   nextConsultation: PortalConsultation | null;
   documentCounts: { verified: number; inReview: number; needed: number };
   uploadSlot: ReactNode;
@@ -124,6 +134,7 @@ export function PortalDashboard({
   consultations,
   documents,
   requirements,
+  complianceReminders,
   nextConsultation,
   documentCounts,
   uploadSlot,
@@ -379,6 +390,47 @@ export function PortalDashboard({
                   </button>
                 ))}
               </div>
+
+              {complianceReminders.length > 0 ? (
+                <section className="border border-navy/10 bg-white p-5 sm:p-6">
+                  <div className="flex items-center gap-2">
+                    <Clock className="h-4 w-4 text-gold" />
+                    <h3 className="eyebrow">{copy.compliance.heading}</h3>
+                  </div>
+                  <p className="mt-2 text-xs leading-5 text-navy/65">
+                    {copy.compliance.intro}
+                  </p>
+                  <ul className="mt-4 divide-y divide-navy/10">
+                    {complianceReminders.map((reminder) => (
+                      <li
+                        key={reminder.id}
+                        className="flex flex-wrap items-start justify-between gap-2 py-3 first:pt-0 last:pb-0"
+                      >
+                        <div className="min-w-0 flex-1">
+                          <p className="text-xs font-semibold text-navy">
+                            {reminder.title}
+                          </p>
+                          <p className="mt-0.5 text-[11px] leading-4 text-navy/60">
+                            {reminder.hint}
+                          </p>
+                        </div>
+                        <div className="shrink-0 text-right">
+                          <p className="text-xs font-medium tabular-nums text-navy">
+                            {reminder.dueDate}
+                          </p>
+                          <span
+                            className={`mt-0.5 inline-block text-[10px] font-semibold uppercase tracking-[0.1em] ${
+                              reminder.urgent ? "text-red-700" : "text-gold"
+                            }`}
+                          >
+                            {reminder.badge}
+                          </span>
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              ) : null}
             </div>
           </div>
         ) : null}

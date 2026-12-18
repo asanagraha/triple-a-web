@@ -7,11 +7,16 @@ import { PortalSessionBar } from "@/components/portal/portal-session-bar";
 import {
   PortalDashboard,
   type PortalCase,
+  type PortalComplianceReminder,
   type PortalConsultation,
   type PortalDocument,
   type PortalRequirement,
 } from "@/components/portal/portal-dashboard";
 import { getCurrentClient } from "@/lib/auth";
+import {
+  daysUntilDate,
+  getUpcomingStatutoryDeadlines,
+} from "@/lib/compliance";
 import { caseStatuses, type CaseStatus } from "@/lib/constants";
 import { formatFileSize } from "@/lib/documents";
 import { formatDate } from "@/lib/format";
@@ -294,6 +299,60 @@ export default async function PortalPage({ params }: PortalPageProps) {
       }
     : null;
 
+  const statutory = getUpcomingStatutoryDeadlines();
+  const statutoryMeta = {
+    monthlyTax: {
+      title: dashboard.compliance.monthlyTax,
+      hint: dashboard.compliance.monthlyTaxHint,
+    },
+    quarterlyLkpm: {
+      title: dashboard.compliance.quarterlyLkpm,
+      hint: dashboard.compliance.quarterlyLkpmHint,
+    },
+    annualSpt: {
+      title: dashboard.compliance.annualSpt,
+      hint: dashboard.compliance.annualSptHint,
+    },
+  } as const;
+
+  const complianceReminders: PortalComplianceReminder[] = [
+    ...(activeCase?.renewalDate
+      ? (() => {
+          const days = daysUntilDate(activeCase.renewalDate);
+          return [
+            {
+              id: "matter-renewal",
+              title: `${dashboard.compliance.matterRenewal}: ${serviceLabel(activeCase.service)}`,
+              hint: dashboard.renewalLabel,
+              dueDate: formatDate(
+                activeCase.renewalDate.toISOString().slice(0, 10),
+                locale,
+              ),
+              badge:
+                days < 0
+                  ? dashboard.compliance.overdue
+                  : dashboard.compliance.daysLeft.replace(
+                      "{days}",
+                      String(days),
+                    ),
+              urgent: days <= 30,
+            },
+          ];
+        })()
+      : []),
+    ...statutory.map((item) => ({
+      id: item.key,
+      title: statutoryMeta[item.key].title,
+      hint: statutoryMeta[item.key].hint,
+      dueDate: formatDate(item.isoDate, locale),
+      badge: dashboard.compliance.daysLeft.replace(
+        "{days}",
+        String(item.daysLeft),
+      ),
+      urgent: item.daysLeft <= 10,
+    })),
+  ];
+
   return (
     <>
       <PageHero
@@ -336,6 +395,7 @@ export default async function PortalPage({ params }: PortalPageProps) {
             consultations={consultations}
             documents={documents}
             requirements={requirements}
+            complianceReminders={complianceReminders}
             nextConsultation={nextConsultation}
             documentCounts={documentCounts}
             uploadSlot={

@@ -7,8 +7,14 @@ import {
   Mail,
   Sparkles,
   Users,
+  WhatsApp,
 } from "@/components/icons";
 import { isServiceSlug } from "@/data/services";
+import {
+  buildComplianceEmailHref,
+  buildComplianceWhatsAppHref,
+  getUpcomingStatutoryDeadlines,
+} from "@/lib/compliance";
 import { db } from "@/lib/db";
 import { getDictionary } from "@/lib/i18n";
 import { WIB_TIME_ZONE } from "@/lib/schedule";
@@ -68,7 +74,13 @@ const documentStatusLabels: Record<string, string> = {
 
 export default async function AdminDashboardPage() {
   const now = new Date();
-  const in60Days = new Date(now.getTime() + 60 * 24 * 60 * 60 * 1000);
+  const in90Days = new Date(now.getTime() + 90 * 24 * 60 * 60 * 1000);
+  const statutoryDeadlines = getUpcomingStatutoryDeadlines(now);
+  const statutoryLabels = {
+    monthlyTax: "Monthly Tax & PHR (PBJT)",
+    quarterlyLkpm: "Quarterly OSS LKPM",
+    annualSpt: "Annual Corporate SPT & RUPS",
+  } as const;
 
   const [
     inquiryCount,
@@ -79,6 +91,7 @@ export default async function AdminDashboardPage() {
     upcoming,
     renewals,
     recent,
+    phoneInquiries,
   ] = await Promise.all([
     db.inquiry.count(),
     db.inquiry.count({ where: { status: "new" } }),
@@ -97,16 +110,28 @@ export default async function AdminDashboardPage() {
       take: 4,
     }),
     db.case.findMany({
-      where: { renewalDate: { gte: now, lte: in60Days } },
+      where: { renewalDate: { not: null, lte: in90Days } },
       include: { client: true },
       orderBy: { renewalDate: "asc" },
-      take: 5,
+      take: 6,
     }),
     db.inquiry.findMany({
       orderBy: { createdAt: "desc" },
       take: 5,
     }),
+    db.inquiry.findMany({
+      select: { email: true, phone: true },
+      orderBy: { createdAt: "desc" },
+    }),
   ]);
+
+  const phoneByEmail = new Map<string, string>();
+  for (const row of phoneInquiries) {
+    const key = row.email.trim().toLowerCase();
+    if (!phoneByEmail.has(key) && row.phone) {
+      phoneByEmail.set(key, row.phone);
+    }
+  }
 
   const inReview = documents.filter(
     (document) => document.status === "in_review",
@@ -339,7 +364,7 @@ export default async function AdminDashboardPage() {
         <section className="border border-slate-200 bg-white">
           <div className="flex items-center justify-between border-b border-slate-200 px-5 py-4">
             <h2 className="text-sm font-semibold text-slate-900">
-              Renewals within 60 days
+              Compliance &amp; renewal reminders (90 days)
             </h2>
             <span className="text-xs tabular-nums text-slate-500">
               {renewals.length}
@@ -347,40 +372,114 @@ export default async function AdminDashboardPage() {
           </div>
           {renewals.length > 0 ? (
             <ul className="divide-y divide-slate-100">
-              {renewals.map((item) => (
-                <li
-                  key={item.id}
-                  className="flex flex-wrap items-center justify-between gap-2 px-5 py-3 transition-colors duration-200 hover:bg-slate-50"
-                >
-                  <div>
-                    <Link
-                      href={`/admin/clients/${item.clientId}`}
-                      className="text-sm font-medium text-slate-900 underline decoration-slate-300 underline-offset-4"
-                    >
-                      {item.client.name}
-                    </Link>
-                    <p className="text-xs text-slate-500">
-                      {serviceName(item.service)}
-                    </p>
-                  </div>
-                  <div className="text-right">
-                    <p className="text-sm tabular-nums text-slate-700">
-                      {item.renewalDate ? dateFormat.format(item.renewalDate) : "—"}
-                    </p>
-                    <p className="text-xs font-semibold text-amber-700">
-                      {item.renewalDate
-                        ? `${daysUntil(item.renewalDate)} days`
-                        : ""}
-                    </p>
-                  </div>
-                </li>
-              ))}
+              {renewals.map((item) => {
+                const dueText = item.renewalDate
+                  ? dateFormat.format(item.renewalDate)
+                  : "Upcoming";
+                const days = item.renewalDate ? daysUntil(item.renewalDate) : 0;
+                const topic = `${serviceName(item.service)} renewal`;
+                const phone = phoneByEmail.get(
+                  item.client.email.trim().toLowerCase(),
+                );
+                const waHref = buildComplianceWhatsAppHref({
+                  name: item.client.name,
+                  company: item.client.company,
+                  phone,
+                  topic,
+                  dueText,
+                });
+                const emailHref = buildComplianceEmailHref({
+                  name: item.client.name,
+                  email: item.client.email,
+                  company: item.client.company,
+                  topic,
+                  dueText,
+                });
+
+                return (
+                  <li
+                    key={item.id}
+                    className="flex flex-wrap items-center justify-between gap-3 px-5 py-3 transition-colors duration-200 hover:bg-slate-50"
+                  >
+                    <div className="min-w-0">
+                      <Link
+                        href={`/admin/clients/${item.clientId}`}
+                        className="text-sm font-medium text-slate-900 underline decoration-slate-300 underline-offset-4"
+                      >
+                        {item.client.name}
+                      </Link>
+                      <p className="truncate text-xs text-slate-500">
+                        {serviceName(item.service)}
+                        {item.client.company ? ` · ${item.client.company}` : ""}
+                      </p>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <div className="text-right">
+                        <p className="text-xs tabular-nums text-slate-700">
+                          {dueText}
+                        </p>
+                        <p
+                          className={`text-[11px] font-semibold ${
+                            days <= 14 ? "text-red-700" : "text-amber-700"
+                          }`}
+                        >
+                          {days < 0
+                            ? `${Math.abs(days)}d overdue`
+                            : `${days} days`}
+                        </p>
+                      </div>
+                      <div className="flex items-center gap-1.5">
+                        <a
+                          href={waHref}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          title={`Send WhatsApp reminder to ${item.client.name}`}
+                          className="inline-flex items-center gap-1 border border-emerald-200 bg-emerald-50 px-2 py-1 text-[10px] font-semibold text-emerald-700 transition-colors hover:border-emerald-300 hover:bg-emerald-100"
+                        >
+                          <WhatsApp className="h-3 w-3" />
+                          WA
+                        </a>
+                        <a
+                          href={emailHref}
+                          title={`Send email reminder to ${item.client.email}`}
+                          className="inline-flex items-center gap-1 border border-slate-200 bg-white px-2 py-1 text-[10px] font-semibold text-slate-700 transition-colors hover:border-slate-400 hover:bg-slate-50"
+                        >
+                          <Mail className="h-3 w-3" />
+                          Email
+                        </a>
+                      </div>
+                    </div>
+                  </li>
+                );
+              })}
             </ul>
           ) : (
             <p className="px-5 py-6 text-sm text-slate-500">
-              No renewals in the next 60 days.
+              No client renewals due in the next 90 days.
             </p>
           )}
+
+          <div className="border-t border-slate-200 bg-slate-50/70 px-5 py-3">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500">
+              Upcoming statutory windows
+            </p>
+            <div className="mt-2 flex flex-wrap gap-2">
+              {statutoryDeadlines.map((deadline) => (
+                <span
+                  key={deadline.key}
+                  className="inline-flex items-center gap-1.5 border border-slate-200 bg-white px-2.5 py-1 text-[11px] text-slate-700"
+                >
+                  <span aria-hidden="true" className="h-1.5 w-1.5 bg-gold" />
+                  <span className="font-medium">
+                    {statutoryLabels[deadline.key]}:
+                  </span>
+                  <span className="tabular-nums text-slate-500">
+                    {dateFormat.format(new Date(`${deadline.isoDate}T12:00:00Z`))} ({deadline.daysLeft}d)
+                  </span>
+                </span>
+              ))}
+            </div>
+          </div>
         </section>
 
         <section className="border border-slate-200 bg-white">

@@ -22,6 +22,7 @@ const navItems = [
   { key: "services", href: "/services" },
   { key: "ptPma", href: "/pt-pma" },
   { key: "immigration", href: "/immigration" },
+  { key: "taxReporting", href: "/tax-reporting" },
   { key: "resolution", href: "/resolution" },
   { key: "about", href: "/about" },
   { key: "insights", href: "/insights" },
@@ -59,7 +60,7 @@ export function SiteHeader({ locale, nav }: SiteHeaderProps) {
           <Logo className="h-9 w-auto sm:h-10" />
         </Link>
 
-        <nav aria-label="Primary" className="hidden items-center gap-6 lg:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-4 xl:gap-5 lg:flex">
           {navItems.map((item) => {
             const active = isActive(item.href);
             return (
@@ -67,7 +68,7 @@ export function SiteHeader({ locale, nav }: SiteHeaderProps) {
                 key={item.key}
                 href={localePath(locale, item.href)}
                 aria-current={active ? "page" : undefined}
-                className={`group relative inline-block py-2 text-sm font-medium transition-colors ${
+                className={`group relative inline-block whitespace-nowrap py-2 text-[13px] font-medium transition-colors xl:text-sm ${
                   active
                     ? "text-gold"
                     : "text-white/70 hover:text-white"

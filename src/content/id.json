@@ -11,6 +11,7 @@
     "services": "Layanan",
     "ptPma": "PT PMA",
     "immigration": "Imigrasi",
+    "taxReporting": "Pajak & Pelaporan",
     "resolution": "Penyelesaian",
     "about": "Tentang",
     "insights": "Wawasan",
@@ -727,6 +728,119 @@
       "secondary": "Hubungi tim"
     }
   },
+  "taxReporting": {
+    "seoTitle": "Laporan Perusahaan PT PMA, Konsultan Pajak & Pajak PHR (PBJT)",
+    "hero": {
+      "eyebrow": "Pajak & Pelaporan Perusahaan",
+      "title": "Jaga kepatuhan perusahaan, pajak pusat, dan pajak PHR sepanjang tahun.",
+      "intro": "Satu layanan retainer terkoordinasi untuk laporan perusahaan PT PMA (LKPM & RUPS), pelaporan Pajak Badan & Pribadi (CoreTax DJP), serta laporan Pajak Hotel, Villa, & Restoran (PHR / PBJT).",
+      "primary": "Pilih paket retainer pajak",
+      "secondary": "Lihat kalender wajib lapor"
+    },
+    "pillars": {
+      "eyebrow": "Tiga kewajiban yang saling terhubung",
+      "heading": "Dirancang untuk PT PMA, pelaku usaha lokal, serta pemilik villa, hotel, dan restoran.",
+      "intro": "Di Indonesia, laporan investasi di OSS, SPT pajak pusat di DJP, dan pajak daerah PHR/PBJT di Bapenda harus saling sinkron. Kami mengelolanya dalam satu jadwal terpadu.",
+      "items": [
+        {
+          "name": "Laporan Perusahaan PT PMA (LKPM & RUPS)",
+          "tag": "OSS BKPM & Tata Kelola Korporasi",
+          "body": "Penyusunan dan penyampaian LKPM triwulanan/semesteran di sistem OSS, draf pengesahan laporan tahunan RUPS, serta pembaruan data OSS agar NIB perusahaan tetap aktif.",
+          "points": [
+            "Pelaporan realisasi investasi & modal kerja LKPM triwulanan/semesteran",
+            "Draf risalah RUPS Tahunan dan kalender kepatuhan korporasi",
+            "Pemeliharaan profil OSS RBA, kode KBLI, dan data domisili usaha"
+          ],
+          "serviceSlug": "corporate-reporting",
+          "cta": "Lihat Manajemen Laporan"
+        },
+        {
+          "name": "Laporan Pajak Badan & Pribadi",
+          "tag": "Pajak Pusat — CoreTax DJP",
+          "body": "Pembukuan bulanan, perhitungan PPh serta PPN, dan pelaporan SPT tepat waktu bagi PT Lokal, PT PMA, maupun ekspatriat pemegang KITAS/KITAP.",
+          "points": [
+            "PPh bulanan (Pasal 21, 23, 25, 26, Final/UMKM) dan PPN (PKP)",
+            "SPT Tahunan PPh Badan beserta laporan laba rugi, neraca, dan arus kas",
+            "SPT Tahunan Orang Pribadi bagi direksi, pemegang saham, dan WNA"
+          ],
+          "serviceSlug": "tax-advisory",
+          "cta": "Lihat Konsultan Pajak"
+        },
+        {
+          "name": "Laporan Pajak PHR / PBJT Daerah",
+          "tag": "Pajak Daerah — Bapenda",
+          "body": "Pendaftaran NPWPD, penataan tarif POS/service charge, perhitungan, dan pelaporan bulanan Pajak Barang dan Jasa Tertentu (PBJT / dahulu PHR atau PB1) untuk villa, hotel, restoran, kafe, dan beach club.",
+          "points": [
+            "Pendaftaran akun pajak daerah (NPWPD) di Bapenda kabupaten/kota",
+            "Rekonsiliasi bulanan PBJT atas pendapatan kamar, F&B, dan hiburan",
+            "Penyelarasan pajak reklame, air tanah, dan izin operasional pariwisata"
+          ],
+          "serviceSlug": "tax-advisory",
+          "cta": "Konsultasi Pajak PHR / PBJT"
+        }
+      ]
+    },
+    "deadlines": {
+      "eyebrow": "Jadwal kepatuhan",
+      "heading": "Tenggat pelaporan utama yang kami pantau untuk Anda.",
+      "intro": "Keterlambatan lapor dapat memicu denda administrasi atau peringatan izin di OSS. Kalender retainer kami menjaga setiap pelaporan selesai sebelum batas waktu.",
+      "items": [
+        {
+          "cycle": "Bulanan (Tanggal 10 – 20)",
+          "title": "Setor & Lapor PPh Masa, PPN, serta Pajak PHR (PBJT)",
+          "body": "Rekonsiliasi, penyetoran, dan pelaporan SPT Masa PPh/PPN di DJP serta pelaporan Pajak PHR/PBJT bulanan ke Bapenda daerah."
+        },
+        {
+          "cycle": "Triwulanan (1 – 10 Jan, Apr, Jul, Okt)",
+          "title": "Laporan Kegiatan Penanaman Modal (LKPM) OSS",
+          "body": "Pelaporan wajib realisasi investasi, tenaga kerja, dan perkembangan usaha di portal OSS BKPM bagi PT PMA dan usaha menengah-besar."
+        },
+        {
+          "cycle": "Tahunan (31 Maret & 30 April)",
+          "title": "SPT Tahunan Pribadi, SPT Badan & RUPS",
+          "body": "Batas akhir SPT Tahunan Orang Pribadi (31 Maret), SPT Tahunan PPh Badan (30 April), serta pengesahan laporan keuangan tahunan RUPS."
+        }
+      ]
+    },
+    "checklist": {
+      "heading": "Dokumen yang kami tinjau di awal",
+      "intro": "Penataan dokumen sejak awal mencegah selisih data antar-instansi. Kami memeriksa arsip inti berikut:",
+      "items": [
+        "Akta pendirian/perubahan, SK Kemenkumham, NIB, dan daftar KBLI aktif",
+        "NPWP Badan & pengurus, akses CoreTax DJP, status PKP, serta NPWPD daerah",
+        "Arsip SPT sebelumnya, tanda terima LKPM, dan surat klarifikasi pajak (SP2DK) bila ada",
+        "Mutasi rekening perusahaan, pengaturan pajak invoice/POS, serta data gaji & kontrak vendor"
+      ]
+    },
+    "process": {
+      "heading": "Cara kerja retainer pelaporan",
+      "steps": [
+        {
+          "title": "Diagnostik akun & kepatuhan",
+          "body": "Kami memeriksa portal CoreTax, OSS, dan Bapenda Anda serta menandai kewajiban yang tertunda."
+        },
+        {
+          "title": "Cut-off dokumen bulanan",
+          "body": "Tim Anda mengirimkan mutasi bank dan bukti transaksi melalui checklist sederhana setiap akhir bulan."
+        },
+        {
+          "title": "Draf laporan & persetujuan",
+          "body": "Kami menyusun laporan keuangan dwibahasa serta draf pajak/LKPM untuk ditinjau sebelum pembayaran."
+        },
+        {
+          "title": "Pelaporan resmi & arsip",
+          "body": "SPT, PBJT, dan LKPM dilaporkan tepat waktu lengkap dengan arsip bukti penerimaan resmi."
+        }
+      ]
+    },
+    "note": "Frekuensi pelaporan dan tarif pajak bergantung pada skala usaha, klasifikasi KBLI, serta Peraturan Daerah (Perda) setempat. Skema biaya disesuaikan berdasarkan konsultasi.",
+    "cta": {
+      "heading": "Satukan jadwal pajak, PHR, dan laporan PT PMA Anda.",
+      "body": "Ceritakan bentuk perusahaan, bidang usaha, dan kondisi pelaporan saat ini. Kami akan menyarankan lingkup retainer bulanan atau triwulanan yang tepat.",
+      "primary": "Pilih paket retainer pajak",
+      "secondary": "Tanya tim"
+    }
+  },
   "about": {
     "seoTitle": "Tentang firma",
     "hero": {
@@ -1036,7 +1150,7 @@
     "index": {
       "eyebrow": "Wawasan",
       "title": "Catatan praktis untuk keputusan lintas negara.",
-      "intro": "Penjelasan singkat tentang pendirian perusahaan, imigrasi, perizinan, dan penyelesaian masalah di Indonesia.",
+      "intro": "Penjelasan singkat tentang pendirian PT PMA, pelaporan LKPM, pajak badan & PHR (PBJT), imigrasi, serta penyelesaian masalah di Indonesia.",
       "sampleNote": "Catatan praktis dari tim TRIPLE-A.",
       "empty": "Belum ada artikel yang diterbitkan."
     },
@@ -1080,6 +1194,42 @@
           "Hari-hari pertama sengketa sering menentukan berapa banyak opsi yang tersisa kemudian. Jaga kontrak, korespondensi, catatan pembayaran, dan bukti pelaksanaan sebelum ada yang dihapus atau ditulis ulang.",
           "Hindari janji informal atau pengakuan yang dibuat di bawah tekanan. Respons singkat dan faktual yang mempertahankan posisi biasanya lebih aman daripada argumen panjang yang ditulis terburu-buru.",
           "Artikel ini bersifat informasi umum. Perkara mendesak harus dinilai dengan nasihat yang spesifik terhadap fakta dan tenggat yang terlibat."
+        ]
+      },
+      "lkpm-reporting-pt-pma": {
+        "title": "Panduan lapor LKPM PT PMA di Bali & Indonesia: jadwal OSS dan kesalahan umum",
+        "excerpt": "Mengapa setiap PT PMA wajib menyampaikan Laporan Kegiatan Penanaman Modal di OSS meskipun belum beroperasi komersial.",
+        "category": "Pajak & pelaporan",
+        "serviceSlug": "corporate-reporting",
+        "publishedAt": "2026-12-10",
+        "body": [
+          "Setiap PT PMA di Indonesia wajib menyampaikan Laporan Kegiatan Penanaman Modal (LKPM) secara berkala melalui portal OSS RBA. Banyak investor asing mengira kewajiban lapor baru dimulai setelah hotel, villa, atau kantor menghasilkan omzet — padahal perusahaan pada tahap konstruksi atau persiapan tetap wajib melapor sesuai periode.",
+          "Pelaku usaha menengah dan besar, termasuk PT PMA, umumnya wajib melapor setiap triwulan (tanggal 1–10 April, Juli, Oktober, dan Januari). Setiap laporan mencatat tambahan realisasi modal tetap, modal kerja, jumlah tenaga kerja lokal maupun asing, serta kendala lapangan yang dihadapi.",
+          "Kesalahan yang sering terjadi meliputi angka realisasi yang tidak sinkron dengan pembukuan keuangan, salah memilih proyek KBLI, atau mengabaikan surat peringatan OSS. Absen melapor tiga periode berturut-turut dapat memicu sanksi administratif hingga pembekuan perubahan izin, sehingga menyelaraskan LKPM dengan pembukuan bulanan menjaga NIB tetap aman."
+        ]
+      },
+      "phr-pbjt-tax-villa-restaurant-bali": {
+        "title": "Pajak & pelaporan PHR (PBJT) di Bali: panduan praktis untuk villa, hotel, dan restoran",
+        "excerpt": "Memahami perbedaan Pajak Daerah PBJT (dahulu PHR/PB1) di Bapenda dengan Pajak Pusat PPh dan PPN di DJP.",
+        "category": "Pajak & pelaporan",
+        "serviceSlug": "tax-advisory",
+        "publishedAt": "2026-12-02",
+        "body": [
+          "Usaha akomodasi dan kuliner di Bali maupun daerah lain di Indonesia — seperti villa komersial, hotel butik, restoran, kafe, dan beach club — berhadapan dengan dua otoritas pajak berbeda. Pajak Penghasilan (PPh) dikelola pemerintah pusat melalui DJP, sedangkan pungutan atas jasa perhotelan, makanan/minuman, dan hiburan dikelola pemerintah kabupaten/kota melalui Bapenda.",
+          "Dalam kerangka pajak daerah terbaru, istilah Pajak Hotel dan Restoran (PHR / PB1) diterapkan sebagai PBJT (Pajak Barang dan Jasa Tertentu). Pengelola wajib mendaftarkan NPWPD, mengatur komponen pajak dan service charge pada tagihan maupun sistem kasir (POS), serta menyetor dan melaporkan pungutan setiap bulan.",
+          "Karena objek yang sudah dikenai PBJT daerah pada umumnya tidak lagi dikenai PPN pusat, kesalahan pengaturan invoice atau rekonsiliasi pencairan OTA (Online Travel Agent) sering menimbulkan risiko pajak berganda atau denda pemeriksaan Bapenda. Rekonsiliasi bulanan yang rapi memastikan laporan PBJT selaras dengan laporan laba rugi dan SPT Tahunan Badan."
+        ]
+      },
+      "company-liquidation-indonesia": {
+        "title": "Menutup PT atau PT PMA secara resmi di Indonesia: risiko membiarkan perusahaan tidak aktif",
+        "excerpt": "Tahapan pembubaran akta, pencabutan NPWP, dan penutupan NIB OSS agar direksi dan pemegang saham bebas dari tunggakan kewajiban.",
+        "category": "Pendirian perusahaan",
+        "serviceSlug": "company-setup-closure",
+        "publishedAt": "2026-11-25",
+        "body": [
+          "Ketika proyek selesai atau struktur investasi berubah, menghentikan operasional begitu saja tidak otomatis menghentikan kewajiban hukum perseroan di Indonesia. PT atau PT PMA yang dibiarkan pasif tetap tercatat memiliki kewajiban SPT bulanan/tahunan, laporan LKPM di OSS, serta tanggung jawab sponsor atas KITAS yang masih melekat.",
+          "Penutupan perusahaan (likuidasi) yang sah mengikuti urutan resmi: keputusan RUPS pembubaran melalui akta notaris, pengumuman bagi kreditur, penyelesaian hak karyawan dan mitra, pemeriksaan pencabutan NPWP di kantor pajak, penonaktifan NIB/izin di OSS, hingga pemberitahuan akhir ke Kementerian Hukum.",
+          "Merencanakan penutupan sejak dini melindungi direksi dan investor asing dari catatan kepatuhan yang dapat menghambat investasi atau pengajuan visa baru di masa depan. Pemeriksaan singkat atas pembukuan dan status pajak sebelum likuidasi membantu memetakan estimasi waktu secara realistis."
         ]
       }
     }
@@ -1166,7 +1316,16 @@
   },
   "whatsapp": {
     "label": "Chat via WhatsApp",
-    "message": "Halo TRIPLE-A, saya ingin bertanya tentang halaman ini: {url}"
+    "message": "Halo TRIPLE-A, saya ingin menjadwalkan konsultasi mengenai layanan hukum dan korporasi di Indonesia.",
+    "routes": {
+      "ptPma": "Halo TRIPLE-A, saya ingin berkonsultasi mengenai pendirian PT PMA dan persyaratan investor di Indonesia.",
+      "immigration": "Halo TRIPLE-A, saya ingin mengecek kelayakan visa, KITAS, atau KITAP di Indonesia.",
+      "taxReporting": "Halo TRIPLE-A, saya ingin berkonsultasi mengenai laporan PT PMA (LKPM), pajak perusahaan, atau pajak PHR (PBJT).",
+      "resolution": "Halo TRIPLE-A, saya ingin mengajukan konsultasi privat terkait pendampingan hukum atau penyelesaian masalah.",
+      "finder": "Halo TRIPLE-A, saya baru menggunakan Pencari Layanan dan ingin memastikan lingkup layanan yang tepat.",
+      "portal": "Halo TRIPLE-A, saya membutuhkan bantuan terkait akses Portal Klien atau perkara aktif saya.",
+      "service": "Halo TRIPLE-A, saya ingin bertanya mengenai layanan {service}."
+    }
   },
   "portal": {
     "seoTitle": "Portal klien",
@@ -1292,6 +1451,19 @@
         "nextStepCompleted": "Poin tindak lanjut sudah berjalan.",
         "nextStepScheduled": "Siapkan dokumen yang tercantum di portal Anda sebelum sesi.",
         "nextStepCancelled": "Sesi ini dibatalkan. Minta waktu baru saat Anda sudah siap."
+      },
+      "compliance": {
+        "heading": "Pengingat kepatuhan & jatuh tempo",
+        "intro": "Jadwal perpanjangan izin dan batas waktu pelaporan rutin di Indonesia yang relevan dengan akun Anda.",
+        "matterRenewal": "Perpanjangan izin / perkara",
+        "daysLeft": "{days} hari lagi",
+        "overdue": "Perlu segera ditinjau",
+        "monthlyTax": "Pajak Bulanan & PHR (PBJT)",
+        "monthlyTaxHint": "Setor & lapor PPh Masa, PPN, serta pajak daerah hotel/restoran (tgl 15–20 setiap bulan).",
+        "quarterlyLkpm": "Laporan LKPM OSS Triwulanan",
+        "quarterlyLkpmHint": "Periode pelaporan realisasi investasi BKPM (tgl 1–10 Jan, Apr, Jul, Okt).",
+        "annualSpt": "SPT Tahunan Badan & RUPS",
+        "annualSptHint": "Batas SPT Tahunan Badan (30 Apr) dan SPT Orang Pribadi (31 Mar)."
       }
     }
   }

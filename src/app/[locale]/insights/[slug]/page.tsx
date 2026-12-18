@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { CtaBand } from "@/components/cta-band";
 import { PageHero } from "@/components/page-hero";
 import { getService, isServiceSlug, type Service } from "@/data/services";
-import { db } from "@/lib/db";
+import { getPublishedArticleBySlug } from "@/lib/articles";
 import { formatDate } from "@/lib/format";
 import { getDictionary, isLocale, localePath } from "@/lib/i18n";
 import { buildMetadata } from "@/lib/seo";
@@ -22,23 +22,19 @@ function readingMinutes(body: string): number {
   return Math.max(1, Math.round(words / 200));
 }
 
-async function publishedArticle(slug: string) {
-  return db.article.findFirst({ where: { slug, published: true } });
-}
-
 export async function generateMetadata({
   params,
 }: InsightDetailProps): Promise<Metadata> {
   const { locale, slug } = await params;
   if (!isLocale(locale)) return {};
 
-  const article = await publishedArticle(slug);
+  const article = await getPublishedArticleBySlug(slug, locale);
   if (!article) return {};
 
   return buildMetadata({
     locale,
-    title: locale === "id" ? article.titleId : article.titleEn,
-    description: locale === "id" ? article.excerptId : article.excerptEn,
+    title: article.title,
+    description: article.excerpt,
     path: `/insights/${article.slug}`,
   });
 }
@@ -49,15 +45,12 @@ export default async function InsightDetailPage({
   const { locale, slug } = await params;
   if (!isLocale(locale)) notFound();
 
-  const article = await publishedArticle(slug);
+  const article = await getPublishedArticleBySlug(slug, locale);
   if (!article) notFound();
 
   const dictionary = getDictionary(locale);
   const detail = dictionary.insights.detail;
-  const title = locale === "id" ? article.titleId : article.titleEn;
-  const excerpt = locale === "id" ? article.excerptId : article.excerptEn;
-  const category = locale === "id" ? article.categoryId : article.categoryEn;
-  const body = locale === "id" ? article.bodyId : article.bodyEn;
+  const { title, excerpt, category, body } = article;
   const paragraphs = body
     .split(/\n\s*\n/)
     .map((paragraph) => paragraph.trim())

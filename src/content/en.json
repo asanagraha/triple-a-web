@@ -11,6 +11,7 @@
     "services": "Services",
     "ptPma": "PT PMA",
     "immigration": "Immigration",
+    "taxReporting": "Tax & Reporting",
     "resolution": "Resolution",
     "about": "About",
     "insights": "Insights",
@@ -727,6 +728,119 @@
       "secondary": "Contact the team"
     }
   },
+  "taxReporting": {
+    "seoTitle": "PT PMA Corporate Reporting, Tax & PHR (PBJT) Compliance",
+    "hero": {
+      "eyebrow": "Tax & Corporate Reporting",
+      "title": "Keep your company, taxes, and hospitality levies compliant year-round.",
+      "intro": "One coordinated retainer for PT PMA investment reports (LKPM & RUPS), corporate and personal tax filings (DJP CoreTax), and regional hotel, villa, and restaurant taxes (PHR / PBJT).",
+      "primary": "Request a tax & reporting scope",
+      "secondary": "View statutory calendar"
+    },
+    "pillars": {
+      "eyebrow": "Three connected obligations",
+      "heading": "Built for PT PMAs, operating businesses, and hospitality owners.",
+      "intro": "In Indonesia, investment reporting in OSS, central tax returns with DJP, and regional hospitality levies with Bapenda must stay aligned. We manage them under one schedule.",
+      "items": [
+        {
+          "name": "PT PMA Corporate Reports (LKPM & RUPS)",
+          "tag": "OSS BKPM & Corporate Governance",
+          "body": "Quarterly or semi-annual Investment Activity Reports (LKPM) in OSS, annual shareholder meeting (RUPS) financial approvals, and ongoing OSS data updates so your NIB remains active.",
+          "points": [
+            "Quarterly / semi-annual LKPM realisation & capital tracking",
+            "Annual RUPS resolution drafts and compliance calendar",
+            "OSS RBA profile, KBLI, and domicile data maintenance"
+          ],
+          "serviceSlug": "corporate-reporting",
+          "cta": "Explore Corporate Reporting"
+        },
+        {
+          "name": "Corporate & Personal Tax Filings",
+          "tag": "Central Taxes — DJP CoreTax",
+          "body": "Monthly bookkeeping, withholding and VAT calculations, and timely SPT filings for local PTs, PT PMAs, and foreign residents holding KITAS or KITAP.",
+          "points": [
+            "Monthly PPh (Articles 21, 23, 25, 26, Final) and VAT (PPN / PKP)",
+            "Annual Corporate Tax Return (SPT Tahunan Badan) & financial statements",
+            "Annual Personal Tax Return (SPT Orang Pribadi) for directors & expats"
+          ],
+          "serviceSlug": "tax-advisory",
+          "cta": "Explore Tax Advisory"
+        },
+        {
+          "name": "Hospitality & Regional Tax (PHR / PBJT)",
+          "tag": "Regional Taxes — Bapenda",
+          "body": "End-to-end registration, POS rate verification, monthly calculation, and filing of regional goods-and-services levies (PBJT, formerly PHR / PB1) for villas, hotels, restaurants, cafes, and beach clubs.",
+          "points": [
+            "NPWPD regional tax account setup with regency/city Bapenda",
+            "Monthly PBJT reconciliation against room, F&B, and service charges",
+            "Signage, groundwater, and tourism sector compliance alignment"
+          ],
+          "serviceSlug": "tax-advisory",
+          "cta": "Discuss PHR / PBJT Setup"
+        }
+      ]
+    },
+    "deadlines": {
+      "eyebrow": "Statutory rhythm",
+      "heading": "Key compliance deadlines we track for you.",
+      "intro": "Missing a filing window triggers administrative fines or OSS licence warnings. Our retainer calendar keeps every submission ahead of cut-off.",
+      "items": [
+        {
+          "cycle": "Monthly (10th – 20th)",
+          "title": "Monthly Withholding, VAT & PHR (PBJT)",
+          "body": "Reconciliation, payment, and filing of monthly PPh Masa, PPN returns, and regional PBJT hospitality taxes to Bapenda."
+        },
+        {
+          "cycle": "Quarterly (1st – 10th Jan, Apr, Jul, Oct)",
+          "title": "OSS LKPM Investment Activity Report",
+          "body": "Mandatory capital realisation, workforce, and operational progress reporting for PT PMA and medium-to-large enterprises."
+        },
+        {
+          "cycle": "Annually (31 March & 30 April)",
+          "title": "Annual SPT Returns & RUPS Approval",
+          "body": "Personal income tax returns by 31 March, corporate SPT Tahunan Badan by 30 April, and annual shareholder financial sign-off."
+        }
+      ]
+    },
+    "checklist": {
+      "heading": "What we review at onboarding",
+      "intro": "A clean handover prevents inherited discrepancies. We check these core records first:",
+      "items": [
+        "Deed of establishment, AHU approval, NIB, and active KBLI codes",
+        "Company & director NPWP, CoreTax access, PKP status, and regional NPWPD",
+        "Prior SPT returns, LKPM receipts, and open tax clarification letters (SP2DK)",
+        "Bank statements, invoicing/POS tax setup, and payroll or vendor contracts"
+      ]
+    },
+    "process": {
+      "heading": "How a reporting retainer runs",
+      "steps": [
+        {
+          "title": "Diagnostic & account check",
+          "body": "We verify your CoreTax, OSS, and Bapenda portals and flag any overdue filings."
+        },
+        {
+          "title": "Monthly document cut-off",
+          "body": "Your team shares statements and invoices via a simple checklist at month-end."
+        },
+        {
+          "title": "Draft & executive sign-off",
+          "body": "We prepare bilingual summaries and tax figures for your review before payment."
+        },
+        {
+          "title": "Official filing & archive",
+          "body": "Returns and LKPM reports are submitted on time with official receipts archived."
+        }
+      ]
+    },
+    "note": "Exact filing frequencies and tax rates depend on your entity scale, KBLI classifications, and local regency/city bylaws. Fees are tailored by consultation.",
+    "cta": {
+      "heading": "Put your tax and PT PMA reporting on one schedule.",
+      "body": "Share your company type, sector, and current filing status. We will recommend a clear monthly or quarterly scope.",
+      "primary": "Request a tax retainer scope",
+      "secondary": "Ask the team"
+    }
+  },
   "about": {
     "seoTitle": "About the firm",
     "hero": {
@@ -1036,7 +1150,7 @@
     "index": {
       "eyebrow": "Insights",
       "title": "Practical notes for cross-border decisions.",
-      "intro": "Short explainers on company setup, immigration, licensing, and problem resolution in Indonesia.",
+      "intro": "Short explainers on PT PMA setup, LKPM reporting, central & PHR hospitality taxes, immigration, and dispute resolution in Indonesia.",
       "sampleNote": "Practical insights from the TRIPLE-A team.",
       "empty": "No published articles yet."
     },
@@ -1080,6 +1194,42 @@
           "The first days of a dispute often determine how many options remain later. Preserve the contract, correspondence, payment records, and evidence of performance before anything is deleted or rewritten.",
           "Avoid informal promises or admissions made under pressure. A short, factual response that reserves your position is usually safer than a detailed argument written in haste.",
           "This article is general information. Urgent matters should be assessed with advice specific to the facts and deadlines involved."
+        ]
+      },
+      "lkpm-reporting-pt-pma": {
+        "title": "LKPM reporting for PT PMA in Bali & Indonesia: deadlines and common mistakes",
+        "excerpt": "Why every foreign-owned company must file Investment Activity Reports in OSS, even before commercial revenue starts.",
+        "category": "Tax & reporting",
+        "serviceSlug": "corporate-reporting",
+        "publishedAt": "2026-12-10",
+        "body": [
+          "Every PT PMA in Indonesia is required to submit regular Investment Activity Reports (Laporan Kegiatan Penanaman Modal, or LKPM) through the OSS RBA portal. Many foreign founders assume reporting begins only after a hotel, villa, or office opens for business — in practice, construction-stage and pre-operational companies still have mandatory filing windows.",
+          "Medium and large businesses, including PT PMAs, generally report quarterly (between the 1st and 10th of April, July, October, and January). Each submission records realised capital expenditure, working capital, local and foreign headcount, and any operational hurdles encountered during the period.",
+          "Common mistakes include reporting figures that contradict accounting ledgers, filing under the wrong KBLI project line, or ignoring OSS warning notices. Three consecutive missed periods can trigger administrative sanctions and freeze licence amendments, so aligning LKPM with your monthly bookkeeping keeps your NIB in good standing."
+        ]
+      },
+      "phr-pbjt-tax-villa-restaurant-bali": {
+        "title": "Tax & PHR (PBJT) reporting in Bali: a practical guide for villas, hotels, and restaurants",
+        "excerpt": "How regional hospitality levies (PBJT, formerly PHR/PB1) interact with central corporate taxes and VAT.",
+        "category": "Tax & reporting",
+        "serviceSlug": "tax-advisory",
+        "publishedAt": "2026-12-02",
+        "body": [
+          "Hospitality businesses in Bali and across Indonesia — including commercial villas, boutique hotels, restaurants, cafes, and beach clubs — operate under two distinct tax authorities. Central income and withholding taxes (PPh) are administered by the Directorate General of Taxes (DJP), while local hospitality levies fall under regency or city revenue offices (Bapenda).",
+          "Under Indonesia's regional tax framework, the former Hotel and Restaurant Tax (PHR / PB1) is administered as PBJT (Pajak Barang dan Jasa Tertentu) on accommodation, food and beverage, and entertainment services. Operators must hold a regional tax number (NPWPD), configure billing and service-charge rates accurately, and remit monthly collections to the local government.",
+          "Because objects subject to regional PBJT are generally excluded from central VAT (PPN), misconfiguring your POS or OTA payouts can lead to double taxation or Bapenda audit penalties. A coordinated monthly reconciliation ensures your regional PBJT filings match your corporate revenue ledger and annual SPT."
+        ]
+      },
+      "company-liquidation-indonesia": {
+        "title": "Closing a PT or PT PMA in Indonesia: why leaving a company dormant carries risk",
+        "excerpt": "Formal dissolution, tax ID revocation, and OSS closure steps required to wind down an Indonesian entity cleanly.",
+        "category": "Company setup",
+        "serviceSlug": "company-setup-closure",
+        "publishedAt": "2026-11-25",
+        "body": [
+          "When a project ends or shareholders restructure, simply stopping operations does not end a company's legal obligations in Indonesia. An inactive PT or PT PMA continues to accrue monthly tax filing duties, annual SPT requirements, OSS LKPM obligations, and sponsor responsibilities for any attached KITAS.",
+          "Proper company closure (liquidation) follows a statutory sequence: a formal shareholder resolution by notarial deed, public creditor announcements, settlement of employee and supplier obligations, revocation of the company NPWP through a tax office verification audit, cancellation of NIB/OSS licences, and final notification to the Ministry of Law.",
+          "Planning a clean exit early protects foreign directors and shareholders from personal compliance flags on future Indonesian investments or visas. Before starting liquidation, a brief tax and ledger health check helps estimate realistic timelines."
         ]
       }
     }
@@ -1166,7 +1316,16 @@
   },
   "whatsapp": {
     "label": "Chat on WhatsApp",
-    "message": "Hello TRIPLE-A, I would like to ask about this page: {url}"
+    "message": "Hello TRIPLE-A, I would like to book a consultation regarding legal and corporate services in Indonesia.",
+    "routes": {
+      "ptPma": "Hello TRIPLE-A, I would like to consult regarding PT PMA setup and investor requirements in Indonesia.",
+      "immigration": "Hello TRIPLE-A, I would like to check visa, KITAS, or KITAP eligibility in Indonesia.",
+      "taxReporting": "Hello TRIPLE-A, I would like to ask about PT PMA reporting (LKPM), corporate tax, or PHR (PBJT) compliance.",
+      "resolution": "Hello TRIPLE-A, I would like to request a confidential consultation regarding a legal or business issue.",
+      "finder": "Hello TRIPLE-A, I just used the Service Finder and would like to confirm the right scope for my situation.",
+      "portal": "Hello TRIPLE-A, I need assistance regarding my Client Portal access or active matter.",
+      "service": "Hello TRIPLE-A, I would like to ask about your {service} service."
+    }
   },
   "portal": {
     "seoTitle": "Client portal",
@@ -1292,6 +1451,19 @@
         "nextStepCompleted": "The follow-up items are already in progress.",
         "nextStepScheduled": "Prepare the documents listed in your portal before the session.",
         "nextStepCancelled": "This session was cancelled. Request a new time when you are ready."
+      },
+      "compliance": {
+        "heading": "Compliance & deadline reminders",
+        "intro": "Upcoming permit renewals and statutory Indonesian filing windows relevant to your account.",
+        "matterRenewal": "Matter / permit renewal",
+        "daysLeft": "{days} days remaining",
+        "overdue": "Due for immediate review",
+        "monthlyTax": "Monthly Tax & PHR (PBJT)",
+        "monthlyTaxHint": "Withholding PPh, VAT, and regional hospitality levies (15th–20th monthly).",
+        "quarterlyLkpm": "Quarterly OSS LKPM Report",
+        "quarterlyLkpmHint": "BKPM investment realisation window (1st–10th Jan, Apr, Jul, Oct).",
+        "annualSpt": "Annual Corporate SPT & RUPS",
+        "annualSptHint": "Annual corporate tax return (30 Apr) and personal tax return (31 Mar)."
       }
     }
   }

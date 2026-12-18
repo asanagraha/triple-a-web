@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "@/components/icons";
 import { PageHero } from "@/components/page-hero";
-import { db } from "@/lib/db";
+import { getPublishedArticles } from "@/lib/articles";
 import { formatDate } from "@/lib/format";
 import { getDictionary, isLocale, localePath } from "@/lib/i18n";
 import { buildMetadata } from "@/lib/seo";
@@ -41,10 +41,7 @@ export default async function InsightsPage({ params }: InsightsPageProps) {
 
   const dictionary = getDictionary(locale);
   const copy = dictionary.insights;
-  const articles = await db.article.findMany({
-    where: { published: true },
-    orderBy: { publishedAt: "desc" },
-  });
+  const articles = await getPublishedArticles(locale);
 
   return (
     <>
@@ -67,14 +64,7 @@ export default async function InsightsPage({ params }: InsightsPageProps) {
           {articles.length > 0 ? (
             <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {articles.map((article) => {
-                const title =
-                  locale === "id" ? article.titleId : article.titleEn;
-                const excerpt =
-                  locale === "id" ? article.excerptId : article.excerptEn;
-                const category =
-                  locale === "id" ? article.categoryId : article.categoryEn;
-                const body =
-                  locale === "id" ? article.bodyId : article.bodyEn;
+                const { title, excerpt, category, body } = article;
                 const date = article.publishedAt?.toISOString().slice(0, 10);
 
                 return (

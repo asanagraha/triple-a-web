@@ -55,6 +55,14 @@ export function SiteFooter({ locale, dictionary }: SiteFooterProps) {
             </li>
             <li>
               <Link
+                href={localePath(locale, "/tax-reporting")}
+                className="transition-colors hover:text-white"
+              >
+                {nav.taxReporting}
+              </Link>
+            </li>
+            <li>
+              <Link
                 href={localePath(locale, "/resolution")}
                 className="transition-colors hover:text-white"
               >

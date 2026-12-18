@@ -82,6 +82,12 @@ export default async function LocaleLayout({
 
   const typedLocale: Locale = locale;
   const dictionary = getDictionary(typedLocale);
+  const serviceNames = Object.fromEntries(
+    Object.entries(dictionary.services.detail).map(([slug, item]) => [
+      slug,
+      item.name,
+    ]),
+  );
 
   return (
     <html lang={typedLocale} className={`${inter.variable} ${playfair.variable}`}>
@@ -98,7 +104,7 @@ export default async function LocaleLayout({
           <PageTransition>{children}</PageTransition>
         </main>
         <SiteFooter locale={typedLocale} dictionary={dictionary} />
-        <WhatsAppButton copy={dictionary.whatsapp} />
+        <WhatsAppButton copy={dictionary.whatsapp} serviceNames={serviceNames} />
       </body>
     </html>
   );
